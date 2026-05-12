@@ -5,12 +5,14 @@
   "main": "index.js",
   "scripts": {
     "test": "cypress run",
-    "cypress:run": "cypress run"
+    "cypress:run": "cypress run",
+    "test:report": "cypress run && echo Reporte generado en cypress/reports/demoblaze-api-report.html"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "cypress": "^13.17.0"
+    "cypress": "^13.17.0",
+    "cypress-mochawesome-reporter": "^4.0.2"
   }
 }

@@ -42,3 +42,7 @@ Cada ejecucion guarda la entrada y la salida en `cypress/results/` en formato JS
 ## Nota importante
 
 En estos endpoints, Demoblaze responde con HTTP 200 incluso cuando el body contiene un mensaje de error. Por eso las pruebas registran y validan tanto el status como el contenido de la respuesta.
+
+## Reporte de pruebas
+
+Después de ejecutar las pruebas, se genera un reporte en `cypress/reports/demoblaze-api-report.html` que contiene un resumen visual de los resultados.
