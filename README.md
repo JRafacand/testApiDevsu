@@ -16,6 +16,23 @@ Proyecto de pruebas automatizadas para los servicios REST de Demoblaze usando Cy
 - Node.js instalado
 - Dependencias instaladas con `npm install`
 
+## Instalar dependencias
+
+```bash
+npm install
+```
+
+Opcional para entorno CI o instalacion limpia desde lockfile:
+
+```bash
+npm ci
+```
+
+## Dependencias del proyecto
+
+- `cypress` ^13.17.0
+- `cypress-mochawesome-reporter` ^4.0.2
+
 ## Ejecutar las pruebas
 
 ```bash
