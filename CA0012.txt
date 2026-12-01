@@ -1,0 +1,3597 @@
+      * 
+      * Start of PVCS Information :
+      *  $Workfile:   CA0012.COb  $
+      *  $Archive:   //01hw142509/pvcs/archives/Clients/bdP/BANCS-24/cob        COB-arc  $
+      *  $Revision:   1.3  $
+      *  $Date:   Jun 08 2010 13:41:12  $
+      *  $Author:   pray  $
+      *  $Log:   //01hw142509/pvcs/archives/Clients/BDP/BANCS-24/cob/CA0        arc  $
+      *-----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.31  Date - 02 Ago 2017
+      *   SRP - 08142 Tag -T08142  - Fix Odt Q0001153
+      *-----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.30  Date - 23 Sep 2016
+      *   SRP - 48126 Tag -J48139  - Fix Odt 7696318
+      *-----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.29  Date - 19 Jul 2016
+      *   SRP - 48137 Tag - L48137 - Fix Odt 7541846 
+      *-----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.28  Date - 30 June 2015
+      *   FVC - 48126  Tag -E48130 - CHANGES IN 50240 SCREEN FOR PROHIBITED
+      *                               CHEQUES ENQUIRY 
+      *----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.27 Date - 05 MAY 2015
+      *   SRP - 48125 TAG - E48130 - 50242 ENQUIRY BACKED HISTORY.
+      *----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.26 Date - 28 AUG 2014
+      *   SRP - 48124 TAG - A48124 - PRY_REGLAMENTO_LEY_DE_CHEQUES DEV.
+      *----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.25 Date - 03 JUN 2014
+      *   SRP - 48123 TAG - E48123 - SE ANADE CASM-REC-STATUS A BUSQUEDA
+      *                              POR RANGO DE CHEQUES
+      *-----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.24 Date - 28 NOV 2012
+      *   SPR - 48088 TAG - T48088 - CORRECCION DE PRESENTACION DE
+      *                              CHEQUES PAGADOS.
+      *-----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.24 Date - 11 SEP 2012
+      *   SPR - 48088 TAG - K48088 - 50240 ENQUIRY SCR, PROTESTADO
+      *                              CHEQUES ARE SHOWN AS PAGADO.
+      *-----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.23 Date - 19 JUL 2012
+      *   SPR - 48088 TAG - D48088 - VALIDAR QUE LA CUENTA ESTE ACTIVA
+      *-----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.22 Date - 11 JUL 2012
+      *   SPR - 48088 TAG - F48088 - VALIDATE CBAR-CHQ-LEAVES-USED
+      *-----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.21 Date - 21 MAY 2012
+      *   SPR - 48086 TAG - G48086 - SUCCESSFULLY VALIDATE THE STATE
+      *-----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.20 Date - 14 MAY 2012
+      *   SPR - 48086 TAG - A48086 - VALIDATING THE RANGE CORRECTLY
+      *-----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.19 Date - 25 ABR 2012
+      *   SPR - 48086 TAG - A48086 - FIX FOR TRANSACTION LOOP IN PROD
+      *-----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.18 Date - 26 MAR 2012
+      *   SPR - 48083 TAG - N48083 - FIX FOR 155 ISSUES 
+      *-----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.17 Date - 30 ENE 2012
+      *   SPR - 48080 TAG - P48080 - FIX WILL ADD THE CODE OF THE AGENCY 
+      *                              IN THE NAME
+      *-----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.16 Date - 26 ENE 2012
+      *   SPR - 48080 TAG - D48080 - FIX PROHIBITED CANCELED CHECK
+      *-----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.15 Date - 10 ENE 2012
+      *   SPR - 48080 TAG - L48080 - FIX IN SCREEN PRINCIPAL
+      *-----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.14 Date - 09 ENE 2012
+      *   SPR - 48080 TAG - C48080 - VALIDATED WHEN THE CHECK IS LIFTED 
+      *                              THE BAN SHOULD BE AS ACTIVE
+      *-----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.13 Date - 13 DIC 2011
+      *   SPR - 48080 TAG - B48080 - OPTIONS ARE ADDED TO THE QUERY CHECKS
+      *                              AND VALIDATE THE CORRECT RANGE OPTIONS
+      *-----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.12 Date - 25 OCT 2011
+      *   SPR - 48058 TAG - H48058 - PAID CERTIFIED CHQS SHOULD COME AS
+      *                              PRESENTED AND NOT CANCELLED
+      *-----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.11 Date - 29 Aug 2011
+      *   SPR - 48058 TAG - K48058 - CASM-TXN-BRNCH TO BE MOVED WHEN 
+      *                              OPTION IS 04 IN 50240 SCREEN
+      *-----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.10 Date - 10 AUG 2011
+      *   SPR - 48058 TAG - A48058 - CASM BRNCH WAS MOVED INSTEAD OF CASM
+      *                               PICK UP BRANCH
+      *-----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.9  Date - 24 Jun 2011
+      *   SPR - 48043  Tag - J48043 - FIX FOR 50240, OPTION 06 - ADDED
+      *                               VALIDATION FR INACTIVE CHQS
+      *                      L48043 - FIX TO POPULATE BRANCH 
+      *-----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.8  Date - 24 Jun 2011
+      *   SPR - 48043  Tag - I48043 - FIX FOR 50240 - ADDED OPTIONS FOR
+      *                               CANCELLED CHQS 06
+      *-----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.7  Date - 23 Jun 2011
+      *   SPR - 48043  Tag - D48043 - FIX TO POPULATE CHEQUE AMOUNT  
+      *                               IN 50240 STOP OPTION
+      *-----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.6  Date - 23 Jun 2011
+      *   SPR - 48043  Tag - H48043 - FIX NOT TO SHOW INACTIVE RECORDS 
+      *                               IN 50240 ISSUE OPTION
+      *-----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.5  Date - 27 Apr 2011
+      *   SPR - 48028  Tag - H48028 - CR 272 DEVELOPMENT
+      *-----------------------------------------------------------------
+      *   BDP Version Tortoise - 1.4  Date - 09 Feb 2011
+      *   SPR - 48007  Tag - H48007 - Cheque Book Fixes
+      *-----------------------------------------------------------------
+      *   Rev 1.3   Jun 08 2010 13:41:12   pray
+      *Resolution for 40420: CR 155
+      *CR 155 Fixes
+      *
+      *   Rev 1.2   Jun 07 2010 17:52:16   pray
+      *Resolution for 40420: CR 155
+      *CR 155 Changes
+      *
+      *   Rev 1.1   Jun 04 2010 15:57:58   pray
+      *Resolution for 40420: CR 155
+      *CR 155 changes
+      *
+      *   Rev 1.0   Jun 02 2010 16:40:46   pray
+      *Resolution for 40420: CR 155
+      *CR 155 changes
+      * End of PVCS Information
+      *
+      *****************************************************************
+      *   (C) COPYRIGHT FINANCIAL NETWORK SERVICES PTY LTD. 1982       *
+      *       ALL RIGHTS RESERVED. NO PART OF THIS PROGRAM MAY         *
+      *       BE PHOTOCOPIED, REPRODUCED, TRANSLATED TO ANOTHER        *
+      *       PROGRAM LANGUAGE OR USED IN ANY WAY WITHOUT THE          *
+      *       PRIOR WRITTEN CONSENT OF FINANCIAL NETWORK SERVICES      *
+      *       OR THE AUTHORISED SELLING AGENT.                         *
+      *----------------------------------------------------------------*
+      *             FINANCIAL NETWORK SERVICES PTY LTD.                *
+      *               540 BOTANY RD.,ALEXANDRIA, 2015                  *
+      *                   SYDNEY, AUSTRALIA.                           *
+      *                     TEL. 317-3011                              *
+      ******************************************************************
+      ***                                                            ***
+      ***  SYSTEM:-  GENERAL PARAMETER FILE MAINTENANCE              ***
+      ***                                                            ***
+      ***  PROGRAM:- CA0012                                          ***
+      ***                                                            ***
+      ***  PURPOSE:- THIS MODULE WILL BE RESPONSIBLE FOR             ***
+      ***            ENQUIRY OF PAID INSTALLMENTS                    ***
+      ***            THE PROCESSING OF TRANSACTION CODES:            ***
+      ***                                                            ***
+      ***            THIS MODULE READS THE CHQ  FILE                 ***
+      ******************************************************************
+      ******************************************************************
+      *
+      *                 P R O G R A M    H I S T O R Y
+      *                 ------------------------------
+      *
+      *  PROGRAMMERS INITIALS TOGETHER WITH THE "SPR" NUMBER MUST BE
+      *  REFLECTED IN COLUMNS 73-80 OF EVERY LINE/S CHANGED OR ADDED.
+      *
+      * PROGRAMMER : DATE :SPR NO :COMMENTS
+      *-----------------------------------------------------------------
+      * HEMANTH K   :      :      : NEW PROGRAM FOR CHEQUE ENQUIRY      
+      *----------------------------------------------------------------
+      * HEMANTH K   :090211:H48007: CHQ BOOK ORDERS WHICH ARE DELETED
+      *                             FIXED NOT TO BE DISPLAYED IN ENQUIRY
+      *----------------------------------------------------------------
+      * HEMANTH K   :270411:H48028: CERT CHQ SHOULD NOT BE DISPLAYED IF
+      *                             THE CHQ IS BANNED AFTER CERTIFICATION
+      *----------------------------------------------------------------
+      * HEMANTH K   :230611:H48043: FIX NOT TO SHOW INACTIVE RECORDS
+      *                             IN 50240 ISSUE OPTION
+      *----------------------------------------------------------------
+      * HANMANT D   :230611:D48043: FIX TO POPULATE CHEQUE AMOUNT IN
+      *                           : 50240 STOP OPTION
+      *----------------------------------------------------------------
+      * HEMANTH K   :240611:I48043: ADDED OPTION 06 FOR CANCELLED CHQS
+      *                             IN 50240 AND BRCH NO POPULATED
+      *----------------------------------------------------------------
+      * HEMANTH K   :240611:J48043: FIX FOR 50240, OPTION 06 - ADDED  
+      *                             VALIDATION FOR INACTIVE CHQS
+      *----------------------------------------------------------------
+      * SRIKEERTHI P:240611:L48043: FIX TO POPULATE BRANCH
+      *----------------------------------------------------------------
+      * SRIKEERTHI P:100811:A48058: CASM BRANCH WAS MOVED INSTEAD OF CASM
+      *                             PICK UP BRNCH
+      *----------------------------------------------------------------
+      * SRIKEERTHI P:290811:K48058: FIX TO MOVE TXN BRANCH WHEN ENQUIRY 
+      *                             50240 IS WITH OPTION 04
+      *----------------------------------------------------------------
+      * HEMANTH K   :251011:H48058: PAID CERTIFIED CHQS SHOULD COME AS
+      *                             PRESENTED AND NOT CANCELLED 
+      *----------------------------------------------------------------
+      * DOUGLAS A.  :131211:B48080: OPTIONS ARE ADDED TO THE QUERY CHECKS
+      *                             AND VALIDATE THE CORRECT RANGE OPTIONS
+      *----------------------------------------------------------------
+      * DOUGLAS A.  :090112:C48080: VALIDATED WHEN THE CHECK IS LIFTED 
+      *                             THE BAN SHOULD BE AS ACTIVE
+      *----------------------------------------------------------------
+      * DOUGLAS A.  :100112:L48080: FIX IN SCREEN PRICNCIPAL
+      *----------------------------------------------------------------
+      * DOUGLAS A.  :260112:D48080: FIX PROHIBITED CANCELED CHECK
+      *----------------------------------------------------------------
+      * DOUGLAS A.  :300112:P48080: FIX WILL ADD THE CODE OF THE AGENCY 
+      *                             IN THE NAME
+      *----------------------------------------------------------------
+      * NARESH M    :260312:N48083: FIX FOR 155 ISSUES
+      *----------------------------------------------------------------      
+      * DOUGLAS ALC.:250412:A48086: FIX FOR TRANSACTION LOOP IN PROD49-
+      *----------------------------------------------------------------      
+      * DOUGLAS ALC.:140512:F48086: VALIDATING THE RANGE CORRECTLY
+      *----------------------------------------------------------------      
+      * DOUGLAS ALC.:210512:G48086: SUCCESSFULLY VALIDATE THE STATE
+      *----------------------------------------------------------------
+      * FSALAZAR    :110712;F48088: VALIDATE CBAR-CHQ-LEAVES-USED
+      *----------------------------------------------------------------
+      * DOUGLAS ALC.:190712;D48088: VALIDAR QUE LA CUENTA ESTE ACTIVA
+      *----------------------------------------------------------------
+      * KRISHNA     :110912:K48088: 50240 ENQUIRY SCR, PROTESTADO
+      *  KAGITHA    :      :      : CHEQUES ARE SHOWN AS PAGADO.
+      *----------------------------------------------------------------
+      * KARLA       :070414:K48105:  SE ANADE REC_CODE 03 A LA BUSQUEDA
+      * PANCHI      :      :      :  DE CHEQUES PROTESTADOS
+      *---------------------------------------------------------------- 
+      * JUAN        :030614:E48123: ANADIR CASM-REC-STATUS A BUSQUEDA
+      * SOLIS       :      :      : POR RANGO DE CHEQUES
+      *----------------------------------------------------------------
+      * ROMI PADAM : 280814: A48124 : PRY_REGLAMENTO_LEY_DE_CHEQUES DEV.
+      *                               CHANGES DONE TO ALTER DESCRIPTION 
+      *                               FOR CHEQUES PROHIBITED TEMPORARILY
+      *                               WITH "SUSPENSION TRANSITORIO"  
+      *                               CONDITION.
+      *-----------------------------------------------------------------
+      * OMAR ENDARA: 050515: E48130: NEW ENQURY 50242 IS WITH OPTION 09
+      *                              FOR BACKED CHEQUES HISTORY
+      *-----------------------------------------------------------------
+      * ADITYA K : 260515 : E48130 : CHANGES IN 50240 SCREEN FOR PROHIB
+      *          :        :        : CHEQUES ENQUIRY
+      *-----------------------------------------------------------------
+      * JSOLISL  : 070716 : L48137 : Fix Odt 7541846
+      *-----------------------------------------------------------------
+      * JSOLISL  : 230916 : J48139 : Fix Odt 7696318
+      *-----------------------------------------------------------------
+      * ANILOA JOHANNA  : 020817 : T08142 : Fix Odt Q0001153
+      * consulta chequeras por estado (50240) la consulta que se realice
+      * en cada sub opci�n que se despliega en el combo, se presente desde 
+      * la fecha m�s reciente a la m�s antigua. ya que actualmente en esta
+      * opci�n la informaci�n se despliega desde la primera chequera entregado
+      * la misma que puede ser en el 2012 y dificulta la atenci�n inmediata
+      * al cliente.
+      *-----------------------------------------------------------------
+      * ANILOA JOHANNA  : 020817 : T08143 : Fix Odt IM202463
+      *                   PARA MOSTRAR LA CONSULTA CORRECTA EN TXN 50240
+      *-----------------------------------------------------------------
+      * KOUSHAL B       : 160724 : K71486 : Fix Odt RITM0202979
+      *                   CAS Colas in Loop for transaction 50240
+      *-----------------------------------------------------------------
+      * JEFFERSON MUNOZ : 280725 : J45865 : CONSULTA DE CHEQUES TXN 50240 - 50241 
+      *                                     OPCION 07 CHEQUES DISPONIBLE  
+      *                                     SE VALIDA RANGOS ( DESDE NUMERO CHEQUE 
+      *                                                       - AL NUMERO CHEQUE  )
+      *                                     ENVIADOS DESDE BANCS.
+      *                                     SI NO SE ENVIA RANGOS RECUPERA 
+      *                                     EL PRIMER RANGO DE CHEQUES DISPONIBLE.
+      *-----------------------------------------------------------------
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. CA0012.
+       AUTHOR. TCS.
+      *
+      * DESC. LOANS ENQUIRY OF PAID INSTALLMENTS.                 
+      *
+       INSTALLATION. TCS.                                
+       DATE-WRITTEN. FEB 2010.
+       DATE-COMPILED. XXXXXXXXXX.
+      *
+       ENVIRONMENT DIVISION.
+       CONFIGURATION SECTION.
+       SOURCE-COMPUTER. VAX.
+       OBJECT-COMPUTER. VAX.
+       SPECIAL-NAMES.
+              CONSOLE IS CONS.
+       DATA DIVISION.
+      /
+       WORKING-STORAGE SECTION.
+A48124 01  WA-SUSP-TRANS                       PIC X(01) VALUE SPACES.       
+E48130 01  WA-TXOP-CAS-SUFF                    PIC 9(02).
+       01  WA-PROGRAM-NAME                     PIC X(6) VALUE "CA0012".
+       01  SW-FIN-LOOP                         PIC 9 VALUE 0.
+           88 FIN-LOOP                               VALUE 1.
+SSSSSS*------------------START OF IR FOR PENDING CAMARA CONSI----------
+       01    WA-PENDING-SKIP-REC               PIC X VALUE "N".
+SSSSSS*-------------------------------------------------------------
+       01  WA-CASV-STOP-FLAG                   PIC X VALUE "N".
+           88 CASV-STOP                          VALUE "Y".
+       01  WA-IDX                              PIC 99.
+       01  WA-SCR-NUM                          PIC 99 VALUE 0.
+       01  WA-INP-TO-DATE-BIN                  PIC 9(9) BINARY.
+       01  WA-INP-FROM-DATE-BIN                PIC 9(9) BINARY.
+       01  WA-SAVE-AREA.
+           03  WA-SAV-CHQ-NUM                  PIC 9(12).
+           03  WA-SAV-DATE                     PIC X(08).
+           03  WA-SAV-REC-NO                   PIC S9(09).
+           03  WA-SAV-AMOUNT                   PIC S9(14)V999.
+       01  WA-IN-VALS.
+           03 WA-SEARCH-DATE                   PIC X.
+              88 WA-DATE-SEARCH                 VALUE "Y".
+           03 WA-SEARCH-AMT                    PIC X.
+              88 WA-AMT-SEARCH                 VALUE "Y".
+           03 WA-SEARCH-NUM                    PIC X.
+              88 WA-RANGE-SEARCH                   VALUE "Y".
+           03 WA-SEARCH-CRITERIA                PIC X.
+              88 ACCTWISE-SEARCH                VALUE "C".
+              88 RANGEWISE-SEARCH               VALUE "R".
+              88 AMTWISE-SEARCH                 VALUE "A".
+              88 DATEWISE-SEARCH                VALUE "D".
+           03 WA-SAVE-DATA.
+              09  WA-SAVE-CHQ-NUM               PIC 9(12).
+              09  WA-SAVE-DATE                  PIC 9(09).
+              09  WA-SAVE-REC-NO                PIC 9(12).
+              09  WA-SAVE-AMOUNT                PIC S9(14)V999.
+              09  WA-SAVE-CHQ-FRM               PIC 9(12).
+              09  WA-SAVE-REC-CODE              PIC X(50).
+              09  WA-SAVE-REC-STAT              PIC X(02).
+           03  WA-CASM-CHQ-FRM                  PIC 9(12).
+           03  WA-SAVE-CABM-REC-NO              PIC 9(12).
+
+        01 WA-WORK-VARS.
+           03  WA-CHQ-NUM-TO                   PIC 9(12).
+B48080     03  WA-DATE-FROM                    PIC 9(09).
+           03  WA-DATE-TO                      PIC 9(09).           
+           03  WA-REC-NO                       PIC S9(09).
+           03  WA-AMT-TO                       PIC S9(14)V999.
+           03  WA-CAS-CNT                      PIC 9(02).
+           03  WA-STOP-FLAG                    PIC X.
+               88 WS-STOP-FLAG                 VALUE "Y".
+           03  WA-SKIP-FLAG                    PIC X.
+               88 WS-DISP-FLAG                 VALUE "N".
+               88 WS-SKIP-FLAG                 VALUE "Y".
+           03  WA-MORE-SEARCH                  PIC X.
+               88 MORE-SEARCH                  VALUE "Y".
+           03  WA-ERROR-FLAG                   PIC X.
+               88 WA-ERROR                     VALUE "Y".
+           03  WA-WORK-BIN9                  PIC S9(9) BINARY VALUE 0.
+           03  WA-WORK-4X REDEFINES WA-WORK-BIN9   PIC XXXX.
+           03  WA-CASM-REC-CODE         PIC X(2).
+               88 WA-ORDER-REC          VALUE "01" "11" "12" "14" "09".
+               88 WA-ISSUE-REC          VALUE "02".
+               88 WA-STOP-REC           VALUE "03".
+      *H48058         88 WA-PRESENTED-REC      VALUE "01".
+H48058         88 WA-PRESENTED-REC      VALUE "01" "11".
+               88 WA-CERTIFIED-REC      VALUE "10".
+I48043*H48058         88 WA-CANCEL-REC         VALUE "11" "12".
+H48058         88 WA-CANCEL-REC         VALUE "12".
+           03  WA-DENOM                       PIC 9(5).
+           03  WA-NUM                         PIC 9(5).
+           03  WA-CHQS-STOPPED                PIC S999 COMP.
+           03  WA-CONSUMPTION-LEVEL           PIC 9(2) VALUE ZEROES.
+           03  WA-LEAVES-CNSUMED              PIC 9(09).
+B48080     03  WA-CHQ-PICKUP-BRCH             PIC 9(05).           
+B48080     03  WA-SOC-NO                      PIC X(03).
+B48080     03  WA-TELLER-SOC                  PIC 9(3).
+B48080     03  WA-TELLER-NO                   PIC 9(16).
+B48080     03  WA-FOUND                       PIC 9(01).
+B48080     03  WS-NO-ACT                      PIC 9(01).
+F48286     03  WA-IN-40-CHQ-NUM-TO-ORI        PIC 9(12).
+K71486     03  WA-SAVE-REC-NO-T               PIC S9(09)
+K71486                            SIGN TRAILING SEPARATE.
+
+B48080     03 WA-SERIAL-NUM                   PIC 9(12).
+B48080     03 WA-LAST-CHQ-NO                  PIC 9(12).
+           03 WA-LAST-CHQ-NO1                 PIC 9(12).
+B48080     03 WA-FIRST-CHQ-NO                 PIC 9(12).
+B48080     03 WA-SERIAL-NO                    PIC 9(12).
+B48080     03 WA-NUM-RECS                     PIC 9(2).
+B48080     03 WA-FIRST-TIME-FLAG1             PIC 9.
+B48080     03 WS-NO-BAN-INDICATOR             PIC X(02).
+B48080     03 WA-SEND-OK-FLAG                 PIC X.
+B48080        88 TO-SEND-OK VALUE "Y".
+B48080        88 NOT-TO-SEND-OK VALUE "N".
+
+P48080 01 WA-COD-DES-BRANH               PIC X(30).
+P48080 01 FL REDEFINES WA-COD-DES-BRANH.
+P48080     03  WA-COD-BRANCH             PIC 9(04).
+P48080     03  WA-DOBLE-1                PIC X(01).
+P48080     03  WA-DES-BRANCH             PIC X(25).
+
+
+B48080 01 WA-CABM-ALT-KEY.
+B48080     03  WA-CABM-SOC-NO            PIC 9(03).
+B48080     03  WA-CABM-ACCT-NO           PIC 9(16).
+B48080     03  WA-CABM-CHQ-NO-FROM       PIC S9(12) COMP.
+B48080     03  WA-CABM-CHQ-NO-TO         PIC S9(12) COMP.
+B48080     03  WA-CABM-REC-NO            PIC 9(12).
+
+E48130 01 WA-CABM-KEY.
+E48130     03  WA-CABM-PK-SOC-NO         PIC 9(03).
+E48130     03  WA-CABM-PK-ACCT-NO        PIC 9(16).
+E48130     03  WA-CABM-PK-REC-NO         PIC 9(12).
+
+E48130 01 WS-42-DATA.
+E48130    03  WS-42-ACCT-NO             PIC X(16).
+E48130    03  WS-42-CHQ-STAT            PIC X(02).
+E48130    03  WS-42-CHQ-NUM-FROM        PIC 9(12).
+E48130    03  WS-42-CHQ-NUM-TO          PIC 9(12).
+E48130    03  WS-42-AMT-FROM            PIC S9(14)V999
+E48130                              SIGN TRAILING SEPARATE.
+E48130    03  WS-42-AMT-TO              PIC S9(14)V999
+E48130                              SIGN TRAILING SEPARATE.
+E48130    03  WS-42-DATE-FROM           PIC X(08).
+E48130    03  WS-42-DATE-TO             PIC X(08).
+E48130    03  FILLER                       PIC X(73).
+E48130    03  WS-42-CHB-FLAG            PIC X(01).
+E48130    03  WS-42-NO-REG              PIC 9999.
+E48130    03  WS-42-NO-REG-AUX          PIC 9999.
+E48130    03  WS-T-42-DATA         OCCURS 10 TIMES.
+E48130        07  WS-T-42-DATE            PIC S9(9) BINARY.
+E48130        07  WS-T-42-CHQ-NUM         PIC 9(12).
+E48130        07  WS-T-42-CHQ-AMOUNT      PIC S9(14)V999
+E48130                               SIGN TRAILING SEPARATE.
+E48130        07  WS-T-42-DESC-1          PIC X(30).
+E48130        07  WS-T-42-DESC-2          PIC X(30).
+E48130        07  WS-T-42-DESC-3          PIC X(30).
+
+E48130 01  WS-AUX-CHB-FLAG                PIC X(01).
+E48130 01  WA-INDI                        PIC 9(02).
+E48130 01  WA-PAR-ENT                     PIC 9999.
+E48130 01  WA-REST                        PIC 9999.
+E48130 01  WA-OUTPUT-MSG-LEN-AUX          PIC 9999.
+E48130 01  WA-OUTPUT-MSG-50240            PIC 9999.
+J45865 01 WA-INPUT-CHQ.
+J45865     03 WA-CHQ-FLAG                 PIC X. 
+J45865        88 WA-CHQ-FOUND              VALUE "Y".
+J45865        88 WA-CHQ-NO-FOUND           VALUE "N".
+J45865     03 WA-CASV-FLAG                 PIC X. 
+J45865        88 WA-CASV-FOUND             VALUE "Y".
+J45865        88 WA-CASV-NO-FOUND          VALUE "N".
+J45865 01  WA-INPUT-CHQ-NUM-FROM          PIC 9(12).
+J45865 01  WA-INPUT-CHQ-NUM-TO            PIC 9(12).
+
+       01 WA-ALT-CASM-KEY.
+           03 WA-ALT-SOC               PIC 9(3).
+           03 WA-ALT-ACCT-NO           PIC 9(16).
+           03 WA-ALT-REC-CODE          PIC 9(2).
+           03 WA-ALT-REC-STATUS        PIC 99.
+           03 WA-ALT-CHQ-NO-FROM       PIC S9(12) COMP.
+           03 WA-ALT-CHQ-NO-TO         PIC S9(12) COMP.
+           03 WA-ALT-REC-NO            PIC X(4).
+      *
+      *
+      **   CALL AREAS
+      *
+           COPY UT0020CA IN LIBRYMIS.
+           COPY UT0030CA IN LIBRYMIS.
+           COPY DBIOMODCA   IN LIBRYMIS.
+           COPY DEPPARM IN LIBRYINV.
+           COPY DBIOMODNAME IN LIBRYMIS.
+           COPY DBIOORAST   IN LIBRYMIS.
+           COPY DBIOCALL    IN LIBRYMIS.
+           COPY UT8500CA IN LIBRYMIS.
+           COPY UT8500FU IN LIBRYMIS.
+      *
+      *     CASV RECORD AREA
+      *
+       01  CASV-REC.
+           COPY CASVVARV IN LIBRYMIS
+                REPLACING ==(CASV)== BY ==CASV==.
+       01  CASVALT-REC.
+           COPY CASVALT  IN LIBRYMIS
+                REPLACING ==(CASV)== BY ==CASV==.
+       01  CASM-REC.
+           COPY CASMMAST IN LIBRYMIS.
+B48080 01  CABM-REC.
+B48080     COPY CABMMAST IN LIBRYMIS.
+       01  CBAR-REC.
+           COPY CBARMAST IN LIBRYMIS.
+       01 CHTY-REC.
+           COPY CHTYMAST IN LIBRYMIS.
+SSSSSS*------------START OF IR OLRR-------------------------
+N48025     COPY OLRRALT  IN LIBRYMIS.
+N48025     01 WA-OLRR-RECORD-AREA.
+N48025     COPY OLRRMAST IN LIBRYMIS.
+SSSSSS*---------------END OF IR OLRR-----------------------
+       01  INVM-RECORD.
+           COPY INVMMAST IN LIBRYINV REPLACING ==(INVM)==
+                                            BY ==INVM==.
+       01  TXOP-CALL-AREA.
+         03    TXOP-NAMEIS-ID.
+           05  TXOP-NAMEIS-PREFIX              PIC X(6) VALUE "000001".
+           05  FILLER                          PIC X(4) VALUE "NAME".
+         03    TXOP-TCNARR-ID.
+           05  FILLER                          PIC X(6) VALUE "TCNARR".
+           05  TXOP-TCNARR-SUFFIX              PIC X(4) VALUE SPACES.
+           05  TXOP-TCNARR-SUFFIX-9 REDEFINES
+               TXOP-TCNARR-SUFFIX              PIC 9(4).
+       01  TXOP-SUFFIX-AREA.
+         03    TXOP-CAS-AREA.
+           05  TXOP-CAS-PREF                   PIC X(2).
+              88 TXOP-AREA-CASM                VALUE "01".
+              88 TXOP-AREA-CASV                VALUE "02".
+E48130        88 TXOP-AREA-CABM                VALUE "07".
+B48080        88 TXOP-AREA-STOP                VALUE "03".
+B48080        88 TXOP-AREA-ALL                 VALUE "04".
+           05  TXOP-CAS-SUFF                   PIC X(2).
+      *
+       01  UTTXOPCA-CALL-AREA.
+           COPY UTTXOPCA IN LIBRYMIS.
+      *
+       01  UT1996-AREA.
+           COPY UT1996CA IN LIBRYMIS.
+      *
+       01  WS-UT9004-PGM                       PIC X(6) VALUE 'UT9004'.
+       01  UT9004CA-CALL-AREA.
+           COPY UT9004CA IN LIBRYMIS
+           REPLACING ==(UT9004CA)== BY ==UT9004CA==.
+
+B48080 01  UTBRHMCA-CALL-AREA.
+B48080     COPY UTBRHMCA IN LIBRYMIS.
+B48080 01  UTBRHMRA-CALL-AREA.
+B48080     COPY UTBRHMRA IN LIBRYMIS
+B48080          REPLACING ==(UTBRHMRA)== BY ==UTBRHMRA==.
+
+B48080 01  TELM-RECORD-AREA.
+B48080     COPY TELMMAST IN LIBRYMIS.
+
+E48130 01  UTRCHQCA-CALL-AREA.
+E48130     COPY UTRCHQCA     IN LIBRYMIS.
+
+H48028 01 WS-BAN-FLAG                          PIC 9.
+
+I48043 COPY UPTELLCA IN LIBRYMIS.
+      *
+      /
+      *
+       LINKAGE SECTION.
+       01  STARTAREA.
+           COPY STRTAREA IN LIBRYMIS
+                        REPLACING ==(STRT-AREA)==
+                               BY ==STRT-AREA==.
+      *
+       01  WA-INPUT-MESSAGE-AREA.
+           03  WA-INPUT-MESSAGE                PIC X(5988).
+           03  WA-INP-50240 REDEFINES WA-INPUT-MESSAGE.
+              05 WA-IN-40-DATA.
+               07  WA-IN-40-ACCT-NO             PIC X(16).
+               07  WA-IN-40-CHQ-STAT            PIC X(02).
+               07  WA-IN-40-CHQ-NUM-FROM        PIC 9(12).
+               07  WA-IN-40-CHQ-NUM-TO          PIC 9(12).
+               07  WA-IN-40-AMT-FROM            PIC S9(14)V999
+                                         SIGN TRAILING SEPARATE.
+               07  WA-IN-40-AMT-TO              PIC S9(14)V999
+                                         SIGN TRAILING SEPARATE.
+               07  WA-IN-40-DATE-FROM           PIC X(08).
+               07  WA-IN-40-DATE-TO             PIC X(08).
+E48130         07  FILLER                       PIC X(12).
+E48130         07  WA-IN-40-FLAG-CHB            PIC X(01).
+      *E48130        05  FILLER                     PIC X(5894).
+E48130        05  FILLER                        PIC X(5881).
+           03  WA-INP-50241 REDEFINES WA-INPUT-MESSAGE.
+              05 WA-IN-41-DATA.
+               07  WA-IN-41-ACCT-NO             PIC X(16).
+               07  WA-IN-41-CHQ-STAT            PIC X(02).
+               07  WA-IN-41-CHQ-NUM-FROM        PIC 9(12).
+               07  WA-IN-41-CHQ-NUM-TO          PIC 9(12).
+               07  WA-IN-41-AMT-FROM            PIC S9(14)V999
+                                         SIGN TRAILING SEPARATE.
+               07  WA-IN-41-AMT-TO              PIC S9(14)V999
+                                         SIGN TRAILING SEPARATE.
+               07  WA-IN-41-DATE-FROM           PIC X(08).
+               07  WA-IN-41-DATE-TO             PIC X(08).
+               07  WA-IN-41-SAV-DATA.
+                   09  WA-IN-41-SAV-CHQ-NUM     PIC 9(12).
+                   09  WA-IN-41-SAV-DATE        PIC 9(09).
+E48130*E48130      09  WA-IN-41-SAV-REC-NO      PIC 9(12).
+                   09  WA-IN-41-SAV-REC-NO      PIC S9(09)
+                                                SIGN TRAILING SEPARATE.
+                   09  WA-IN-41-SAV-AMOUNT      PIC S9(14)V999
+                                              SIGN TRAILING SEPARATE.
+                   09  WA-IN-41-SAV-CHQ-FRM     PIC 9(12).
+                   09  WA-IN-41-SAV-REC-CODE    PIC X(02).
+                   09  WA-IN-41-SAV-REC-STAT    PIC X(02).
+E48130*E48130  05  FILLER                     PIC X(5827).
+               05  FILLER                     PIC X(5829).
+
+E48130     03  WA-INP-50242 REDEFINES WA-INPUT-MESSAGE.
+E48130        05 WA-IN-42-DATA.
+E48130         07  WA-IN-42-ACCT-NO             PIC X(16).
+E48130         07  WA-IN-42-CHQ-STAT            PIC X(02).
+E48130         07  WA-IN-42-CHQ-NUM-FROM        PIC 9(12).
+E48130         07  WA-IN-42-CHQ-NUM-TO          PIC 9(12).
+E48130         07  WA-IN-42-AMT-FROM            PIC S9(14)V999
+E48130                                   SIGN TRAILING SEPARATE.
+E48130         07  WA-IN-42-AMT-TO              PIC S9(14)V999
+E48130                                   SIGN TRAILING SEPARATE.
+E48130         07  WA-IN-42-DATE-FROM           PIC X(08).
+E48130         07  WA-IN-42-DATE-TO             PIC X(08).
+E48130         07  FILLER                       PIC X(73).
+E48130         07  WA-IN-42-CHB-FLAG            PIC X(01).
+E48130         07  WA-IN-42-NO-REG              PIC 9999.
+E48130        05  FILLER                     PIC X(5816).
+
+E48130     03  WA-INP-50243 REDEFINES WA-INPUT-MESSAGE.
+E48130        05 WA-IN-43-DATA.
+E48130         07  WA-IN-43-ACCT-NO             PIC X(16).
+E48130         07  WA-IN-43-CHQ-STAT            PIC X(02).
+E48130         07  WA-IN-43-CHQ-NUM-FROM        PIC 9(12).
+E48130         07  WA-IN-43-CHQ-NUM-TO          PIC 9(12).
+E48130         07  WA-IN-43-AMT-FROM            PIC S9(14)V999
+E48130                                   SIGN TRAILING SEPARATE.
+E48130         07  WA-IN-43-AMT-TO              PIC S9(14)V999
+E48130                                   SIGN TRAILING SEPARATE.
+E48130         07  WA-IN-43-DATE-FROM           PIC X(08).
+E48130         07  WA-IN-43-DATE-TO             PIC X(08).
+E48130         07  WA-IN-43-SAV-DATA.
+E48130             09  WA-IN-43-SAV-CHQ-NUM     PIC 9(12).
+E48130             09  WA-IN-43-SAV-DATE        PIC 9(09).
+E48130             09  WA-IN-43-SAV-REC-NO      PIC 9(12).
+      *E48130                                    SIGN TRAILING SEPARATE.
+E48130             09  WA-IN-43-SAV-AMOUNT      PIC S9(14)V999
+E48130                                    SIGN TRAILING SEPARATE.
+E48130             09  WA-IN-43-SAV-CHQ-FRM     PIC 9(12).
+E48130             09  WA-IN-43-SAV-REC-CODE    PIC X(02).
+E48130             09  WA-IN-43-SAV-REC-STAT    PIC X(02).
+E48130        05  FILLER                     PIC X(5827).
+
+           03  WA-INPUT-MSG-TYPE              PIC 9(02).
+           03  FILLER                         PIC X(10).
+       01  WA-OUTPUT-MESSAGE-AREA.
+         02  WA-OUTPUT-MESSAGE.
+           03  WA-OUTPUT-ERR-MSG-NO           PIC 9(4).
+           03  WA-OUTPUT-MSG-LENGTH           PIC 9999.
+           03  WA-OUTPUT-MSG.
+               COPY OUTPUTMSG IN LIBRYMIS.
+N48083     03  WA-OUTPUT-MSG-R  REDEFINES WA-OUTPUT-MSG.
+N48083         05  WA-OUTPUT-DATA-SET              PIC X(4).
+N48083         05  WA-OUTPUT-STATUS                PIC X(4).
+N48083         05  FILLER                          PIC X(975).
+N48083         05  FILLER.
+N48083             COPY OUTPUTFLR IN LIBRYMIS.
+
+           03  WA-OUTPUT-MSG-R  REDEFINES WA-OUTPUT-MSG.
+             05 WA-OUT-DETAILS.
+               07  WA-FORM                    PIC 9.
+               07  WA-OUT-ACCT-NO             PIC X(17).
+               07  WA-OUT-CHQ-STAT            PIC X(02).
+               07  WA-OUT-CHQ-NUM-FROM        PIC 9(12).
+               07  WA-OUT-CHQ-NUM-TO          PIC 9(12).
+               07  WA-OUT-AMT-FROM            PIC S9(14)V999 
+                                         SIGN TRAILING SEPARATE.
+               07  WA-OUT-AMT-TO              PIC S9(14)V999 
+                                         SIGN TRAILING SEPARATE.
+               07  WA-OUT-DATE-FROM           PIC X(08).
+               07  WA-OUT-DATE-TO             PIC X(08).
+               07  WA-OUT-SAV-DATA.
+                   09  WA-OUT-SAV-CHQ-NUM     PIC 9(12).
+                   09  WA-OUT-SAV-DATE        PIC 9(09).
+E48130*             09  WA-OUT-SAV-REC-NO      PIC 9(12).
+E48130           09  WA-OUT-SAV-REC-NO      PIC S9(09)
+E48130                        SIGN TRAILING SEPARATE.
+                   09  WA-OUT-SAV-AMOUNT      PIC S9(14)V999
+                                              SIGN TRAILING SEPARATE.
+                   09  WA-OUT-SAV-CHQ-FRM     PIC 9(12).
+                   09  WA-OUT-SAV-REC-CODE    PIC X(02).
+                   09  WA-OUT-SAV-REC-STAT    PIC X(02).
+               07  WA-OUT-CHBK-TYPE           PIC X(04).
+               07  WA-OUT-CHBK-UTIL           PIC 9(04).
+             05 FILLER                       PIC X(5829).
+           03  WA-OUTPUT-MSG-D   REDEFINES WA-OUTPUT-MSG.
+               05  WA-FORM-D              PIC 9.
+               05  WA-OUT-DATA.
+                 07  WA-GRID-CHQ-NUM-FROM        PIC 9(12).
+                 07  WA-GRID-CHQ-NUM-TO          PIC 9(12).
+                 07  WA-GRID-CHQ-STAT            PIC X(30).
+B48080           07  WA-GRID-CHQ-AMOUNT          PIC S9(14)V999
+B48080                                 SIGN TRAILING SEPARATE.                 
+***************  07  WA-GRID-CHQ-TYPE            PIC X(04).
+B48080*A48124    07  WA-GRID-TIPO-PROHIBI        PIC X(30).
+A48124           07  WA-GRID-TIPO-PROHIBI        PIC X(50).
+B48080*          07  WA-GRID-CHQ-PICKUP-BRCH     PIC 9(05).
+B48080           07  WA-GRID-CHQ-PICKUP-BRCH     PIC X(30).                 
+B48080*          07  WA-GRID-CHQ-LST-NUM         PIC 9(12).
+B48080           07  WA-GRID-USER-PROHIBI        PIC X(20).
+                 07  WA-GRID-CHQ-DATE            PIC X(08).
+***************  07  WA-GRID-CHQ-REC-NO          PIC 9(09).
+B48080*          07  WA-GRID-CHQ-AMOUNT          PIC S9(14)V999.
+B48080           07  WA-GRID-CHQ-DATE-LEV        PIC X(08).
+A48124         05  FILLER                       PIC X(5811).
+B48080*        05  FILLER                       PIC X(5903).
+B48080*A48124  05  FILLER                       PIC X(5831).
+
+E48130     03 WA-OUTPUT-MSG-R  REDEFINES WA-OUTPUT-MSG.
+E48130        05 WA-43-OUT-DETAILS.
+E48130           07 WA-43-OUT-ACCT-NO       PIC X(17).
+E48130           07 WA-43-OUT-CHQ-STAT      PIC X(02).
+E48130           07 WA-43-OUT-CHQ-NUM-FROM  PIC 9(12).
+E48130           07 WA-43-OUT-CHQ-NUM-TO    PIC 9(12).
+E48130           07 WA-43-OUT-AMT-FROM      PIC S9(14)V999
+E48130                                 SIGN TRAILING SEPARATE.
+E48130           07 WA-43-OUT-AMT-TO        PIC S9(14)V999
+E48130                                 SIGN TRAILING SEPARATE.
+E48130           07 WA-43-OUT-DATE-FROM     PIC X(08).
+E48130           07 WA-43-OUT-DATE-TO       PIC X(08).
+E48130           07 WA-43-OUT-SAV-DATA.
+E48130              09  WA-43-OUT-SAV-CHQ-NUM PIC 9(12).
+E48130              09  WA-43-OUT-SAV-DATE    PIC 9(09).
+E48130              09  WA-43-OUT-SAV-REC-NO  PIC 9(12).
+E48130              09  WA-43-OUT-SAV-AMOUNT  PIC S9(14)V999
+E48130                                 SIGN TRAILING SEPARATE.
+E48130              09  WA-43-OUT-SAV-CHQ-FRM  PIC 9(12).
+E48130              09  WA-43-OUT-SAV-REC-CODE PIC X(02).
+E48130              09  WA-43-OUT-SAV-REC-STAT PIC X(02).
+E48130           07 WA-43-OUT-CHBK-TYPE        PIC X(04).
+E48130           07 WA-43-OUT-CHBK-UTIL        PIC 9(04).
+E48130       05 WA-COLLECTION OCCURS 10 TIMES INDEXED BY ARR-I.
+E48130           07 WA-43-CHQ-BAN-DT           PIC X(08).
+E48130           07 WA-43-CHQ-BAN-TIME.
+E48130              11 WA-43-CHQ-BAN-TIME-HH   PIC 9(02).
+E48130              11 WA-COLON1               PIC X .
+E48130              11 WA-43-CHQ-BAN-TIME-MM   PIC 9(02).
+E48130              11 WA-COLON2               PIC X .
+E48130              11 WA-43-CHQ-BAN-TIME-SS   PIC 9(02).
+E48130           07 WA-43-CHQ-NUM-FROM         PIC 9(12).
+E48130           07 WA-43-CHQ-NUM-TO           PIC 9(12).
+E48130           07 WA-43-CHQ-TYP              PIC X(15).
+E48130           07 WA-43-CHQ-AMOUNT           PIC S9(14)V999
+E48130                            SIGN TRAILING SEPARATE.
+E48130           07 WA-43-TIPO-PROHIBI         PIC X(50).
+E48130           07 WA-43-CHQ-BAN-REASON       PIC X(50).
+E48130           07 WA-43-CHQ-EXP-DT           PIC X(08).
+E48130           07 WA-43-CHQ-LIFT-DT          PIC X(08).
+E48130           07 WA-43-CHQ-LIFT-FLAG        PIC X(10).
+E48130       05 FILLER                       PIC X(3840).
+
+
+E48130     03  WA-OUTPUT-MSG-42  REDEFINES WA-OUTPUT-MSG.
+E48130       05 WA-OUT-42-DETAILS.
+E48130         07  WA-OUT-42-ACCT-NO             PIC X(17).
+E48130         07  WA-OUT-42-CHQ-STAT            PIC X(02).
+E48130         07  WA-OUT-42-CHQ-NUM-FROM        PIC 9(12).
+E48130         07  WA-OUT-42-CHQ-NUM-TO          PIC 9(12).
+E48130         07  WA-OUT-42-AMT-FROM            PIC S9(14)V999 
+E48130                                   SIGN TRAILING SEPARATE.
+E48130         07  WA-OUT-42-AMT-TO              PIC S9(14)V999 
+E48130                                   SIGN TRAILING SEPARATE.
+E48130         07  WA-OUT-42-DATE-FROM           PIC X(08).
+E48130         07  WA-OUT-42-DATE-TO             PIC X(08).
+E48130         07  FILLER                        PIC X(73).
+E48130         07  WA-OUT-42-CHB-FLAG            PIC X(01).
+E48130         07  WA-OUT-42-NO-REG              PIC 9999.
+E48130         07  WA-OUT-42-DATA         OCCURS 10 TIMES.
+E48130             09  WA-OUT-42-DATE            PIC X(08).
+E48130             09  WA-OUT-42-CHQ-NUM         PIC 9(12).
+E48130             09  WA-OUT-42-CHQ-AMOUNT      PIC S9(14)V999
+E48130                                    SIGN TRAILING SEPARATE.
+E48130             09  WA-OUT-42-DESC-1          PIC X(30).
+E48130             09  WA-OUT-42-DESC-2          PIC X(30).
+E48130             09  WA-OUT-42-DESC-3          PIC X(30).
+E48130       05 FILLER                       PIC X(4547).
+
+       01  STRT-REST-AREA.
+           COPY STRTREST IN LIBRYMIS.
+       01  MULTI-OVERRIDE-AREA.
+           COPY MULTIOVR IN LIBRYMIS.
+       01  WA-PASSALONG.
+           COPY PASALONG IN LIBRYMIS.
+      * ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+       PROCEDURE DIVISION USING STARTAREA
+                                WA-INPUT-MESSAGE-AREA
+                                WA-OUTPUT-MESSAGE-AREA
+                                STRT-REST-AREA
+                                MULTI-OVERRIDE-AREA
+                                WA-PASSALONG.
+       A0000-MAIN-LOGIC.
+           INITIALIZE CASV-REC.
+           IF STRT-AREA-TRN-NO = 50240 OR 50241 
+E48130                         OR 50242
+E48130                         OR 50243
+              PERFORM B0000-INIT-VARS THRU B9999-EXIT
+              PERFORM S0000-PROCESS-ENQ THRU S9999-EXIT
+           END-IF.
+       A9999-EXIT.
+           EXIT PROGRAM.
+      *
+       B0000-INIT-VARS.
+           INITIALIZE WA-OUTPUT-MSG.
+J45865     IF WA-IN-40-CHQ-STAT EQUAL 07
+J45865       IF STRT-AREA-TRN-NO EQUAL 50240 OR 50241
+J45865         INITIALIZE WA-INPUT-CHQ-NUM-FROM
+J45865                    WA-INPUT-CHQ-NUM-TO
+J45865         SET WA-CHQ-NO-FOUND       TO TRUE
+J45865         SET WA-CASV-NO-FOUND      TO TRUE 
+J45865         MOVE WA-INPUT-MESSAGE-AREA(19:12)   
+                        TO WA-INPUT-CHQ-NUM-FROM 
+J45865         MOVE WA-INPUT-MESSAGE-AREA(31:12)
+J45865                  TO WA-INPUT-CHQ-NUM-TO     
+J45865         IF   WA-INPUT-CHQ-NUM-FROM > ZEROES
+J45865          AND WA-INPUT-CHQ-NUM-TO   > ZEROES
+J45865            SET WA-CHQ-FOUND    TO TRUE
+J45865         ELSE 
+J45865           SET WA-CHQ-NO-FOUND TO TRUE
+J45865         END-IF
+J45865       END-IF
+J45865     END-IF
+ 
+           MOVE SPACES TO WA-IN-VALS.
+K71486     MOVE ZEROES  TO WA-SAVE-REC-NO-T.
+           MOVE 0 TO WA-IDX               
+                     WA-INP-TO-DATE-BIN   
+                     WA-SCR-NUM
+                     WA-INP-FROM-DATE-BIN.
+E48130*               WA-NO-ITER.
+E48130     MOVE WA-IN-40-FLAG-CHB TO WS-AUX-CHB-FLAG.
+           IF STRT-AREA-TRN-NO = 50240 
+E48130                         OR 50242
+E48130*                        OR 50243
+              INITIALIZE WA-IN-41-SAV-DATA
+           END-IF.
+           PERFORM X1000-GET-INVM THRU X1009-EXIT.
+       B9999-EXIT.
+       EXIT.
+      *
+       C0000-VAL-INPUT.
+        IF (WA-IN-41-SAV-CHQ-NUM = 0 AND
+           ( WA-IN-41-SAV-DATE   = 0 ) AND
+           ( WA-IN-41-SAV-REC-NO = SPACES OR ZEROS ) AND
+           WA-IN-41-SAV-AMOUNT = 0 )
+           MOVE "N" TO WA-MORE-SEARCH
+        ELSE 
+           MOVE "Y" TO WA-MORE-SEARCH 
+        END-IF
+************
+        IF WA-IN-40-CHQ-NUM-FROM NOT = ZEROS AND SPACES
+          SET WA-RANGE-SEARCH TO TRUE
+          IF WA-IN-40-CHQ-NUM-TO = ZEROS OR SPACES
+              MOVE 9999999999999 TO WA-CHQ-NUM-TO
+           ELSE 
+              MOVE WA-IN-40-CHQ-NUM-TO TO WA-CHQ-NUM-TO
+           END-IF 
+        END-IF
+        IF WA-IN-40-AMT-FROM NOT = 0
+           SET WA-AMT-SEARCH TO TRUE
+           IF WA-IN-40-AMT-TO = 0
+              MOVE 9999999999999 TO WA-AMT-TO
+           ELSE
+              MOVE WA-IN-40-AMT-TO TO WA-AMT-TO
+           END-IF 
+         END-IF
+         IF  WA-IN-40-DATE-FROM NOT = ZEROS AND SPACES
+           SET WA-DATE-SEARCH TO TRUE
+           IF WA-IN-40-DATE-TO = ZEROS OR SPACES
+              MOVE 99999999 TO WA-DATE-TO
+           ELSE
+              MOVE WA-IN-40-DATE-TO TO UT0030-DATE-DDMMCCYY
+              PERFORM  X700-UT0030-PARA THRU X799-EXIT
+              MOVE UT0030-BINARY-DATE TO WA-DATE-TO
+           END-IF 
+        END-IF
+************
+        IF WA-RANGE-SEARCH
+           IF WA-AMT-SEARCH OR DATEWISE-SEARCH 
+               MOVE 1 TO WA-MSG-ERR-FLAG
+           ELSE 
+               SET RANGEWISE-SEARCH TO TRUE
+           END-IF
+        ELSE
+           IF WA-AMT-SEARCH
+              IF WA-DATE-SEARCH 
+                  MOVE 1 TO WA-MSG-ERR-FLAG
+              ELSE
+                  SET AMTWISE-SEARCH TO TRUE
+              END-IF
+           ELSE
+              IF NOT WA-DATE-SEARCH
+                  SET ACCTWISE-SEARCH TO TRUE
+              ELSE 
+                  SET DATEWISE-SEARCH TO TRUE
+              END-IF
+           END-IF
+        END-IF
+************
+        IF ACCTWISE-SEARCH
+          MOVE STRT-AREA-SOC-NO TO CASV-ALT3-SOC-NO   
+          MOVE WA-IN-40-ACCT-NO   TO CASV-ALT3-ACCT-NO  
+          IF NOT MORE-SEARCH
+            MOVE 0 TO CASV-ALT3-RECNO   
+          ELSE
+            MOVE WA-IN-41-SAV-REC-NO TO CASV-ALT3-RECNO   
+          END-IF
+        END-IF 
+        IF RANGEWISE-SEARCH
+      *T08142    MOVE STRT-AREA-SOC-NO TO CASV-SOC-NO     
+      *T08142    MOVE WA-IN-40-ACCT-NO TO CASV-ACCOUNT-NO 
+T08142     MOVE STRT-AREA-SOC-NO TO CASV-ALT3-SOC-NO
+T08142     MOVE WA-IN-40-ACCT-NO TO CASV-ALT3-ACCT-NO
+          IF NOT MORE-SEARCH
+            MOVE WA-IN-40-CHQ-NUM-FROM   TO CASV-CHQ-NUMBER 
+      *T08142     MOVE 0  TO CASV-RECNO     
+T08142      MOVE 0 TO CASV-ALT3-RECNO
+          ELSE
+            MOVE WA-IN-41-SAV-CHQ-NUM TO CASV-CHQ-NUMBER 
+      *T08142     MOVE WA-IN-41-SAV-REC-NO  TO CASV-RECNO     
+T08142      MOVE WA-IN-41-SAV-REC-NO TO CASV-ALT3-RECNO
+          END-IF
+        END-IF
+        IF DATEWISE-SEARCH
+      *T08142    MOVE STRT-AREA-SOC-NO TO CASV-ALT5-SOC-NO    
+      *T08142    MOVE WA-IN-40-ACCT-NO   TO CASV-ALT5-ACCT-NO   
+T08142     MOVE STRT-AREA-SOC-NO TO CASV-ALT3-SOC-NO
+T08142     MOVE WA-IN-40-ACCT-NO TO CASV-ALT3-ACCT-NO
+          IF NOT MORE-SEARCH
+             MOVE WA-IN-40-DATE-FROM TO UT0030-DATE-DDMMCCYY
+             PERFORM  X700-UT0030-PARA THRU X799-EXIT
+             MOVE UT0030-BINARY-DATE TO CASV-ALT5-POST-DATE
+T08142                                   WA-DATE-FROM
+      *T08142      MOVE 0 TO CASV-ALT5-CHQ-NO    
+      *T08142      MOVE 0 TO CASV-ALT5-RECNO     
+T08142       MOVE 0 TO CASV-ALT3-RECNO
+          ELSE
+********     MOVE WA-IN-41-SAV-DATE TO UT0030-DATE-DDMMCCYY
+********     PERFORM  X700-UT0030-PARA THRU X799-EXIT
+********     MOVE UT0030-BINARY-DATE TO CASV-ALT5-POST-DATE
+      *T08142      MOVE WA-IN-41-SAV-DATE TO CASV-ALT5-POST-DATE 
+      *T08142      MOVE WA-IN-41-SAV-CHQ-NUM  TO CASV-ALT5-CHQ-NO    
+      *T08142      MOVE WA-IN-41-SAV-REC-NO TO CASV-ALT5-RECNO     
+T08142       MOVE WA-IN-41-SAV-REC-NO TO CASV-ALT3-RECNO
+          END-IF
+        END-IF
+        IF AMTWISE-SEARCH
+      *T08142   MOVE STRT-AREA-SOC-NO TO CASV-ALT4-SOC-NO  
+      *T08142   MOVE WA-IN-40-ACCT-NO TO CASV-ALT4-ACCT-NO 
+T08142    MOVE STRT-AREA-SOC-NO TO CASV-ALT3-SOC-NO
+T08142    MOVE WA-IN-40-ACCT-NO TO CASV-ALT3-ACCT-NO
+          IF NOT MORE-SEARCH
+             MOVE WA-IN-40-AMT-FROM TO CASV-ALT4-AMOUNT  
+      *T08142      MOVE 0  TO CASV-ALT4-RECNO   
+T08142       MOVE 0  TO CASV-ALT3-RECNO
+          ELSE
+      *T08142      MOVE WA-IN-41-SAV-AMOUNT TO CASV-ALT4-AMOUNT  
+      *T08142      MOVE WA-IN-41-SAV-REC-NO TO CASV-ALT4-RECNO   
+T08142       MOVE WA-IN-41-SAV-REC-NO TO CASV-ALT3-RECNO
+          END-IF
+        END-IF.
+        IF WA-MSG-ERR-FLAG = 1
+              MOVE 8055 TO WA-OUTPUT-ERR-MSG-NO
+        END-IF.
+       C9999-EXIT.
+       EXIT.
+      *
+       C0500-VAL-INPUT-CASM.
+        IF (WA-IN-41-SAV-CHQ-NUM = 0 AND
+           ( WA-IN-41-SAV-DATE   = 0 ) AND
+           ( WA-IN-41-SAV-REC-NO = SPACES OR ZEROS ) AND
+           ( WA-IN-41-SAV-AMOUNT = 0 ) AND 
+           ( WA-IN-41-SAV-CHQ-FRM  = 0 ) AND
+           ( WA-IN-41-SAV-REC-CODE = SPACES OR ZEROS ) AND
+           ( WA-IN-41-SAV-REC-STAT = SPACES OR ZEROS ) )
+           MOVE "N" TO WA-MORE-SEARCH
+        ELSE
+           MOVE "Y" TO WA-MORE-SEARCH
+        END-IF.
+        
+B48080******
+B48080  IF WA-IN-40-CHQ-NUM-FROM NOT = ZEROS AND SPACES
+B48080    SET WA-RANGE-SEARCH TO TRUE
+B48080    IF WA-IN-40-CHQ-NUM-TO = ZEROS OR SPACES
+B48080        MOVE 9999999999999 TO WA-CHQ-NUM-TO
+B48080     ELSE 
+B48080        MOVE WA-IN-40-CHQ-NUM-TO TO WA-CHQ-NUM-TO
+B48080     END-IF 
+B48080  END-IF
+B48080  IF WA-IN-40-AMT-FROM NOT = 0
+B48080     SET WA-AMT-SEARCH TO TRUE
+B48080     IF WA-IN-40-AMT-TO = 0
+B48080        MOVE 9999999999999 TO WA-AMT-TO
+B48080     ELSE
+B48080        MOVE WA-IN-40-AMT-TO TO WA-AMT-TO
+B48080     END-IF 
+B48080   END-IF
+B48080   IF  WA-IN-40-DATE-FROM NOT = ZEROS AND SPACES
+B48080     SET WA-DATE-SEARCH TO TRUE
+B48080     IF WA-IN-40-DATE-TO = ZEROS OR SPACES
+B48080        MOVE 99999999 TO WA-DATE-TO
+B48080     ELSE
+B48080        MOVE WA-IN-40-DATE-TO TO UT0030-DATE-DDMMCCYY
+B48080        PERFORM  X700-UT0030-PARA THRU X799-EXIT
+B48080        MOVE UT0030-BINARY-DATE TO WA-DATE-TO
+B48080     END-IF 
+B48080  END-IF
+B48080******
+B48080  IF WA-RANGE-SEARCH
+B48080     IF WA-AMT-SEARCH OR DATEWISE-SEARCH 
+B48080         MOVE 1 TO WA-MSG-ERR-FLAG
+B48080     ELSE 
+B48080         SET RANGEWISE-SEARCH TO TRUE
+B48080     END-IF
+B48080  ELSE
+B48080     IF WA-AMT-SEARCH
+B48080        IF WA-DATE-SEARCH 
+B48080            MOVE 1 TO WA-MSG-ERR-FLAG
+B48080        ELSE
+B48080            SET AMTWISE-SEARCH TO TRUE
+B48080        END-IF
+B48080     ELSE
+B48080        IF NOT WA-DATE-SEARCH
+B48080            SET ACCTWISE-SEARCH TO TRUE
+B48080        ELSE 
+B48080            SET DATEWISE-SEARCH TO TRUE
+B48080        END-IF
+B48080     END-IF
+B48080  END-IF
+B48080  
+B48080*******
+
+        IF WA-MORE-SEARCH = "N"
+           EVALUATE  WA-IN-41-CHQ-STAT
+           WHEN "02"
+              MOVE "01"  TO WA-ALT-REC-CODE
+           WHEN "03"
+              MOVE "02"  TO WA-ALT-REC-CODE
+           WHEN "04"
+              MOVE "03"  TO WA-ALT-REC-CODE
+           END-EVALUATE
+           MOVE STRT-AREA-SOC-NO  TO WA-ALT-SOC
+T08142                               CASM-SOC
+           MOVE WA-IN-40-ACCT-NO  TO WA-ALT-ACCT-NO
+T08142                               CASM-ACCT-NO
+           MOVE "00"  TO WA-ALT-REC-STATUS
+           MOVE 0  TO WA-ALT-CHQ-NO-FROM
+           MOVE 0  TO WA-ALT-CHQ-NO-TO
+           MOVE LOW-VALUES  TO WA-ALT-REC-NO
+T08142                         CASM-REC-NO
+         ELSE
+           MOVE WA-IN-41-SAV-REC-CODE  TO WA-ALT-REC-CODE
+           MOVE STRT-AREA-SOC-NO       TO WA-ALT-SOC
+T08142                                    CASM-SOC
+           MOVE WA-IN-40-ACCT-NO       TO WA-ALT-ACCT-NO
+T08142                                    CASM-ACCT-NO
+           MOVE WA-IN-41-SAV-REC-STAT  TO WA-ALT-REC-STATUS
+           MOVE WA-IN-41-SAV-CHQ-FRM   TO WA-ALT-CHQ-NO-FROM
+           MOVE WA-IN-41-SAV-CHQ-NUM   TO WA-ALT-CHQ-NO-TO
+           MOVE WA-IN-41-SAV-REC-NO    TO WA-WORK-BIN9
+           MOVE WA-WORK-4X             TO WA-ALT-REC-NO
+         END-IF.
+       C0599-EXIT.
+       EXIT.
+       
+E48130 C0600-VAL-INPUT-CABM.
+E48130  IF (WA-IN-43-SAV-CHQ-NUM = 0 AND
+E48130     ( WA-IN-43-SAV-DATE   = 0 ) AND
+E48130     ( WA-IN-43-SAV-REC-NO = SPACES OR ZEROS ) AND
+E48130     ( WA-IN-43-SAV-AMOUNT = 0 ) AND 
+E48130     ( WA-IN-43-SAV-CHQ-FRM  = 0 ) AND    
+E48130     ( WA-IN-43-SAV-REC-CODE = SPACES OR ZEROS ) AND
+E48130     ( WA-IN-43-SAV-REC-STAT = SPACES OR ZEROS ))
+E48130     MOVE "N" TO WA-MORE-SEARCH
+E48130  ELSE
+E48130     MOVE "Y" TO WA-MORE-SEARCH
+E48130  END-IF.
+E48130  IF WA-IN-43-DATE-FROM NOT = ZEROS AND SPACES
+E48130      SET WA-DATE-SEARCH TO TRUE
+E48130      IF WA-IN-43-DATE-TO = ZEROS OR SPACES
+E48130         MOVE 99999999 TO WA-DATE-TO
+E48130      ELSE
+E48130         MOVE WA-IN-43-DATE-TO TO UT0030-DATE-DDMMCCYY
+E48130         PERFORM  X700-UT0030-PARA THRU X799-EXIT
+E48130         MOVE UT0030-BINARY-DATE TO WA-DATE-TO
+E48130      END-IF 
+E48130  END-IF
+E48130        IF NOT WA-DATE-SEARCH
+E48130            SET ACCTWISE-SEARCH TO TRUE
+E48130        ELSE 
+E48130            SET DATEWISE-SEARCH TO TRUE
+E48130        END-IF
+E48130  IF WA-MORE-SEARCH = "N"
+E48130     MOVE STRT-AREA-SOC-NO       TO WA-CABM-PK-SOC-NO
+E48130     MOVE WA-IN-43-ACCT-NO       TO WA-CABM-PK-ACCT-NO
+E48130     MOVE 0                      TO WA-CABM-PK-REC-NO
+E48130   ELSE
+E48130     MOVE STRT-AREA-SOC-NO       TO WA-CABM-PK-SOC-NO
+E48130     MOVE WA-IN-43-ACCT-NO       TO WA-CABM-PK-ACCT-NO
+E48130     MOVE WA-IN-43-SAV-REC-NO    TO WA-CABM-PK-REC-NO
+E48130   END-IF.
+E48130 C0699-EXIT.
+E48130 EXIT.
+       
+       S0000-PROCESS-ENQ.
+           MOVE "N" TO WA-STOP-FLAG
+           EVALUATE  WA-IN-40-CHQ-STAT
+           WHEN "01"
+           WHEN "05"
+I48043     WHEN "06"
+             PERFORM C0000-VAL-INPUT THRU C9999-EXIT
+             PERFORM S0100-SEARCH-CASV THRU S0199-EXIT
+           WHEN "02"
+           WHEN "03"
+           WHEN "04"
+             PERFORM C0500-VAL-INPUT-CASM THRU C0599-EXIT
+             PERFORM S0200-SEARCH-CASM THRU S0299-EXIT
+B48080     WHEN "07"  
+T48088       PERFORM B035-PROC-CHQ-ACT THRU B035-EXIT            
+B48080     WHEN "08"
+B48080       PERFORM B025-ENQ-ALL-CHQS THRU B025-EXIT
+E48130     WHEN "09"
+E48130       PERFORM C670-VAL-INPUT-UTRCHQ THRU C670-EXIT
+E48130       PERFORM C770-READ-UTRCHQ THRU C770-EXIT
+E48130     WHEN "10"
+E48130       PERFORM C0600-VAL-INPUT-CABM
+E48130       PERFORM S0600-SEARCH-CABM THRU S0699-EXIT
+           WHEN OTHER 
+             MOVE 188 TO WA-OUTPUT-ERR-MSG-NO
+             MOVE 1   TO WA-MSG-ERR-FLAG
+           END-EVALUATE.
+       S9999-EXIT.
+       EXIT.
+       
+       S0100-SEARCH-CASV.
+         IF WA-MSG-ERR-FLAG = 1
+            GO TO S0199-EXIT
+         END-IF
+         MOVE  SPACES      TO WA-OUTPUT-MSG
+         MOVE  0           TO WA-IDX.
+         PERFORM S0010-FETCH-CASV THRU S0019-EXIT
+                 UNTIL WS-STOP-FLAG OR
+                       WA-MSG-ERR-FLAG = 1 OR
+                       WA-IDX >= 10
+         IF WA-MSG-ERR-FLAG = 1
+            GO TO S0199-EXIT
+         END-IF
+         IF WS-STOP-FLAG
+            IF WA-IDX = 0
+              DISPLAY "RCNF ERROR"
+              MOVE 188 TO WA-OUTPUT-ERR-MSG-NO
+              MOVE 1   TO WA-MSG-ERR-FLAG
+            END-IF
+         END-IF
+         IF WA-IDX > 0
+            MOVE  SPACES      TO WA-OUTPUT-MSG
+            PERFORM S0090-SEND-ACCT-INFO THRU S0090-EXIT
+         END-IF.
+       S0199-EXIT.
+       EXIT.
+       S0090-SEND-ACCT-INFO.
+         INITIALIZE WA-OUTPUT-MSG.
+         MOVE WA-IN-41-ACCT-NO   TO WA-OUT-ACCT-NO
+         MOVE WA-IN-41-CHQ-STAT   TO WA-OUT-CHQ-STAT
+         MOVE WA-IN-41-CHQ-NUM-FROM   TO WA-OUT-CHQ-NUM-FROM
+         MOVE WA-IN-41-CHQ-NUM-TO   TO WA-OUT-CHQ-NUM-TO
+         MOVE WA-IN-41-AMT-FROM   TO WA-OUT-AMT-FROM
+         MOVE WA-IN-41-AMT-TO   TO WA-OUT-AMT-TO
+         MOVE WA-IN-41-DATE-FROM   TO WA-OUT-DATE-FROM
+         MOVE WA-IN-41-DATE-TO   TO WA-OUT-DATE-TO
+         MOVE WA-SAVE-CHQ-NUM TO WA-OUT-SAV-CHQ-NUM
+B48080   IF WA-IN-41-CHQ-STAT = "08" OR "07"
+B48080      MOVE WA-SERIAL-NO TO WA-OUT-SAV-CHQ-NUM 
+                                 WA-IN-41-SAV-CHQ-NUM
+B48080   END-IF
+         MOVE WA-SAVE-DATE   TO WA-OUT-SAV-DATE
+K71486   IF ( STRT-AREA-TRN-NO = 50240 OR 50241 )
+K71486      AND ( WA-IN-40-CHQ-STAT = '07' )
+K71486      MOVE WA-SAVE-REC-NO-T TO WA-OUT-SAV-REC-NO
+K71486   ELSE
+            MOVE WA-SAVE-REC-NO TO WA-OUT-SAV-REC-NO
+K71486   END-IF
+         MOVE WA-SAVE-AMOUNT TO WA-OUT-SAV-AMOUNT
+         MOVE WA-SAVE-CHQ-FRM TO WA-OUT-SAV-CHQ-FRM
+	 IF WA-IN-41-CHQ-STAT = "07"
+	    MOVE WA-IN-41-SAV-CHQ-FRM TO WA-OUT-SAV-CHQ-FRM
+         END-IF
+         MOVE WA-SAVE-REC-CODE TO WA-OUT-SAV-REC-CODE
+         MOVE WA-SAVE-REC-STAT TO WA-OUT-SAV-REC-STAT
+         PERFORM X800-GET-CBAR-CHQ-DET  THRU X899-EXIT
+         MOVE CBAR-CHEQUE-BOOK-TYPE  TO WA-OUT-CHBK-TYPE
+         MOVE WA-CONSUMPTION-LEVEL TO WA-OUT-CHBK-UTIL
+         MOVE 1                 TO WA-FORM
+         MOVE 2                 TO STRT-AREA-IEXEC-CNTL
+         MOVE 998               TO WA-OUTPUT-ERR-MSG-NO
+         MOVE 50241             TO STRT-AREA-TRN-NO
+         MOVE LENGTH OF WA-OUT-DETAILS TO WA-OUTPUT-MSG-LENGTH
+         PERFORM S0020-SEND THRU S0029-EXIT.
+       S0090-EXIT.
+       EXIT.
+
+E48130 S1110-SEND-ACCT-INFO.
+E48130   MOVE WA-IN-43-ACCT-NO      TO WA-43-OUT-ACCT-NO
+E48130   MOVE WA-IN-43-CHQ-STAT     TO WA-43-OUT-CHQ-STAT
+E48130   MOVE WA-IN-43-CHQ-NUM-FROM TO WA-43-OUT-CHQ-NUM-FROM
+E48130   MOVE WA-IN-43-CHQ-NUM-TO   TO WA-43-OUT-CHQ-NUM-TO
+E48130   MOVE WA-IN-43-AMT-FROM     TO WA-43-OUT-AMT-FROM
+E48130   MOVE WA-IN-43-AMT-TO       TO WA-43-OUT-AMT-TO
+E48130   MOVE WA-IN-43-DATE-FROM    TO WA-43-OUT-DATE-FROM
+E48130   MOVE WA-IN-43-DATE-TO      TO WA-43-OUT-DATE-TO
+E48130   MOVE WA-SAVE-CHQ-NUM       TO WA-43-OUT-SAV-CHQ-NUM
+E48130   MOVE WA-SAVE-DATE          TO WA-43-OUT-SAV-DATE
+E48130   MOVE WA-SAVE-REC-NO        TO WA-43-OUT-SAV-REC-NO
+E48130   MOVE WA-SAVE-AMOUNT        TO WA-43-OUT-SAV-AMOUNT
+E48130   MOVE WA-SAVE-CHQ-FRM       TO WA-43-OUT-SAV-CHQ-FRM
+E48130   MOVE WA-IN-43-SAV-CHQ-FRM  TO WA-43-OUT-SAV-CHQ-FRM
+E48130   MOVE WA-SAVE-REC-CODE      TO WA-43-OUT-SAV-REC-CODE
+E48130   MOVE WA-SAVE-REC-STAT      TO WA-43-OUT-SAV-REC-STAT
+E48130   PERFORM X801-GET-CBAR-CHQ-DET  THRU X891-EXIT
+E48130   MOVE CBAR-CHEQUE-BOOK-TYPE TO WA-43-OUT-CHBK-TYPE
+E48130   MOVE WA-CONSUMPTION-LEVEL  TO WA-43-OUT-CHBK-UTIL
+E48130   MOVE 6                     TO STRT-AREA-IEXEC-CNTL
+E48130   MOVE 998                   TO WA-OUTPUT-ERR-MSG-NO
+E48130   MOVE 50243                 TO STRT-AREA-TRN-NO
+E48130   COMPUTE WA-OUTPUT-MSG-50240 = ( 199 * WA-IDX ) + 170.
+E48130   MOVE WA-OUTPUT-MSG-50240   TO WA-OUTPUT-MSG-LENGTH
+E48130   PERFORM S0020-SEND THRU S0029-EXIT.
+E48130 S1110-EXIT.
+E48130 EXIT.
+
+       S0010-FETCH-CASV.
+         EVALUATE TRUE
+           WHEN ACCTWISE-SEARCH 
+              MOVE 2 TO DBIOMOD-KEY-NO
+              MOVE CASV-ALTKEY-3    TO DBIOMOD-KEY  
+           WHEN RANGEWISE-SEARCH
+      *T08142       MOVE 0 TO DBIOMOD-KEY-NO
+T08142        MOVE 2 TO DBIOMOD-KEY-NO 
+      *T08142       MOVE CASV-KEY-AREA    TO DBIOMOD-KEY  
+T08142        MOVE CASV-ALTKEY-3    TO DBIOMOD-KEY
+           WHEN AMTWISE-SEARCH  
+      *T08142       MOVE 3 TO DBIOMOD-KEY-NO
+T08142        MOVE 2 TO DBIOMOD-KEY-NO 
+      *T08142       MOVE CASV-ALTKEY-4    TO DBIOMOD-KEY  
+T08142        MOVE CASV-ALTKEY-3    TO DBIOMOD-KEY
+           WHEN DATEWISE-SEARCH 
+      *T08142       MOVE 4 TO DBIOMOD-KEY-NO
+T08142        MOVE 2 TO DBIOMOD-KEY-NO 
+      *T08142       MOVE CASV-ALTKEY-5    TO DBIOMOD-KEY  
+T08142        MOVE CASV-ALTKEY-3    TO DBIOMOD-KEY
+           WHEN OTHER
+              MOVE 1 TO WA-MSG-ERR-FLAG
+              GO TO S0019-EXIT
+         END-EVALUATE
+         PERFORM D0010-DBIO-CASV THRU D0019-EXIT
+         IF ( DBIOMOD-STAT NOT = "****" ) OR 
+            ( CASV-ACCOUNT-NO NOT = WA-IN-40-ACCT-NO )
+              IF WA-IDX = 0
+                DISPLAY "RCNF ERROR"
+                MOVE 188 TO WA-OUTPUT-ERR-MSG-NO
+                MOVE 1   TO WA-MSG-ERR-FLAG
+              END-IF
+              SET  WS-STOP-FLAG TO TRUE
+              GO TO S0019-EXIT
+         END-IF
+         IF WS-STOP-FLAG
+            GO TO S0019-EXIT
+         END-IF.
+         PERFORM S0020-VAL-CASV THRU S0020-EXIT
+         IF WA-MSG-ERR-FLAG = 1
+            MOVE 1 TO WA-MSG-ERR-FLAG
+            MOVE 188 TO WA-OUTPUT-ERR-MSG-NO
+            GO TO S0019-EXIT
+         END-IF.
+         IF WS-STOP-FLAG
+            GO TO S0019-EXIT
+         END-IF.
+         MOVE CASV-PROCESS-CODE TO WA-CASM-REC-CODE
+         EVALUATE WA-IN-41-CHQ-STAT
+         WHEN "01"
+SSSSSS*-------------------------------------------------
+           PERFORM S0011-FETCH-OLRR THRU S0011-EXIT
+           IF WA-PENDING-SKIP-REC = "Y"
+                           SET WS-SKIP-FLAG TO TRUE
+           MOVE "N" TO WA-PENDING-SKIP-REC
+          ELSE
+SSSSSS*------------------------------------------------
+           IF WA-PRESENTED-REC
+B48080        IF CASV-STAT-INACTIVE
+B48080        SET WS-SKIP-FLAG TO TRUE
+B48080        ELSE
+                 SET WS-DISP-FLAG TO TRUE           
+B48080        END-IF   
+           ELSE
+              SET WS-SKIP-FLAG TO TRUE
+           END-IF
+SSSSSS*------------------------------------------------
+           END-IF
+SSSSSS*------------------------------------------------
+         WHEN "05"
+           IF WA-CERTIFIED-REC
+H48028        PERFORM D000-CHECK-STOP THRU D099-EXIT
+H48028        IF WS-BAN-FLAG  = 1
+H48028           SET WS-SKIP-FLAG TO TRUE
+H48028        ELSE
+T08142          IF WA-PENDING-SKIP-REC = "Y"
+T08142                          SET WS-SKIP-FLAG TO TRUE
+T08142             MOVE "N" TO WA-PENDING-SKIP-REC
+T08142          ELSE
+                 SET WS-DISP-FLAG TO TRUE
+T08142          END-IF
+H48028        END-IF
+           ELSE
+              SET WS-SKIP-FLAG TO TRUE
+           END-IF
+I48043   WHEN "06"
+I48043     IF WA-CANCEL-REC
+J48043        IF CASV-STAT-INACTIVE
+J48043           SET WS-SKIP-FLAG TO TRUE
+J48043        ELSE
+T08142           IF WA-PENDING-SKIP-REC = "Y"
+T08142                           SET WS-SKIP-FLAG TO TRUE
+T08142              MOVE "N" TO WA-PENDING-SKIP-REC
+T08142           ELSE
+I48043           SET WS-DISP-FLAG TO TRUE
+T08142           END-IF
+J48043        END-IF
+I48043     ELSE
+I48043        SET WS-SKIP-FLAG TO TRUE
+I48043    END-IF
+
+B48080   WHEN "08"
+B48080        SET WS-DISP-FLAG TO TRUE
+
+         WHEN OTHER
+              SET WS-SKIP-FLAG TO TRUE
+         END-EVALUATE
+         IF WS-DISP-FLAG
+            PERFORM S1000-SEND-ROW-INFO THRU S1099-EXIT
+         END-IF
+         IF WA-IDX = 10
+            SET WS-STOP-FLAG TO TRUE
+         END-IF.
+       S0019-EXIT.
+       EXIT.
+       S0020-VAL-CASV.
+         EVALUATE TRUE
+           WHEN ACCTWISE-SEARCH
+              MOVE STRT-AREA-SOC-NO TO CASV-ALT3-SOC-NO
+              MOVE CASV-ACCOUNT-NO   TO CASV-ALT3-ACCT-NO
+              MOVE CASV-RECNO TO CASV-ALT3-RECNO
+              IF ( CASV-ACCOUNT-NO NOT = WA-IN-40-ACCT-NO )
+                 SET WS-STOP-FLAG TO TRUE
+              END-IF
+           WHEN RANGEWISE-SEARCH
+T08142        MOVE STRT-AREA-SOC-NO TO CASV-ALT3-SOC-NO
+T08142        MOVE CASV-ACCOUNT-NO  TO CASV-ALT3-ACCT-NO
+T08142        MOVE CASV-RECNO TO CASV-ALT3-RECNO
+      *T08142       IF CASV-CHQ-NUMBER > WA-CHQ-NUM-TO
+      *T08142          SET WS-STOP-FLAG TO TRUE
+      *T08142       END-IF
+T08142   IF RANGEWISE-SEARCH
+T08142     IF CASV-CHQ-NUMBER >= WA-IN-40-CHQ-NUM-FROM AND
+T08142        CASV-CHQ-NUMBER  <= WA-IN-40-CHQ-NUM-TO
+T08142        SET WS-DISP-FLAG TO TRUE
+T08142     ELSE
+T08142        SET WS-SKIP-FLAG TO TRUE
+T08142     END-IF
+T08142   END-IF
+           WHEN AMTWISE-SEARCH
+      *T08142       MOVE STRT-AREA-SOC-NO TO CASV-ALT4-SOC-NO
+      *T08142       MOVE CASV-ACCOUNT-NO TO CASV-ALT4-ACCT-NO
+      *T08142       MOVE CASV-AMOUNT TO CASV-ALT4-AMOUNT
+      *T08142       MOVE CASV-RECNO  TO CASV-ALT4-RECNO
+T08142        MOVE STRT-AREA-SOC-NO TO CASV-ALT3-SOC-NO
+T08142        MOVE CASV-ACCOUNT-NO  TO CASV-ALT3-ACCT-NO
+T08142        MOVE CASV-RECNO TO CASV-ALT3-RECNO
+      *T08142       IF CASV-AMOUNT > WA-AMT-TO
+      *T08142          SET WS-STOP-FLAG TO TRUE
+      *T08142       END-IF
+T08142        MOVE "N" TO WA-PENDING-SKIP-REC
+T08142        IF CASV-AMOUNT >= WA-IN-40-AMT-FROM AND
+T08142           CASV-AMOUNT <= WA-IN-40-AMT-TO
+T08142           SET WS-DISP-FLAG TO TRUE
+T08142        ELSE
+T08142           SET WS-SKIP-FLAG TO TRUE
+T08142           MOVE "Y" TO WA-PENDING-SKIP-REC
+T08142        END-IF   
+           WHEN DATEWISE-SEARCH
+      *T08142       MOVE STRT-AREA-SOC-NO TO CASV-ALT5-SOC-NO
+      *T08142       MOVE CASV-ACCOUNT-NO  TO CASV-ALT5-ACCT-NO
+      *T08142       MOVE CASV-POST-DATE  TO CASV-ALT5-POST-DATE
+      *T08142       MOVE CASV-CHQ-NUMBER TO CASV-ALT5-CHQ-NO
+      *T08142       MOVE CASV-RECNO TO CASV-ALT5-RECNO
+T08142        MOVE STRT-AREA-SOC-NO TO CASV-ALT3-SOC-NO
+T08142        MOVE CASV-ACCOUNT-NO  TO CASV-ALT3-ACCT-NO
+T08142        MOVE CASV-RECNO TO CASV-ALT3-RECNO
+T08142        MOVE "N" TO WA-PENDING-SKIP-REC
+      *T08142       IF CASV-POST-DATE > WA-DATE-TO
+      *T08142          SET WS-STOP-FLAG TO TRUE
+      *T08142       END-IF
+T08142        IF CASV-POST-DATE >= WA-DATE-FROM AND
+T08142           CASV-POST-DATE <= WA-DATE-TO 
+T08142           SET WS-DISP-FLAG TO TRUE
+T08142        ELSE
+T08142           SET WS-SKIP-FLAG TO TRUE
+T08142           MOVE "Y" TO WA-PENDING-SKIP-REC
+T08142        END-IF   
+         END-EVALUATE.
+******** IF NOT WS-STOP-FLAG
+********    ADD 1 TO WA-IDX
+******** END-IF.
+       S0020-EXIT.
+       EXIT.
+       D0010-DBIO-CASV.
+          MOVE "READNEXT"  TO DBIOMOD-FUNCTION
+          MOVE "CASV"      TO DBIOMOD-FILE
+                             DBIOMOD-SUFFIX
+          MOVE "DBIO"      TO DBIOMOD-PREFIX
+          MOVE  SPACES     TO DBIOMOD-RELEASE-LOCK
+                              DBIOMOD-ACCESS-COMMAND
+                              DBIOMOD-ACCESS-COND
+                              DBIOMOD-STATUS
+          CALL DBIOMODNAME USING DBIOMOD-FILE
+                                DBIOMOD-KEY
+                                CASV-REC       
+                                DBIOMOD-FUNCTION
+                                DBIOMOD-KEY-NO
+                                DBIOMOD-RELEASE-LOCK
+                                DBIOMOD-ACCESS-COMMAND
+                                DBIOMOD-ACCESS-COND
+                                DBIOMOD-STATUS.
+       D0019-EXIT.
+           EXIT.
+       D0510-DBIO-CASM.
+          MOVE "READNEXT"  TO DBIOMOD-FUNCTION
+          MOVE "CASM"      TO DBIOMOD-FILE
+                             DBIOMOD-SUFFIX
+          MOVE "DBIO"      TO DBIOMOD-PREFIX
+          MOVE  SPACES     TO DBIOMOD-RELEASE-LOCK
+                              DBIOMOD-ACCESS-COMMAND
+                              DBIOMOD-ACCESS-COND
+                              DBIOMOD-STATUS
+          CALL DBIOMODNAME USING DBIOMOD-FILE
+                                DBIOMOD-KEY
+                                CASM-REC
+                                DBIOMOD-FUNCTION
+                                DBIOMOD-KEY-NO
+                                DBIOMOD-RELEASE-LOCK
+                                DBIOMOD-ACCESS-COMMAND
+                                DBIOMOD-ACCESS-COND
+                                DBIOMOD-STATUS.
+       D0519-EXIT.
+         EXIT.
+       D0520-DBIO-CABM.
+          MOVE "CABM"      TO DBIOMOD-FILE
+                              DBIOMOD-SUFFIX
+          MOVE "DBIO"      TO DBIOMOD-PREFIX
+          MOVE  SPACES     TO DBIOMOD-RELEASE-LOCK
+                              DBIOMOD-ACCESS-COMMAND
+                              DBIOMOD-ACCESS-COND
+                              DBIOMOD-STATUS
+          CALL DBIOMODNAME USING DBIOMOD-FILE
+                                DBIOMOD-KEY
+                                CABM-REC
+                                DBIOMOD-FUNCTION
+                                DBIOMOD-KEY-NO
+                                DBIOMOD-RELEASE-LOCK
+                                DBIOMOD-ACCESS-COMMAND
+                                DBIOMOD-ACCESS-COND
+                                DBIOMOD-STATUS.
+       D0529-EXIT.
+         EXIT.
+       D0900-DBIO-CBAR.
+         MOVE "CBAR"           TO DBIOMOD-FILE
+                                  DBIOMOD-SUFFIX.
+         MOVE "DBIO"           TO DBIOMOD-PREFIX.
+         MOVE CBAR-KEY         TO DBIOMOD-KEY.
+         MOVE ZEROES           TO DBIOMOD-KEY-NO.
+         MOVE SPACES           TO DBIOMOD-RELEASE-LOCK
+                                  DBIOMOD-STATUS
+                                  DBIOMOD-ACCESS-COMMAND
+                                  DBIOMOD-ACCESS-COND.
+         CALL DBIOMODNAME USING
+                                  DBIOMOD-FILE
+                                  DBIOMOD-KEY
+                                  CBAR-REC
+                                  DBIOMOD-FUNCTION
+                                  DBIOMOD-KEY-NO
+                                  DBIOMOD-RELEASE-LOCK
+                                  DBIOMOD-ACCESS-COMMAND
+                                  DBIOMOD-ACCESS-COND
+                                  DBIOMOD-STATUS.
+       D0909-EXIT.
+         EXIT.
+       D1000-DBIO-CHTY.
+         MOVE "CHTY"               TO DBIOMOD-FILE
+                                      DBIOMOD-SUFFIX.
+         MOVE "DBIO"               TO DBIOMOD-PREFIX.
+         MOVE CHTY-KEY             TO DBIOMOD-KEY.
+         MOVE "READ"               TO DBIOMOD-FUNCTION.
+         MOVE ZEROES               TO DBIOMOD-KEY-NO.
+         MOVE SPACES               TO DBIOMOD-RELEASE-LOCK
+                                      DBIOMOD-ACCESS-COMMAND
+                                      DBIOMOD-ACCESS-COND
+                                      DBIOMOD-STATUS.
+     
+         CALL DBIOMODNAME USING
+                              DBIOMOD-FILE
+                              DBIOMOD-KEY
+                              CHTY-REC
+                              DBIOMOD-FUNCTION
+                              DBIOMOD-KEY-NO
+                              DBIOMOD-RELEASE-LOCK
+                              DBIOMOD-ACCESS-COMMAND
+                              DBIOMOD-ACCESS-COND
+                              DBIOMOD-STATUS.
+       D1009-EXIT.
+         EXIT.
+       X600-UT0020-PARA.
+           CALL "UT0020" USING UT0020-FUNCTION UT0020-DATE-AREA
+                               UT0020-BINARY-DATE.
+       X609-EXIT.
+           EXIT.
+       X700-UT0030-PARA.
+          MOVE 1           TO UT0030-FUNCTION
+          CALL "UT0030" USING UT0030-FUNCTION
+                              UT0030-DATE-AREA
+                              UT0030-BINARY-DATE.
+       X799-EXIT.
+       EXIT.
+       X800-GET-CBAR-CHQ-DET.
+           MOVE STRT-AREA-SOC-NO      TO CBAR-SOC-NO
+           MOVE WA-IN-40-ACCT-NO      TO CBAR-ACCT-NO
+           MOVE "READ"                TO DBIOMOD-FUNCTION
+           PERFORM D0900-DBIO-CBAR THRU D0909-EXIT
+           IF DBIOMOD-STAT NOT = "****"
+              DISPLAY "CA0012(X800): CBAR READ ERROR FOR ACCT " 
+                      WA-IN-40-ACCT-NO
+              MOVE SPACES TO CBAR-REC
+           ELSE 
+           IF INVM-CHQ-BOOK-FORM NOT = 'CC' AND 'PC'
+           MOVE SPACES TO CHTY-REC
+           MOVE STRT-AREA-SOC-NO       TO CHTY-INST-NO
+           MOVE CBAR-CHEQUE-BOOK-TYPE  TO CHTY-BOOK-TYPE
+           PERFORM D1000-DBIO-CHTY THRU D1009-EXIT
+********** IF DBIOMOD-STAT NOT = "MRNF" AND "****"
+**********    MOVE 155 TO WA-OUTPUT-ERR-MSG-NO
+**********    MOVE 1   TO WA-MSG-ERR-FLAG
+**********    GO TO Z709-EXIT
+********** END-IF
+********** IF DBIOMOD-STAT = "MRNF"
+**********    MOVE 188 TO WA-OUTPUT-ERR-MSG-NO
+**********    MOVE 1   TO WA-MSG-ERR-FLAG
+**********    GO TO Z709-EXIT
+********** END-IF.
+              COMPUTE WA-DENOM = CHTY-LEAVES-PER-BK    *
+                                   CBAR-NO-OF-BOOKS
+F48088*       COMPUTE WA-LEAVES-CNSUMED = CBAR-CHQ-LEAVES-USED
+F48088*                          + INVM-CAS-CHQ-STOP-IND
+F48088        MOVE CBAR-CHQ-LEAVES-USED TO  WA-LEAVES-CNSUMED 
+              COMPUTE WA-NUM   = CBAR-CHQ-LEAVES-ISSUED -
+                                 WA-LEAVES-CNSUMED
+              COMPUTE WA-CONSUMPTION-LEVEL = 100 -
+                                     ((WA-NUM / WA-DENOM) * 100)
+           ELSE 
+              MOVE 0 TO WA-CONSUMPTION-LEVEL
+           END-IF
+           END-IF.
+       X899-EXIT.
+         EXIT.
+
+E48130 X801-GET-CBAR-CHQ-DET.
+E48130     MOVE STRT-AREA-SOC-NO      TO CBAR-SOC-NO
+E48130     MOVE WA-IN-43-ACCT-NO      TO CBAR-ACCT-NO
+E48130     MOVE "READ"                TO DBIOMOD-FUNCTION
+E48130     PERFORM D0900-DBIO-CBAR THRU D0909-EXIT
+E48130     IF DBIOMOD-STAT NOT = "****"
+E48130        DISPLAY "CA0012(X800): CBAR READ ERROR FOR ACCT "
+E48130                WA-IN-40-ACCT-NO
+E48130        MOVE SPACES TO CBAR-REC
+E48130     ELSE
+E48130     IF INVM-CHQ-BOOK-FORM NOT = 'CC' AND 'PC'
+E48130        MOVE SPACES TO CHTY-REC
+E48130        MOVE STRT-AREA-SOC-NO       TO CHTY-INST-NO
+E48130        MOVE CBAR-CHEQUE-BOOK-TYPE  TO CHTY-BOOK-TYPE
+E48130        PERFORM D1000-DBIO-CHTY THRU D1009-EXIT
+E48130        COMPUTE WA-DENOM = CHTY-LEAVES-PER-BK    *
+E48130                             CBAR-NO-OF-BOOKS
+E48130        MOVE CBAR-CHQ-LEAVES-USED TO  WA-LEAVES-CNSUMED
+E48130        COMPUTE WA-NUM   = CBAR-CHQ-LEAVES-ISSUED -
+E48130                           WA-LEAVES-CNSUMED
+E48130        COMPUTE WA-CONSUMPTION-LEVEL = 100 -
+E48130                               ((WA-NUM / WA-DENOM) * 100)
+E48130     ELSE
+E48130        MOVE 0 TO WA-CONSUMPTION-LEVEL
+E48130     END-IF
+E48130     END-IF.
+E48130 X891-EXIT.
+E48130   EXIT.
+
+       X1000-GET-INVM.
+         INITIALIZE INVM-RECORD.
+         MOVE STRT-AREA-SOC-NO     TO INVM-SOC-NO.
+         MOVE WA-IN-40-ACCT-NO     TO INVM-MEMB-CUST-AC
+         MOVE 01                   TO DBIO-CALL-FUNC.
+         MOVE SPACES               TO DBIO-CALL-STATUS.
+         MOVE "INVM"               TO DBIO-CALL-SYS-AREA.
+         MOVE INVM-KEY             TO DBIO-CALL-KEY-AREA.
+         CALL "DBIO"         USING    DBIO-CALL-PARAM
+                                      DBIO-CALL-SYS-AREA
+                                      DBIO-CALL-KEY-AREA
+                                      DBIO-CALL-STATUS
+                                      INVM-RECORD
+                                      DBIO-CALL-REFER-AREA.
+         IF DBIO-CALL-STATUS NOT = "****"
+           MOVE 1        TO WA-MSG-ERR-FLAG
+           MOVE 108      TO WA-OUTPUT-ERR-MSG-NO
+           DISPLAY "CA0012(X1000):INVM READ ERR"
+                    WA-IN-40-ACCT-NO
+           GO TO X1009-EXIT
+         END-IF.
+D48088   IF INVM-CURR-STATUS = '03'
+D48088      MOVE 7614  TO WA-OUTPUT-ERR-MSG-NO
+D48088      MOVE 1     TO WA-MSG-ERR-FLAG
+D48088      GO TO A9999-EXIT
+D48088   END-IF.
+       X1009-EXIT.
+         EXIT.
+       X1010-GET-TXOP.
+         MOVE TXOP-CAS-AREA TO UTTXOPCA-CALL-ID-SUFFIX
+         PERFORM X1020-RETRIEVE-TXOP THRU X1029-EXIT.
+******** MOVE  UTTXOPCA-TEXT  TO WA-OUT-DATA-FROM.
+       X1019-EXIT.
+       EXIT.
+       X1020-RETRIEVE-TXOP.
+            MOVE WA-PROGRAM-NAME     TO UTTXOPCA-CALL-ID-PREFIX
+            MOVE 02                TO UTTXOPCA-CALL-CODE.
+            MOVE STRT-AREA-SOC-NO  TO UTTXOPCA-CALL-SOC-NO.
+            MOVE STRT-AREA-TELLER-LANG
+                                   TO UTTXOPCA-CALL-LANGUAGE-CODE.
+            MOVE WA-PROGRAM-NAME    TO UTTXOPCA-CALLING-PROG.
+
+            CALL "UTTXOP" USING
+                                      UTTXOPCA-CALL-AREA.
+            IF NOT UTTXOPCA-GOOD-RETURN
+               MOVE UT8500CA-FUNC-NORMAL-DISPLAY TO UT8500CA-CALL-CODE
+               MOVE SPACES TO UT8500CA-INPUT-MSG
+               STRING "CA0000:(U9400) - INVALID CALL TO UTTXOP, "
+                      "KEY:"      UTTXOPCA-KEY
+                      ", STATUS:" UTTXOPCA-STATUS
+                   DELIMITED BY SIZE INTO UT8500CA-INPUT-MSG
+               CALL "UT8500" USING
+
+                                   UT8500CA-AREA.
+       X1029-EXIT.
+         EXIT.
+       S0020-SEND.
+          CALL "FT0000" USING
+                         STARTAREA
+                         WA-INPUT-MESSAGE-AREA
+                         WA-OUTPUT-MESSAGE-AREA.
+       S0029-EXIT.
+        EXIT.
+
+       S1000-SEND-ROW-INFO.
+
+T08142    IF RANGEWISE-SEARCH
+T08142      IF CASV-CHQ-NUMBER >= WA-IN-40-CHQ-NUM-FROM AND
+T08142         CASV-CHQ-NUMBER  <= WA-IN-40-CHQ-NUM-TO
+T08142         CONTINUE
+T08142      ELSE
+T08142         GO TO S1099-EXIT 
+T08142      END-IF
+T08142    END-IF
+
+         ADD 1 TO WA-IDX
+         INITIALIZE WA-OUTPUT-MSG.
+         MOVE CASV-CHQ-NUMBER   TO WA-GRID-CHQ-NUM-FROM
+         MOVE CASV-CHQ-NUMBER   TO WA-GRID-CHQ-NUM-TO
+                                    WA-SAVE-CHQ-NUM
+         SET TXOP-AREA-CASV TO TRUE
+         MOVE CASV-PROCESS-CODE TO WA-GRID-CHQ-STAT
+                                   TXOP-CAS-SUFF
+         PERFORM X1010-GET-TXOP THRU X1019-EXIT
+         MOVE  UTTXOPCA-TEXT  TO WA-GRID-CHQ-STAT
+******** MOVE "0000"    TO WA-GRID-CHQ-TYPE
+         MOVE 0    TO WA-GRID-CHQ-PICKUP-BRCH
+B48080   MOVE SPACES      TO  WA-GRID-CHQ-PICKUP-BRCH
+B48080                        WA-GRID-USER-PROHIBI.
+I48043*B48080   IF CASV-PROCESS-CODE = "01" OR "12" OR "10" 
+I48043      MOVE CASV-TELL-AND-BR TO UPTELLCA-TELLER-BRANCH
+I48043      CALL "UT0021" USING UPTELLCA-PARAM-1
+I48043                          UPTELLCA-PARAM-2
+I48043*B48080      MOVE UPTELLCA-BRCH TO WA-GRID-CHQ-PICKUP-BRCH
+P48080      MOVE SPACES        TO WA-COD-DES-BRANH
+B48080      MOVE UPTELLCA-BRCH TO WA-CHQ-PICKUP-BRCH
+            MOVE CASV-SOC-NO   TO WA-SOC-NO
+            
+B48080      PERFORM S2501-GET-BRHM THRU S2599-EXIT
+B48080*P48080      MOVE UTBRHMRA-BR-NAME  TO  WA-GRID-CHQ-PICKUP-BRCH
+P48080      MOVE UPTELLCA-BRCH     TO  WA-COD-BRANCH
+P48080      MOVE UTBRHMRA-BR-NAME  TO  WA-DES-BRANCH
+P48080      MOVE ":"               TO  WA-DOBLE-1
+P48080      MOVE WA-COD-DES-BRANH  TO  WA-GRID-CHQ-PICKUP-BRCH
+
+
+B48080      MOVE CASV-SOC-NO     TO WA-TELLER-SOC
+B48080      MOVE UPTELLCA-TELR   TO WA-TELLER-NO
+B48080      PERFORM S6300-READ-TELLER THRU S6399-EXIT
+B48080      MOVE TELM-TELLER-NAME  TO  WA-GRID-USER-PROHIBI
+
+I48043*B48080   END-IF
+
+B48080   MOVE SPACES        TO WA-GRID-TIPO-PROHIBI
+
+B48080*  MOVE CASV-CHQ-NUMBER   TO WA-GRID-CHQ-LST-NUM
+         MOVE CASV-POST-DATE    TO UT0020-BINARY-DATE
+                                   WA-SAVE-DATE
+         MOVE 1                 TO UT0020-FUNCTION
+         PERFORM X600-UT0020-PARA THRU X609-EXIT
+         MOVE UT0020-DATE-DDMMCCYY TO WA-GRID-CHQ-DATE
+         MOVE CASV-RECNO        TO WA-SAVE-REC-NO    
+         MOVE CASV-AMOUNT    TO WA-GRID-CHQ-AMOUNT
+                                WA-SAVE-AMOUNT
+         MOVE 3733 TO WA-OUTPUT-MSG-LENGTH      
+         MOVE LENGTH OF WA-OUT-DATA TO WA-OUTPUT-MSG-LENGTH
+         ADD 1 TO WA-OUTPUT-MSG-LENGTH
+         MOVE 2 TO WA-FORM
+         IF WA-SCR-NUM = 1
+            MOVE 0 TO STRT-AREA-IEXEC-CNTL
+         ELSE
+            MOVE 4 TO STRT-AREA-IEXEC-CNTL
+            MOVE 1 TO WA-SCR-NUM
+         END-IF
+         MOVE 50241 TO STRT-AREA-TRN-NO
+         MOVE 998 TO WA-OUTPUT-ERR-MSG-NO
+         PERFORM S0020-SEND THRU S0029-EXIT.
+       S1099-EXIT.
+       EXIT.
+       S0200-SEARCH-CASM.
+         IF WA-MSG-ERR-FLAG = 1
+            GO TO S0299-EXIT
+         END-IF
+         MOVE  SPACES      TO WA-OUTPUT-MSG
+         MOVE  0           TO WA-IDX.
+         PERFORM S0510-FETCH-CASM THRU S0519-EXIT
+                 UNTIL WS-STOP-FLAG OR
+                       WA-MSG-ERR-FLAG = 1 OR
+                       WA-IDX >= 10
+         IF WA-MSG-ERR-FLAG = 1
+            GO TO S0299-EXIT
+         END-IF
+         IF WS-STOP-FLAG
+            IF WA-IDX = 0
+              DISPLAY "RCNF ERROR"
+              MOVE 188 TO WA-OUTPUT-ERR-MSG-NO
+              MOVE 1   TO WA-MSG-ERR-FLAG
+            END-IF
+         END-IF
+         IF WA-IDX > 0
+            MOVE  SPACES      TO WA-OUTPUT-MSG
+            PERFORM S0090-SEND-ACCT-INFO THRU S0090-EXIT
+         END-IF.
+       S0299-EXIT.
+       EXIT.
+       S0510-FETCH-CASM.
+      *T08142   MOVE 1 TO DBIOMOD-KEY-NO
+T08142      MOVE 0 TO DBIOMOD-KEY-NO
+T08142      MOVE CASM-KEY TO DBIOMOD-KEY
+         PERFORM D0510-DBIO-CASM THRU D0519-EXIT
+         IF ( DBIOMOD-STAT NOT = "****" ) OR
+            ( CASM-ACCT-NO NOT = WA-IN-40-ACCT-NO ) 
+              IF WA-IDX = 0
+                DISPLAY "RCNF ERROR"
+                MOVE 188 TO WA-OUTPUT-ERR-MSG-NO
+                MOVE 1   TO WA-MSG-ERR-FLAG
+              END-IF
+              SET  WS-STOP-FLAG TO TRUE
+              GO TO S0519-EXIT
+         END-IF
+         IF WS-STOP-FLAG
+            GO TO S0519-EXIT
+         END-IF.
+         PERFORM S0520-VAL-CASM THRU S0520-EXIT
+         IF WA-MSG-ERR-FLAG = 1
+            MOVE 1 TO WA-MSG-ERR-FLAG
+            MOVE 188 TO WA-OUTPUT-ERR-MSG-NO
+            GO TO S0519-EXIT
+         END-IF.
+         IF WS-STOP-FLAG
+            GO TO S0519-EXIT
+         END-IF.
+         IF WS-DISP-FLAG
+           PERFORM S1500-SEND-ROW-INFO THRU S1599-EXIT
+         END-IF.
+         IF WA-IDX = 10
+            SET WS-STOP-FLAG TO TRUE
+         END-IF.
+       S0519-EXIT.
+       EXIT.
+       S0520-VAL-CASM.
+T08142   MOVE STRT-AREA-SOC-NO  TO CASM-SOC
+T08142   MOVE WA-IN-40-ACCT-NO  TO CASM-ACCT-NO
+         MOVE STRT-AREA-SOC-NO  TO WA-ALT-SOC         
+         MOVE WA-IN-40-ACCT-NO  TO WA-ALT-ACCT-NO     
+         MOVE CASM-REC-CODE  TO WA-ALT-REC-CODE    
+                              WA-CASM-REC-CODE
+         MOVE CASM-REC-STATUS  TO WA-ALT-REC-STATUS  
+         MOVE CASM-CHQ-NO-FROM  TO WA-ALT-CHQ-NO-FROM 
+         MOVE CASM-CHQ-NO-TO  TO WA-ALT-CHQ-NO-TO   
+         MOVE CASM-REC-NO  TO WA-ALT-REC-NO               
+         EVALUATE  WA-IN-41-CHQ-STAT 
+         WHEN "02" 
+      *H48007     IF  WA-ORDER-REC 
+H48007     IF  WA-ORDER-REC AND CASM-ACTIVE-RECORD
+              SET WS-DISP-FLAG TO TRUE
+           ELSE
+              SET WS-SKIP-FLAG TO TRUE
+           END-IF
+B48080     IF RANGEWISE-SEARCH 
+B48080        IF CASM-CHQ-NO-FROM >= WA-IN-40-CHQ-NUM-FROM AND
+B48080           CASM-CHQ-NO-TO   <= WA-IN-40-CHQ-NUM-TO
+B48080           CONTINUE
+B48080        ELSE
+B48080           SET WS-SKIP-FLAG TO TRUE
+B48080        END-IF   
+B48080     END-IF
+B48080
+B48080     IF DATEWISE-SEARCH
+B48080        MOVE WA-IN-40-DATE-FROM TO UT0030-DATE-DDMMCCYY
+B48080        PERFORM  X700-UT0030-PARA THRU X799-EXIT
+B48080        MOVE UT0030-BINARY-DATE TO WA-DATE-FROM
+B48080     
+B48080     
+B48080        MOVE WA-IN-40-DATE-TO TO UT0030-DATE-DDMMCCYY
+B48080        PERFORM  X700-UT0030-PARA THRU X799-EXIT
+B48080        MOVE UT0030-BINARY-DATE TO WA-DATE-TO
+B48080     
+B48080        IF CASM-CHQ-BK-DT >= WA-DATE-FROM AND
+B48080           CASM-CHQ-BK-DT <= WA-DATE-TO 
+B48080           CONTINUE
+B48080        ELSE
+B48080           SET WS-SKIP-FLAG TO TRUE
+B48080        END-IF   
+B48080      END-IF
+           
+         WHEN "03"
+           SET WS-DISP-FLAG TO TRUE
+H48043     IF NOT CASM-ACTIVE-RECORD
+H48043        SET WS-SKIP-FLAG TO TRUE
+H48043     END-IF
+T08142     IF WA-ALT-REC-CODE NOT = "02"
+T08142       SET WS-SKIP-FLAG TO TRUE
+T08142     ELSE
+           IF NOT WA-ISSUE-REC 
+      *T08142      SET WS-STOP-FLAG TO TRUE
+T08142       SET WS-SKIP-FLAG TO TRUE
+           END-IF
+T08142     END-IF
+B48080     IF CASM-BAN-TYPE = "01" OR "02" OR "03"
+A48124                     OR "04" OR "05" OR "06"
+B48080        SET WS-SKIP-FLAG TO TRUE 
+B48080     ELSE
+B48080         CONTINUE
+B48080     END-IF
+B48080     IF RANGEWISE-SEARCH 
+B48080        IF CASM-CHQ-NO-FROM >= WA-IN-40-CHQ-NUM-FROM AND
+B48080           CASM-CHQ-NO-TO   <= WA-IN-40-CHQ-NUM-TO
+B48080           CONTINUE
+B48080        ELSE
+B48080           SET WS-SKIP-FLAG TO TRUE
+B48080        END-IF   
+B48080     END-IF
+B48080
+B48080     IF AMTWISE-SEARCH
+B48080        IF CASM-CHQ-AMOUNT >= WA-IN-40-AMT-FROM AND
+B48080           CASM-CHQ-AMOUNT <= WA-IN-40-AMT-TO
+B48080           CONTINUE
+B48080        ELSE
+B48080           SET WS-SKIP-FLAG TO TRUE
+B48080        END-IF   
+B48080      END-IF
+B48080
+B48080     IF DATEWISE-SEARCH
+B48080        MOVE WA-IN-40-DATE-FROM TO UT0030-DATE-DDMMCCYY
+B48080        PERFORM  X700-UT0030-PARA THRU X799-EXIT
+B48080        MOVE UT0030-BINARY-DATE TO WA-DATE-FROM
+B48080     
+B48080     
+B48080        MOVE WA-IN-40-DATE-TO TO UT0030-DATE-DDMMCCYY
+B48080        PERFORM  X700-UT0030-PARA THRU X799-EXIT
+B48080        MOVE UT0030-BINARY-DATE TO WA-DATE-TO
+B48080     
+B48080        IF CASM-CHQ-BK-DT >= WA-DATE-FROM AND
+B48080           CASM-CHQ-BK-DT <= WA-DATE-TO 
+B48080           CONTINUE
+B48080        ELSE
+B48080           SET WS-SKIP-FLAG TO TRUE
+B48080        END-IF   
+B48080      END-IF
+
+
+         WHEN "04" 
+           SET WS-DISP-FLAG TO TRUE
+           IF NOT WA-STOP-REC 
+      *T08142       SET WS-STOP-FLAG TO TRUE
+T08142        SET WS-SKIP-FLAG TO TRUE
+           END-IF
+      *T08142     IF NOT CASM-ACTIVE-RECORD
+      *T08142        SET WS-SKIP-FLAG TO TRUE
+      *T08142     END-IF
+B48080     IF RANGEWISE-SEARCH 
+B48080        IF CASM-CHQ-NO-FROM >= WA-IN-40-CHQ-NUM-FROM AND
+B48080           CASM-CHQ-NO-TO   <= WA-IN-40-CHQ-NUM-TO
+B48080           CONTINUE
+B48080        ELSE
+B48080           SET WS-SKIP-FLAG TO TRUE
+B48080        END-IF   
+B48080     END-IF
+B48080
+B48080     IF AMTWISE-SEARCH
+B48080        IF CASM-CHQ-AMOUNT >= WA-IN-40-AMT-FROM AND
+B48080           CASM-CHQ-AMOUNT <= WA-IN-40-AMT-TO
+B48080           CONTINUE
+B48080        ELSE
+B48080           SET WS-SKIP-FLAG TO TRUE
+B48080        END-IF   
+B48080     END-IF
+B48080     
+B48080     IF DATEWISE-SEARCH
+B48080        MOVE WA-IN-40-DATE-FROM TO UT0030-DATE-DDMMCCYY
+B48080        PERFORM  X700-UT0030-PARA THRU X799-EXIT
+B48080        MOVE UT0030-BINARY-DATE TO WA-DATE-FROM
+B48080      
+B48080      
+B48080        MOVE WA-IN-40-DATE-TO TO UT0030-DATE-DDMMCCYY
+B48080        PERFORM  X700-UT0030-PARA THRU X799-EXIT
+B48080        MOVE UT0030-BINARY-DATE TO WA-DATE-TO
+B48080      
+B48080        IF CASM-CHQ-BK-DT >= WA-DATE-FROM AND
+B48080           CASM-CHQ-BK-DT <= WA-DATE-TO 
+B48080           CONTINUE
+B48080        ELSE
+B48080           SET WS-SKIP-FLAG TO TRUE
+B48080        END-IF   
+B48080     END-IF
+
+ 
+         WHEN OTHER
+              SET WS-SKIP-FLAG TO TRUE
+          END-EVALUATE.
+          
+          MOVE CASM-CHQ-NO-FROM TO WA-CASM-CHQ-FRM
+          IF WA-CASM-CHQ-FRM = WA-SAVE-CHQ-FRM
+H48028       AND (WA-IN-40-CHQ-STAT NOT = "04")
+              SET WS-SKIP-FLAG TO TRUE
+          END-IF.
+       S0520-EXIT.
+       EXIT.
+       
+E48130 S0600-SEARCH-CABM.
+E48130   IF WA-MSG-ERR-FLAG = 1
+E48130      GO TO S0699-EXIT
+E48130   END-IF
+E48130   MOVE  SPACES      TO WA-OUTPUT-MSG
+E48130   MOVE 0            TO WA-IDX.
+E48130   SET ARR-I TO 1.
+E48130   PERFORM S0910-FETCH-CABM THRU S0919-EXIT
+E48130           UNTIL WS-STOP-FLAG OR
+E48130                 WA-MSG-ERR-FLAG = 1 OR
+E48130                 WA-IDX >= 10
+E48130   IF WA-MSG-ERR-FLAG = 1
+E48130      GO TO S0699-EXIT
+E48130   END-IF
+E48130   IF WS-STOP-FLAG
+E48130      IF WA-IDX = 0
+E48130        DISPLAY "RCNF ERROR"
+E48130        MOVE 188 TO WA-OUTPUT-ERR-MSG-NO
+E48130        MOVE 1   TO WA-MSG-ERR-FLAG
+E48130      END-IF
+E48130         MOVE CABM-BAN-NO      TO WA-IN-43-SAV-CHQ-NUM  
+E48130                               WA-43-OUT-SAV-CHQ-NUM
+E48130         MOVE CABM-BAN-DATE    TO WA-IN-43-SAV-DATE     
+E48130                               WA-43-OUT-SAV-DATE
+E48130         MOVE CABM-REC-NO      TO WA-IN-43-SAV-REC-NO   
+E48130                               WA-43-OUT-SAV-REC-NO
+E48130         MOVE CABM-BAN-CHQ-AMT TO WA-IN-43-SAV-AMOUNT   
+E48130                               WA-43-OUT-SAV-AMOUNT
+E48130         MOVE CABM-CHQ-NO-FROM TO WA-IN-43-SAV-CHQ-FRM  
+E48130                               WA-43-OUT-SAV-CHQ-FRM
+E48130         MOVE CABM-BAN-REASON  TO WA-IN-43-SAV-REC-CODE 
+E48130                               WA-43-OUT-SAV-REC-CODE
+E48130         MOVE CABM-STATUS      TO WA-IN-43-SAV-REC-STAT 
+E48130                               WA-43-OUT-SAV-REC-STAT
+E48130      END-IF
+E48130   IF WA-IDX > 0
+E48130      PERFORM S1110-SEND-ACCT-INFO THRU S1110-EXIT
+E48130      MOVE  SPACES      TO WA-OUTPUT-MSG
+E48130   END-IF.
+E48130 S0699-EXIT.
+E48130 EXIT.
+
+E48130 S0910-FETCH-CABM.
+E48130   MOVE 0                    TO DBIOMOD-KEY-NO
+E48130   MOVE WA-CABM-KEY          TO CABM-KEY   
+E48130   MOVE CABM-KEY            TO DBIOMOD-KEY
+E48130   MOVE "READNEXT"           TO DBIOMOD-FUNCTION
+E48130   PERFORM D0520-DBIO-CABM THRU D0529-EXIT
+E48130   IF ( DBIOMOD-STAT NOT = "****" ) OR
+E48130      ( CABM-ACCT-NO NOT = WA-IN-43-ACCT-NO ) 
+E48130        IF WA-IDX = 0
+E48130          DISPLAY "RCNF ERROR"
+E48130          MOVE 188 TO WA-OUTPUT-ERR-MSG-NO
+E48130          MOVE 1   TO WA-MSG-ERR-FLAG
+E48130        END-IF
+E48130        SET  WS-STOP-FLAG TO TRUE
+E48130        GO TO S0919-EXIT
+E48130   END-IF
+E48130   IF WS-STOP-FLAG
+E48130      GO TO S0919-EXIT
+E48130   END-IF.
+E48130   PERFORM S0920-VAL-CABM THRU S0920-EXIT
+E48130   IF WA-MSG-ERR-FLAG = 1
+E48130      MOVE 1 TO WA-MSG-ERR-FLAG
+E48130      MOVE 188 TO WA-OUTPUT-ERR-MSG-NO
+E48130      GO TO S0919-EXIT
+E48130   END-IF.
+E48130   IF WS-STOP-FLAG
+E48130      GO TO S0919-EXIT
+E48130   END-IF.
+E48130   IF WS-DISP-FLAG
+E48130     PERFORM S1600-SEND-ROW-INFO THRU S1699-EXIT
+E48130   END-IF.
+E48130   IF WA-IDX = 10
+E48130      SET WS-STOP-FLAG TO TRUE
+E48130   END-IF.
+E48130 S0919-EXIT.
+E48130 EXIT.
+
+E48130 S0920-VAL-CABM.
+E48130   MOVE STRT-AREA-SOC-NO  TO WA-CABM-PK-SOC-NO   
+E48130   MOVE CABM-ACCT-NO      TO WA-CABM-PK-ACCT-NO  
+E48130   MOVE CABM-REC-NO       TO WA-CABM-PK-REC-NO
+E48130   SET  WS-DISP-FLAG      TO TRUE                
+E48130   IF RANGEWISE-SEARCH
+E48130      IF CABM-CHQ-NO-FROM >= WA-IN-43-CHQ-NUM-FROM AND
+E48130         CABM-CHQ-NO-TO   <= WA-IN-43-CHQ-NUM-TO
+E48130         CONTINUE
+E48130      ELSE
+E48130         SET WS-SKIP-FLAG TO TRUE
+E48130      END-IF
+E48130   END-IF
+E48130   IF AMTWISE-SEARCH
+E48130      IF CABM-BAN-CHQ-AMT >= WA-IN-43-AMT-FROM AND
+E48130         CABM-BAN-CHQ-AMT <= WA-IN-43-AMT-TO
+E48130         CONTINUE
+E48130      ELSE
+E48130         SET WS-SKIP-FLAG TO TRUE
+E48130      END-IF   
+E48130   END-IF
+E48130   IF DATEWISE-SEARCH
+E48130      MOVE WA-IN-43-DATE-FROM TO UT0030-DATE-DDMMCCYY
+E48130      PERFORM  X700-UT0030-PARA THRU X799-EXIT
+E48130      MOVE UT0030-BINARY-DATE TO WA-DATE-FROM
+E48130      MOVE WA-IN-43-DATE-TO TO UT0030-DATE-DDMMCCYY
+E48130      PERFORM  X700-UT0030-PARA THRU X799-EXIT
+E48130      MOVE UT0030-BINARY-DATE TO WA-DATE-TO
+E48130      IF CABM-BAN-DATE >= WA-DATE-FROM AND
+E48130         CABM-BAN-DATE <= WA-DATE-TO 
+E48130         CONTINUE
+E48130      ELSE
+E48130         SET WS-SKIP-FLAG TO TRUE
+E48130      END-IF   
+E48130   END-IF.
+E48130 S0920-EXIT.
+       EXIT.
+       
+       S1500-SEND-ROW-INFO.
+         ADD 1 TO WA-IDX.
+         INITIALIZE WA-OUTPUT-MSG.
+         MOVE CASM-CHQ-NO-FROM  TO WA-GRID-CHQ-NUM-FROM
+                                   WA-SAVE-CHQ-FRM
+         MOVE CASM-CHQ-NO-TO    TO WA-GRID-CHQ-NUM-TO
+                                   WA-SAVE-CHQ-NUM
+         SET TXOP-AREA-CASM     TO TRUE
+         MOVE CASM-REC-CODE     TO WA-GRID-CHQ-STAT
+                                   WA-SAVE-REC-CODE
+                                   TXOP-CAS-SUFF
+         PERFORM X1010-GET-TXOP THRU X1019-EXIT
+         MOVE  UTTXOPCA-TEXT  TO WA-GRID-CHQ-STAT
+         MOVE CASM-REC-STATUS   TO WA-SAVE-REC-STAT
+         MOVE CASM-REC-NO       TO WA-WORK-4X  
+         MOVE WA-WORK-BIN9      TO WA-SAVE-REC-NO   
+B48080*  MOVE CASM-BRANCH-PICKUP TO WA-GRID-CHQ-PICKUP-BRCH
+         MOVE CASM-BRANCH-PICKUP TO WA-CHQ-PICKUP-BRCH
+B48080   MOVE CASM-SOC           TO WA-SOC-NO
+K48058**** FIX TO MOVE TXN BRNCH IN CASE OF 
+K48058**** ISSUED CHQ
+K48058   IF WA-IN-41-CHQ-STAT = 04
+K48058*B48080 MOVE CASM-BRANCH TO WA-GRID-CHQ-PICKUP-BRCH
+B48080       MOVE CASM-BRANCH TO WA-CHQ-PICKUP-BRCH
+K48058   END-IF
+
+P48080      MOVE SPACES             TO WA-COD-DES-BRANH
+B48080   PERFORM S2501-GET-BRHM THRU S2599-EXIT
+B48080*P48080   MOVE UTBRHMRA-BR-NAME  TO  WA-GRID-CHQ-PICKUP-BRCH
+P48080      MOVE WA-CHQ-PICKUP-BRCH  TO  WA-COD-BRANCH
+P48080      MOVE UTBRHMRA-BR-NAME    TO  WA-DES-BRANCH
+P48080      MOVE ":"                 TO  WA-DOBLE-1
+P48080      MOVE WA-COD-DES-BRANH    TO  WA-GRID-CHQ-PICKUP-BRCH
+
+B48080*   MOVE CASM-TELLER       TO  WA-GRID-USER-PROHIBI
+B48080   MOVE CASM-SOC          TO WA-TELLER-SOC
+B48080   MOVE CASM-TELLER       TO WA-TELLER-NO
+B48080   PERFORM S6300-READ-TELLER THRU S6399-EXIT.
+B48080   MOVE TELM-TELLER-NAME  TO  WA-GRID-USER-PROHIBI
+B48080   IF WA-IN-40-CHQ-STAT = "02" OR "03"
+B48080      MOVE SPACES TO WA-GRID-TIPO-PROHIBI
+B48080   ELSE    
+B48080      SET TXOP-AREA-STOP       TO TRUE
+A48124      PERFORM B030-BAN-TXOP  THRU B030-EXIT
+A48124      IF (WA-SUSP-TRANS = "Y")
+A48124         MOVE "07"             TO TXOP-CAS-SUFF
+A48124      ELSE
+B48080         MOVE CASM-BAN-TYPE    TO TXOP-CAS-SUFF
+A48124      END-IF 
+B48080      PERFORM X1010-GET-TXOP THRU X1019-EXIT
+B48080      MOVE UTTXOPCA-TEXT       TO WA-GRID-TIPO-PROHIBI
+B48080      PERFORM B029-CHK-LEVAN THRU B029-EXIT
+B48080   END-IF  
+
+B48080*  MOVE CASM-CHQ-NO-TO TO WA-GRID-CHQ-LST-NUM
+         MOVE CASM-CHQ-BK-DT TO UT0020-BINARY-DATE
+                                   WA-SAVE-DATE
+         MOVE 1                 TO UT0020-FUNCTION
+         PERFORM X600-UT0020-PARA THRU X609-EXIT
+         MOVE UT0020-DATE-DDMMCCYY TO WA-GRID-CHQ-DATE
+                                      WA-SAVE-DATE
+A48058*PICK UP BRNCH IS MOVED ALREADY ABOVE
+L48043*A48058  MOVE CASM-BRANCH    TO WA-GRID-CHQ-PICKUP-BRCH
+D48043*  MOVE 0              TO WA-GRID-CHQ-AMOUNT
+D48043   MOVE CASM-CHQ-AMOUNT   TO WA-GRID-CHQ-AMOUNT
+                                WA-SAVE-AMOUNT
+         MOVE LENGTH OF WA-OUT-DATA TO WA-OUTPUT-MSG-LENGTH
+         ADD 1 TO WA-OUTPUT-MSG-LENGTH
+         MOVE 2 TO WA-FORM
+         IF WA-SCR-NUM = 1
+            MOVE 0 TO STRT-AREA-IEXEC-CNTL
+         ELSE
+            MOVE 4 TO STRT-AREA-IEXEC-CNTL
+            MOVE 1 TO WA-SCR-NUM
+         END-IF
+         MOVE 50241 TO STRT-AREA-TRN-NO
+         MOVE 998 TO WA-OUTPUT-ERR-MSG-NO
+         PERFORM S0020-SEND THRU S0029-EXIT.
+       S1599-EXIT.
+       EXIT.
+
+E48130 S1600-SEND-ROW-INFO.
+E48130   ADD 1 TO WA-IDX.
+E48130   INITIALIZE WA-OUTPUT-MSG
+E48130              WA-TXOP-CAS-SUFF.
+E48130   MOVE CABM-BAN-DATE      TO UT0020-BINARY-DATE
+E48130   MOVE 1                  TO UT0020-FUNCTION
+E48130   PERFORM X600-UT0020-PARA THRU X609-EXIT
+E48130   MOVE UT0020-DATE-DDMMCCYY  TO WA-43-CHQ-BAN-DT(ARR-I)
+E48130                                 WA-SAVE-DATE 
+E48130   MOVE CABM-HH            TO WA-43-CHQ-BAN-TIME-HH(ARR-I)
+E48130   MOVE ":"                TO WA-COLON1(ARR-I)
+E48130   MOVE CABM-MM            TO WA-43-CHQ-BAN-TIME-MM(ARR-I)
+E48130   MOVE ":"                TO WA-COLON2(ARR-I)
+E48130   MOVE CABM-SS            TO WA-43-CHQ-BAN-TIME-SS(ARR-I)
+E48130   MOVE CABM-CHQ-NO-FROM   TO WA-43-CHQ-NUM-FROM(ARR-I)
+E48130                              WA-SAVE-CHQ-FRM
+E48130   MOVE CABM-CHQ-NO-TO     TO WA-43-CHQ-NUM-TO(ARR-I)
+E48130                              WA-SAVE-CHQ-NUM
+E48130   IF CABM-CHQ-TYPE = "0"
+E48130      MOVE "NORMAL"        TO WA-43-CHQ-TYP(ARR-I)
+E48130   ELSE
+E48130      IF CABM-CHQ-TYPE = "1"
+E48130         MOVE "CERTIFICADO" TO WA-43-CHQ-TYP(ARR-I)
+E48130      ELSE
+E48130         MOVE "GERENCIAS"   TO WA-43-CHQ-TYP(ARR-I)
+E48130      END-IF
+E48130   END-IF
+E48130   SET TXOP-AREA-CABM      TO TRUE
+E48130   MOVE CABM-BAN-REASON    TO TXOP-CAS-SUFF
+E48130   PERFORM X1010-GET-TXOP  THRU X1019-EXIT
+E48130   MOVE UTTXOPCA-TEXT      TO WA-43-CHQ-BAN-REASON(ARR-I)
+E48130                              WA-SAVE-REC-CODE
+E48130   MOVE CABM-REC-NO        TO WA-SAVE-CABM-REC-NO
+E48130                             WA-SAVE-REC-NO
+E48130   SET TXOP-AREA-STOP       TO TRUE
+E48130   IF (CABM-BAN-TYPE = '5')    AND
+E48130      (CABM-OTHER-REASONS = "SUSPENSION T.")
+E48130      MOVE "07"             TO WA-TXOP-CAS-SUFF
+E48130   ELSE
+E48130      MOVE CABM-BAN-TYPE    TO WA-TXOP-CAS-SUFF
+A48124   END-IF
+E48130   MOVE WA-TXOP-CAS-SUFF   TO TXOP-CAS-SUFF
+E48130   PERFORM X1010-GET-TXOP  THRU X1019-EXIT
+E48130   MOVE UTTXOPCA-TEXT      TO WA-43-TIPO-PROHIBI(ARR-I)
+E48130   MOVE CABM-BAN-CHQ-AMT   TO WA-43-CHQ-AMOUNT(ARR-I)
+E48130                              WA-SAVE-AMOUNT
+E48130   MOVE CABM-BAN-EXPIRY-DT TO UT0020-BINARY-DATE
+E48130   MOVE 1                  TO UT0020-FUNCTION
+E48130   PERFORM X600-UT0020-PARA THRU X609-EXIT
+E48130   IF UT0020-DATE-DDMMCCYY = "99999999"
+E48130      MOVE ZEROES   TO WA-43-CHQ-EXP-DT(ARR-I)
+E48130   ELSE
+E48130      MOVE UT0020-DATE-DDMMCCYY  TO WA-43-CHQ-EXP-DT(ARR-I)
+E48130   END-IF
+E48130   MOVE CABM-BAN-LIFT-DT   TO UT0020-BINARY-DATE
+E48130   MOVE 1                  TO UT0020-FUNCTION
+E48130   PERFORM X600-UT0020-PARA THRU X609-EXIT
+E48130   IF UT0020-DATE-DDMMCCYY = "99999999"
+E48130      MOVE ZEROES   TO WA-43-CHQ-LIFT-DT(ARR-I)
+E48130   ELSE
+E48130      MOVE UT0020-DATE-DDMMCCYY  TO WA-43-CHQ-LIFT-DT(ARR-I)
+E48130   END-IF
+E48130   IF CABM-STATUS = "02" 
+E48130      IF CABM-BAN-EXPIRY-DT = CABM-BAN-LIFT-DT
+E48130         MOVE "AUTOMATICA" TO WA-43-CHQ-LIFT-FLAG(ARR-I)
+E48130      ELSE
+E48130         MOVE "MANUAL"     TO WA-43-CHQ-LIFT-FLAG(ARR-I)
+E48130      END-IF
+E48130   ELSE
+E48130      MOVE SPACES        TO WA-43-CHQ-LIFT-FLAG(ARR-I)
+E48130   END-IF.
+E48130   SET ARR-I UP BY 1.
+E48130 S1699-EXIT.
+E48130 EXIT.
+
+
+H48028 D000-CHECK-STOP.
+
+H48028   MOVE 0                TO WS-BAN-FLAG.
+H48028   MOVE STRT-AREA-SOC-NO TO WA-ALT-SOC.
+H48028   MOVE CASV-ACCOUNT-NO  TO WA-ALT-ACCT-NO.
+H48028   MOVE "03"             TO WA-ALT-REC-CODE.
+H48028   MOVE 0                TO WA-ALT-REC-STATUS.
+H48028   MOVE CASV-CHQ-NUMBER  TO WA-ALT-CHQ-NO-FROM
+H48028                            WA-ALT-CHQ-NO-TO.
+H48028   MOVE LOW-VALUES       TO WA-ALT-REC-NO.
+H48028   MOVE WA-ALT-CASM-KEY  TO DBIOMOD-KEY.
+H48028   MOVE 1 TO DBIOMOD-KEY-NO.
+H48028   PERFORM D0510-DBIO-CASM THRU D0519-EXIT.
+
+H48028   IF DBIOMOD-STAT = "MRNF"
+H48028      MOVE 0 TO WS-BAN-FLAG
+H48028   END-IF.
+
+H48028   IF DBIOMOD-STAT = "****" AND
+H48028      WA-ALT-SOC   = CASM-SOC AND
+H48028      WA-ALT-ACCT-NO = CASM-ACCT-NO AND
+H48028      WA-ALT-REC-CODE = CASM-REC-CODE AND
+H48028      WA-ALT-REC-STATUS = CASM-REC-STATUS AND
+H48028      WA-ALT-CHQ-NO-FROM = CASM-CHQ-NO-FROM AND
+H48028      WA-ALT-CHQ-NO-TO   = CASM-CHQ-NO-TO
+H48028      MOVE 1 TO WS-BAN-FLAG
+H48028   ELSE
+H48028      MOVE 0 TO WS-BAN-FLAG
+H48028   END-IF.
+
+H48028 D099-EXIT.
+H48028 EXIT.
+
+B48080 S2501-GET-BRHM.
+B48080     MOVE WA-CHQ-PICKUP-BRCH TO UTBRHMCA-BRCH-NO
+B48080     MOVE WA-SOC-NO           TO UTBRHMCA-SOC-NO.
+B48080     MOVE 2                   TO UTBRHMCA-CALL-CODE.
+B48080     CALL "UTBRHM" USING
+B48080	                        UTBRHMCA-CALL-AREA
+B48080	                        UTBRHMRA-CALL-AREA.
+B48080     IF UTBRHMCA-STATUS NOT = 0
+B48080        MOVE SPACES  TO UTBRHMRA-BR-NAME
+B48080        GO TO S2599-EXIT
+B48080     END-IF.
+B48080
+B48080 S2599-EXIT.
+B48080     EXIT.
+
+
+B48080 S6300-READ-TELLER.
+B48080     MOVE 71              TO DBIO-CALL-FUNC.
+B48080     MOVE SPACES          TO DBIO-CALL-STATUS.
+B48080     INITIALIZE              DBIO-CALL-KEY.
+B48080     MOVE WA-TELLER-NO    TO TELM-TELLER-NO.
+B48080     MOVE WA-TELLER-SOC   TO TELM-SOC-NO.
+B48080     MOVE TELM-KEY        TO DBIO-CALL-KEY.
+B48080     MOVE "TELM"          TO DBIO-CALL-SYS-AREA.
+B48080     CALL "DBIO" USING
+B48080                       DBIO-CALL-PARAM
+B48080                       DBIO-CALL-SYS-AREA
+B48080                       DBIO-CALL-KEY
+B48080                       DBIO-CALL-STATUS
+B48080                       TELM-RECORD-AREA
+B48080                       DBIO-CALL-REFER-AREA.
+B48080     IF DBIO-CALL-STATUS NOT = "****"
+B48080        MOVE SPACES   TO TELM-TELLER-NAME
+B48080        GO TO S6399-EXIT
+B48080     END-IF.
+B48080
+B48080 S6399-EXIT.
+B48080     EXIT.
+
+
+B48080 B025-ENQ-ALL-CHQS.
+B48080
+B48080     PERFORM B026-FIND-CHQ-RANGE THRU B026-EXIT.
+F48080     PERFORM F045-VAL-DATA-IN    THRU F045-EXIT.
+B48080 
+B48080     IF WA-MSG-ERR-FLAG = 1
+B48080        GO TO B025-EXIT
+B48080     END-IF
+B48080
+B48080     IF WA-FIRST-TIME-FLAG1 = 0
+B48080        MOVE 188 TO WA-OUTPUT-ERR-MSG-NO
+B48080        MOVE 1   TO WA-MSG-ERR-FLAG
+B48080        GO TO B025-EXIT
+B48080     END-IF
+B48080 
+B48080     IF STRT-AREA-TRN-NO = 50241
+B48080        MOVE WA-IN-41-SAV-CHQ-NUM TO WA-FIRST-CHQ-NO
+B48080     END-IF.
+B48080
+A48086     IF WA-IN-40-CHQ-NUM-FROM NOT = ZEROES AND SPACES
+A48086        IF WA-IN-41-SAV-CHQ-NUM > 0 
+A48086           MOVE WA-IN-41-SAV-CHQ-NUM  TO WA-FIRST-CHQ-NO
+A48086        ELSE
+A48086           MOVE WA-IN-40-CHQ-NUM-FROM TO WA-FIRST-CHQ-NO
+A48086        END-IF
+A48086        IF WA-IN-40-CHQ-NUM-TO NOT = ZEROES AND SPACES
+A48086           MOVE WA-IN-40-CHQ-NUM-TO TO WA-LAST-CHQ-NO
+A48086        END-IF
+A48086     END-IF
+A48086
+B48080     IF WA-FIRST-CHQ-NO > WA-LAST-CHQ-NO
+B48080        MOVE 344  TO WA-OUTPUT-ERR-MSG-NO
+B48080        MOVE 1    TO WA-MSG-ERR-FLAG
+B48080        GO TO B025-EXIT
+B48080     END-IF
+B48080
+B48080     MOVE 1      TO WA-NUM-RECS.
+B48080
+B48080     MOVE SPACES  TO WA-GRID-TIPO-PROHIBI
+B48080                     WA-GRID-CHQ-PICKUP-BRCH
+B48080                     WA-GRID-USER-PROHIBI
+B48080                     WA-GRID-CHQ-DATE
+B48080                     WA-GRID-CHQ-DATE-LEV.
+B48080
+B48080     PERFORM VARYING WA-SERIAL-NO FROM WA-FIRST-CHQ-NO BY 1
+B48080             UNTIL (WA-SERIAL-NO > WA-LAST-CHQ-NO)
+B48080             OR WA-MSG-ERR-FLAG = 1 OR WA-NUM-RECS > 20
+B48080        MOVE ZEROS      TO WA-OUTPUT-ERR-MSG-NO
+B48080        MOVE "00"       TO WS-NO-BAN-INDICATOR
+B48080        MOVE 0          TO WS-NO-ACT
+B48080        PERFORM B027-FIND-CHQ-STAT  THRU B027-EXIT
+B48080        IF WA-MSG-ERR-FLAG = 0
+B48080           MOVE SPACES           TO WA-GRID-TIPO-PROHIBI
+B48080           PERFORM B028-CHK-BAN  THRU B028-EXIT
+B48080           MOVE LENGTH OF WA-OUT-DATA TO WA-OUTPUT-MSG-LENGTH
+B48080           ADD 1 TO WA-OUTPUT-MSG-LENGTH
+B48080           MOVE 2 TO WA-FORM
+L48080           IF WA-IN-40-CHQ-STAT NOT = "07" 
+B48080              IF WA-SCR-NUM = 1
+B48080                 MOVE 0 TO STRT-AREA-IEXEC-CNTL
+B48080              ELSE
+B48080                 MOVE 4 TO STRT-AREA-IEXEC-CNTL
+B48080                 MOVE 1 TO WA-SCR-NUM
+B48080              END-IF
+L48080           ELSE
+L48080              IF WS-NO-ACT = 0
+L48080                 IF WA-SCR-NUM = 1
+L48080                    MOVE 0 TO STRT-AREA-IEXEC-CNTL
+L48080                 ELSE
+L48080                    MOVE 4 TO STRT-AREA-IEXEC-CNTL
+L48080                    MOVE 1 TO WA-SCR-NUM
+L48080                 END-IF
+L48080              END-IF
+L48080          END-IF
+B48080           MOVE 50241 TO STRT-AREA-TRN-NO
+B48080           MOVE 998   TO WA-OUTPUT-ERR-MSG-NO
+B48080           IF WA-IN-40-CHQ-STAT = "07" 
+B48080              IF WS-NO-ACT = 0
+F48080                 IF RANGEWISE-SEARCH
+F48080                    IF WA-GRID-CHQ-NUM-FROM >= 
+F48080                                        WA-IN-40-CHQ-NUM-FROM
+F48080                       AND
+F48080                       WA-GRID-CHQ-NUM-TO <= WA-IN-40-CHQ-NUM-TO
+F48080                       PERFORM S0020-SEND THRU S0029-EXIT
+F48080                    END-IF 
+F48080                 ELSE
+B48080                    PERFORM S0020-SEND THRU S0029-EXIT
+F48088                 END-IF
+B48080              END-IF
+B48080           ELSE 
+B48080             PERFORM S0020-SEND THRU S0029-EXIT
+B48080           END-IF
+B48080        END-IF
+B48080        IF WA-IN-40-CHQ-STAT = "07" 
+B48080           IF WS-NO-ACT = 0
+F48080              IF RANGEWISE-SEARCH
+F48080                 IF WA-GRID-CHQ-NUM-FROM >= 
+F48080                                     WA-IN-40-CHQ-NUM-FROM
+F48080                    AND
+F48080                    WA-GRID-CHQ-NUM-TO <= WA-IN-40-CHQ-NUM-TO
+F48080                    COMPUTE WA-NUM-RECS = WA-NUM-RECS + 1
+F48080                 END-IF 
+F48080              ELSE
+B48080                 COMPUTE WA-NUM-RECS = WA-NUM-RECS + 1
+F4808               END-IF
+B48080           END-IF
+B48080        ELSE
+B48080           COMPUTE WA-NUM-RECS = WA-NUM-RECS + 1
+B48080        END-IF
+B48080     END-PERFORM.
+B48080
+A48086     IF WA-NUM-RECS > 1        
+B48080        IF WA-NUM-RECS = 21 OR 
+B48080           WA-SERIAL-NO > WA-LAST-CHQ-NO 
+F48086           MOVE WA-IN-40-CHQ-NUM-TO-ORI TO WA-IN-41-CHQ-NUM-TO
+B48080           PERFORM S0090-SEND-ACCT-INFO THRU S0090-EXIT
+B48080        END-IF
+A48086     ELSE
+A48086        MOVE 188 TO WA-OUTPUT-ERR-MSG-NO
+A48086        MOVE 1   TO WA-MSG-ERR-FLAG
+A48086        STRING " CASM ACCESS ERROR RANGO : "
+A48086               " DBIO-STAT =         " DBIOMOD-STAT
+A48086               " DBIOMOD-KEY =       " DBIOMOD-KEY
+A48086               " DBIOMOD-FUNCTION =  " DBIOMOD-FUNCTION
+A48086        DELIMITED BY SIZE INTO UT8500CA-INPUT-MSG
+A48086        SET  UT8500CA-NORMAL-DISPLAY TO TRUE
+A48086        CALL "UT8500"        USING UT8500CA-AREA
+A48086        MOVE "CASM"          TO WA-OUTPUT-DATA-SET
+A48086        MOVE DBIOMOD-STAT    TO WA-OUTPUT-STATUS
+A48086        GO TO B025-EXIT
+B48080     END-IF.
+B48080
+B48080 B025-EXIT.
+B48080     EXIT.
+B48080
+B48080 B026-FIND-CHQ-RANGE.
+B48080*T08142     MOVE "003"             TO WA-ALT-SOC.
+T08142     MOVE "003"             TO WA-ALT-SOC
+T08142                               CASM-SOC
+B48080*T08142     MOVE WA-IN-40-ACCT-NO  TO WA-ALT-ACCT-NO.
+T08142     MOVE WA-IN-40-ACCT-NO  TO WA-ALT-ACCT-NO
+T08142                               CASM-ACCT-NO
+B48080*T08142     MOVE "02"              TO WA-ALT-REC-CODE.
+T08142     MOVE "02"              TO WA-ALT-REC-CODE
+T08142                               CASM-REC-CODE
+B48080     MOVE 0                 TO WA-ALT-REC-STATUS
+T08142                               CASM-REC-STATUS
+B48080                               WA-ALT-CHQ-NO-FROM
+T08142                               CASM-CHQ-NO-FROM
+B48080                               WA-ALT-CHQ-NO-TO
+T08142                               CASM-CHQ-NO-TO
+B48080                               WA-ALT-REC-NO
+T08142                               CASM-REC-NO
+B48080                               WA-FIRST-TIME-FLAG1.
+B48080
+B48080 B026-LOOP.
+B48080
+B48080     MOVE "READNEXT"        TO DBIOMOD-FUNCTION.
+B48080*T08142     MOVE WA-ALT-CASM-KEY   TO DBIOMOD-KEY.
+B48080*T08142     MOVE 1                 TO DBIOMOD-KEY-NO.
+T08142     MOVE CASM-KEY          TO DBIOMOD-KEY
+T08142     MOVE 0                 TO DBIOMOD-KEY-NO
+B48080     PERFORM D030-CASM-DB-ACCESS THRU D039-EXIT.
+B48080     MOVE DBIOMOD-RECORD    TO CASM-REC.
+B48080     IF DBIOMOD-STAT = "MRNF"
+B48080        MOVE 0 TO WA-MSG-ERR-FLAG
+B48080     END-IF.
+B48080
+B48080     IF DBIOMOD-STAT NOT = "****" AND "MRNF"
+B48080        MOVE 155 TO WA-OUTPUT-ERR-MSG-NO
+B48080        MOVE 1   TO WA-MSG-ERR-FLAG
+N48083        STRING " CASM ACCESS ERROR : "
+N48083               " DBIO-STAT =         " DBIOMOD-STAT
+N48083               " DBIOMOD-KEY =       " DBIOMOD-KEY
+N48083               " DBIOMOD-FUNCTION =  " DBIOMOD-FUNCTION
+N48083        DELIMITED BY SIZE INTO UT8500CA-INPUT-MSG
+N48083        SET  UT8500CA-NORMAL-DISPLAY TO TRUE
+N48083        CALL "UT8500"        USING UT8500CA-AREA
+N48083        MOVE "CASM"          TO WA-OUTPUT-DATA-SET
+N48083        MOVE DBIOMOD-STAT    TO WA-OUTPUT-STATUS
+B48080        GO TO B026-EXIT
+B48080     END-IF.
+A48086
+A48086     IF CASM-SOC      = STRT-AREA-SOC-NO
+A48086        AND
+A48086        CASM-ACCT-NO  = WA-IN-40-ACCT-NO
+A48086*T08142        AND
+K48105*       CASM-REC-CODE = "02"
+K48105*       CASM-REC-CODE = "02" OR "03"
+E48123*T08142        CASM-REC-CODE = "02" AND CASM-REC-STATUS = "00"
+T08142     IF CASM-REC-CODE = "02" AND CASM-REC-STATUS = "00"
+L48137      IF CASM-STATUS-CHNG-DATE <> 0 
+J48139        DISPLAY CASM-REC-CODE ' ' CASM-REC-STATUS ' '
+                      CASM-STATUS-CHNG-DATE ' ' CASM-CHQ-NO-FROM
+                     ' ' CASM-CHQ-NO-TO ' '  WA-IN-40-ACCT-NO
+A48086        CONTINUE
+L48137      ELSE
+L48137     MOVE CASM-SOC         TO WA-ALT-SOC
+L48137     MOVE CASM-ACCT-NO     TO WA-ALT-ACCT-NO
+L48137     MOVE CASM-REC-CODE    TO WA-ALT-REC-CODE
+L48137     MOVE CASM-REC-STATUS  TO WA-ALT-REC-STATUS
+L48137     MOVE CASM-CHQ-NO-FROM TO WA-ALT-CHQ-NO-FROM
+L48137     MOVE CASM-CHQ-NO-TO   TO WA-ALT-CHQ-NO-TO
+L48137     MOVE CASM-REC-NO      TO WA-ALT-REC-NO
+L48137     GO TO B026-LOOP
+L48137      END-IF
+T08142     ELSE
+T08142       GO TO B026-LOOP
+T08142       END-IF
+A48086     ELSE
+A48086        MOVE "MRNF" TO DBIOMOD-STAT
+A48086     END-IF
+B48080
+B48080     IF DBIOMOD-STAT = "MRNF"
+B48080        GO TO B026-EXIT
+B48080     END-IF.
+B48080 
+B48080*A48086     IF ((CASM-SOC        NOT = WA-ALT-SOC)      OR
+B48080*A48086         (CASM-ACCT-NO    NOT = WA-ALT-ACCT-NO)  OR
+B48080*A48086         (CASM-REC-CODE   NOT = WA-ALT-REC-CODE) OR
+B48080*A48086         (CASM-REC-STATUS NOT = "00"))
+B48080*A48086         GO TO B026-EXIT
+B48080*A48086     END-IF.
+B48080
+B48080*T08143     IF WA-FIRST-TIME-FLAG1 = 0
+T08143         IF ( WA-FIRST-TIME-FLAG1 = 0 AND
+T08143              WA-IN-40-CHQ-NUM-TO >= CASM-CHQ-NO-FROM AND 
+T08143               WA-IN-40-CHQ-NUM-FROM <= CASM-CHQ-NO-TO   )
+B48080        MOVE CASM-CHQ-NO-FROM TO WA-FIRST-CHQ-NO
+T08142        MOVE CASM-CHQ-NO-TO   TO WA-LAST-CHQ-NO
+B48080        MOVE 1                TO WA-FIRST-TIME-FLAG1
+B48080     END-IF.
+T08143       IF (WA-FIRST-TIME-FLAG1 = 0 AND 
+T08143           WA-IN-40-CHQ-NUM-FROM = 0 AND 
+T08143           WA-IN-40-CHQ-NUM-TO = 0 )
+T08143          CALL "DBCASMJA" USING WA-INPUT-MESSAGE-AREA
+T08143                                WA-OUTPUT-MESSAGE-AREA
+T08143         MOVE WA-OUT-CHQ-NUM-FROM TO WA-FIRST-CHQ-NO 
+T08143          MOVE  WA-OUT-CHQ-NUM-TO  TO WA-LAST-CHQ-NO  
+T08143         MOVE 1                TO WA-FIRST-TIME-FLAG1
+T08143       END-IF.
+B48080
+B48080*T08142     MOVE CASM-CHQ-NO-TO   TO WA-LAST-CHQ-NO.
+B48080     MOVE CASM-SOC         TO WA-ALT-SOC.
+B48080     MOVE CASM-ACCT-NO     TO WA-ALT-ACCT-NO.
+B48080     MOVE CASM-REC-CODE    TO WA-ALT-REC-CODE.
+B48080     MOVE CASM-REC-STATUS  TO WA-ALT-REC-STATUS.
+B48080     MOVE CASM-CHQ-NO-FROM TO WA-ALT-CHQ-NO-FROM
+B48080     MOVE CASM-CHQ-NO-TO   TO WA-ALT-CHQ-NO-TO
+B48080     MOVE CASM-REC-NO      TO WA-ALT-REC-NO.
+B48080     GO TO B026-LOOP.
+B48080
+B48080 B026-EXIT.
+B48080     EXIT.
+T48088
+B48080 B027-FIND-CHQ-STAT.
+J45865     IF   WA-INPUT-CHQ-NUM-TO > ZEROES
+J45865     AND  WA-SERIAL-NO >= WA-INPUT-CHQ-NUM-TO
+J45865          MOVE 1  TO SW-FIN-LOOP
+J45865          MOVE 21 TO WA-NUM-RECS
+J45865     END-IF
+B48080
+B48080     MOVE 1  TO WA-FOUND
+B48080     MOVE STRT-AREA-SOC-NO TO CASV-SOC-NO.
+B48080     MOVE WA-IN-40-ACCT-NO TO CASV-ACCOUNT-NO.
+B48080     MOVE WA-SERIAL-NO     TO CASV-CHQ-NUMBER.
+B48080     MOVE 0                TO CASV-RECNO.
+B48080     MOVE "READNEXT"       TO DBIOMOD-FUNCTION.
+B48080     MOVE 0                TO DBIOMOD-KEY-NO.
+B48080     PERFORM D045-ACCESS-CASV THRU D045-EXIT.
+B48080     IF DBIOMOD-STAT NOT = "****" AND "MRNF"
+B48080        MOVE 155  TO WA-OUTPUT-ERR-MSG-NO
+B48080        MOVE 1    TO WA-MSG-ERR-FLAG
+N48083        STRING " CASV ACCESS ERROR : "
+N48083               " DBIO-STAT =         " DBIOMOD-STAT
+N48083               " DBIOMOD-KEY =       " DBIOMOD-KEY
+N48083               " DBIOMOD-FUNCTION =  " DBIOMOD-FUNCTION
+N48083        DELIMITED BY SIZE INTO UT8500CA-INPUT-MSG
+N48083        SET  UT8500CA-NORMAL-DISPLAY TO TRUE
+N48083        CALL "UT8500"        USING UT8500CA-AREA
+N48083        MOVE "CASV"          TO WA-OUTPUT-DATA-SET
+N48083        MOVE DBIOMOD-STAT    TO WA-OUTPUT-STATUS
+B48080        GO TO B027-EXIT
+B48080     END-IF.
+B48080
+B48080     IF DBIOMOD-STAT = "MRNF"
+B48080*        MOVE "ACTIVO"      TO WA-GRID-CHQ-STAT
+B48080        SET TXOP-AREA-ALL    TO TRUE
+B48080        MOVE "05"            TO TXOP-CAS-SUFF
+B48080        PERFORM X1010-GET-TXOP THRU X1019-EXIT
+B48080        MOVE  UTTXOPCA-TEXT  TO WA-GRID-CHQ-STAT
+B48080        MOVE WA-SERIAL-NO  TO WA-GRID-CHQ-NUM-FROM
+B48080                              WA-GRID-CHQ-NUM-TO
+B48080        MOVE ZEROS         TO WA-GRID-CHQ-AMOUNT
+B48080        GO TO B027-EXIT
+B48080     END-IF.
+B48080
+B48080*     IF DBIOMOD-STAT = "****"
+B48080*        AND WA-IN-40-ACCT-NO = CASV-ACCOUNT-NO
+B48080*        AND WA-SERIAL-NO     = CASV-CHQ-NUMBER
+B48080*        IF CASV-STAT = "00"
+B48080*           IF CASV-TRN-CODE = 51074
+B48080*              IF CASV-PROCESS-CODE = "12"
+B48080*                 MOVE "04" TO WS-NO-BAN-INDICATOR
+B48080*              ELSE 
+B48080*                 MOVE "02" TO WS-NO-BAN-INDICATOR
+B48080*              END-IF
+B48080*           ELSE
+B48080*              IF CASV-PROCESS-CODE = "91"
+B48080*                 MOVE "05" TO WS-NO-BAN-INDICATOR
+B48080*              ELSE
+B48080*                 MOVE "01" TO WS-NO-BAN-INDICATOR
+B48080*              END-IF
+B48080*           END-IF
+B48080*        ELSE
+B48080*           MOVE "03" TO WS-NO-BAN-INDICATOR
+B48080*           GO TO B027-EXIT
+B48080*        END-IF
+B48080*     END-IF
+
+B48080     IF DBIOMOD-STAT = "****"
+B48080        AND WA-IN-40-ACCT-NO = CASV-ACCOUNT-NO
+B48080        AND WA-SERIAL-NO     = CASV-CHQ-NUMBER
+B48080        IF CASV-STAT = "00"
+B48080           IF CASV-TRN-CODE = 51074
+B48080              MOVE "02" TO WS-NO-BAN-INDICATOR
+B48080           ELSE
+B48080              IF CASV-PROCESS-CODE = "12"
+B48080                 MOVE "04" TO WS-NO-BAN-INDICATOR
+B48080              ELSE 
+B48080                 IF CASV-PROCESS-CODE = "91"
+B48080                    MOVE "05" TO WS-NO-BAN-INDICATOR
+G48086                 ELSE
+G48086                    IF CASV-PROCESS-CODE = "07"
+G48086                       MOVE "06" TO WS-NO-BAN-INDICATOR
+B48080                    ELSE
+K48088                       IF CASV-PROCESS-CODE = "06" 
+K48088                          MOVE "06" TO WS-NO-BAN-INDICATOR
+K48088                       ELSE
+SAIKAL*------------START OF IR OLRR FIX--------------------------
+                PERFORM S0011-FETCH-OLRR THRU S0011-EXIT
+SAIKAL*------------END OF IR OLRR FIX-----------------------------
+B48080                          MOVE "01" TO WS-NO-BAN-INDICATOR
+K48088                       END-IF
+G48086                    END-IF
+B48080                 END-IF
+B48080              END-IF
+B48080           END-IF
+B48080        ELSE
+B48080*           MOVE "03" TO WS-NO-BAN-INDICATOR
+C48080           IF CASV-TRN-CODE = 50334
+D48080              SET TXOP-AREA-ALL    TO TRUE
+C48080*D48080              MOVE "05" TO WS-NO-BAN-INDICATOR
+D48080              MOVE "05"            TO TXOP-CAS-SUFF
+C48080              PERFORM X1010-GET-TXOP THRU X1019-EXIT
+C48080              MOVE  UTTXOPCA-TEXT  TO WA-GRID-CHQ-STAT
+C48080              MOVE WA-SERIAL-NO    TO WA-GRID-CHQ-NUM-FROM
+C48080                                      WA-GRID-CHQ-NUM-TO
+C48080              MOVE ZEROS           TO WA-GRID-CHQ-AMOUNT
+C48080           END-IF
+B48080           GO TO B027-EXIT
+B48080        END-IF
+B48080     END-IF
+
+B48080
+B48080     IF DBIOMOD-STAT = "****"
+B48080        AND WA-IN-40-ACCT-NO = CASV-ACCOUNT-NO
+B48080        AND WA-SERIAL-NO  = CASV-CHQ-NUMBER
+B48080        SET TXOP-AREA-ALL TO TRUE
+K48088        IF CASV-TRN-CODE = 51079 AND
+K48088           WS-NO-BAN-INDICATOR = "06"
+K48088           SET TXOP-AREA-CASV TO TRUE
+K48088        END-IF
+B48080        MOVE WS-NO-BAN-INDICATOR TO TXOP-CAS-SUFF
+B48080        PERFORM X1010-GET-TXOP THRU X1019-EXIT
+B48080        MOVE  UTTXOPCA-TEXT    TO WA-GRID-CHQ-STAT
+SSSSSS*----------------
+SSSSSS        IF      (WA-IN-40-ACCT-NO = OLRR-ACCOUNT-NO)
+SSSSSS            AND    (OLRR-ACTION = SPACES)
+SSSSSS           AND    (WA-SERIAL-NO    = OLRR-CHEQUE-NO)
+SSSSSS        SET TXOP-AREA-ALL    TO TRUE
+SSSSSS        MOVE "07"            TO TXOP-CAS-SUFF
+SSSSSS        PERFORM X1010-GET-TXOP THRU X1019-EXIT
+SSSSSS           MOVE  UTTXOPCA-TEXT  TO WA-GRID-CHQ-STAT
+SSSSS         END-IF
+SSSSSS*------------END IF
+B48080        MOVE WA-SERIAL-NO     TO WA-GRID-CHQ-NUM-FROM
+B48080                                 WA-GRID-CHQ-NUM-TO
+B48080        MOVE CASV-AMOUNT      TO WA-GRID-CHQ-AMOUNT
+B48080        MOVE 1 TO WS-NO-ACT
+B48080        GO TO B027-EXIT
+B48080     END-IF
+B48080
+B48080     IF STRT-AREA-SOC-NO NOT = CASV-SOC-NO OR
+B48080        WA-IN-40-ACCT-NO NOT = CASV-ACCOUNT-NO
+B48080*        MOVE "ACTIVO"      TO WA-GRID-CHQ-STAT
+B48080        SET TXOP-AREA-ALL    TO TRUE
+B48080        MOVE "05"            TO TXOP-CAS-SUFF
+B48080        PERFORM X1010-GET-TXOP THRU X1019-EXIT
+B48080        MOVE  UTTXOPCA-TEXT  TO WA-GRID-CHQ-STAT
+B48080        MOVE WA-SERIAL-NO    TO WA-GRID-CHQ-NUM-FROM
+B48080                                WA-GRID-CHQ-NUM-TO
+B48080        MOVE ZEROS           TO WA-GRID-CHQ-AMOUNT
+B48080        GO TO B027-EXIT
+B48080     END-IF.
+B48080
+B48080     IF CASV-CHQ-NUMBER > WA-SERIAL-NO
+B48080*        MOVE "ACTIVO"      TO WA-GRID-CHQ-STAT
+B48080        SET TXOP-AREA-ALL   TO TRUE
+B48080        MOVE "05"           TO TXOP-CAS-SUFF
+B48080        PERFORM X1010-GET-TXOP THRU X1019-EXIT
+B48080        MOVE  UTTXOPCA-TEXT TO WA-GRID-CHQ-STAT
+B48080        MOVE WA-SERIAL-NO   TO WA-GRID-CHQ-NUM-FROM
+B48080                               WA-GRID-CHQ-NUM-TO
+B48080        MOVE ZEROS          TO WA-GRID-CHQ-AMOUNT
+B48080     END-IF.
+B48080
+B48080 B027-EXIT.
+B48080     EXIT.
+
+B48080 B028-CHK-BAN.
+B48080
+B48080*G48086     IF WS-NO-BAN-INDICATOR = "01" OR "03"
+B48080*G48086        GO TO B028-EXIT
+B48080*G48086     END-IF.
+B48080
+B48080     MOVE STRT-AREA-SOC-NO  TO WA-ALT-SOC.
+B48080     MOVE WA-IN-40-ACCT-NO  TO WA-ALT-ACCT-NO.
+B48080     MOVE "03"              TO WA-ALT-REC-CODE.
+B48080     MOVE 0                 TO WA-ALT-REC-STATUS
+B48080                               WA-ALT-CHQ-NO-FROM
+B48080                               WA-ALT-CHQ-NO-TO
+B48080                               WA-ALT-REC-NO
+B48080                               WA-FIRST-TIME-FLAG1.
+B48080
+B48080 B028-LOOP.
+B48080
+B48080     MOVE "READNEXT"        TO DBIOMOD-FUNCTION.
+B48080*T08142     MOVE WA-ALT-CASM-KEY   TO DBIOMOD-KEY.
+B48080*T08142     MOVE 1                 TO DBIOMOD-KEY-NO.
+T08142      MOVE CASM-KEY          TO DBIOMOD-KEY
+T08142      MOVE 0                 TO DBIOMOD-KEY-NO
+B48080     PERFORM D030-CASM-DB-ACCESS THRU D039-EXIT.
+B48080     MOVE DBIOMOD-RECORD    TO CASM-REC.
+B48080     IF DBIOMOD-STAT = "MRNF"
+B48080        MOVE 0 TO WA-MSG-ERR-FLAG
+B48080     END-IF.
+B48080 
+B48080     IF DBIOMOD-STAT NOT = "****" AND "MRNF"
+B48080        MOVE 155 TO WA-OUTPUT-ERR-MSG-NO
+B48080        MOVE 1   TO WA-MSG-ERR-FLAG
+N48083        STRING " CASM ACCESS ERROR : "
+N48083               " DBIO-STAT =         " DBIOMOD-STAT
+N48083               " DBIOMOD-KEY =       " DBIOMOD-KEY
+N48083               " DBIOMOD-FUNCTION =  " DBIOMOD-FUNCTION
+N48083        DELIMITED BY SIZE INTO UT8500CA-INPUT-MSG
+N48083        SET  UT8500CA-NORMAL-DISPLAY TO TRUE
+N48083        CALL "UT8500"        USING UT8500CA-AREA
+N48083        MOVE "CASM"          TO WA-OUTPUT-DATA-SET
+N48083        MOVE DBIOMOD-STAT    TO WA-OUTPUT-STATUS
+B48080        GO TO B028-EXIT
+B48080     END-IF.
+B48080
+A48086     IF CASM-SOC      = STRT-AREA-SOC-NO
+A48086        AND
+A48086        CASM-ACCT-NO  = WA-IN-40-ACCT-NO
+A48086        AND
+A48086        CASM-REC-CODE = "03"
+A48086        CONTINUE
+A48086     ELSE
+A48086        MOVE "MRNF" TO DBIOMOD-STAT
+A48086     END-IF
+A48086
+B48080     IF DBIOMOD-STAT = "MRNF"
+B48080        GO TO B028-EXIT
+B48080     END-IF.
+B48080 
+B48080*A48086     IF ((CASM-SOC        NOT = WA-ALT-SOC)      OR
+B48080*A48086         (CASM-ACCT-NO    NOT = WA-ALT-ACCT-NO)  OR
+B48080*A48086         (CASM-REC-CODE   NOT = WA-ALT-REC-CODE) OR
+B48080*A48086         (CASM-REC-STATUS NOT = "00"))
+B48080*A48086         GO TO B028-EXIT
+B48080*A48086     END-IF.
+B48080
+B48080    DISPLAY ' VALORES ' CASM-ACCT-NO     ' '
+B48080                        WA-SERIAL-NO     ' ' 
+B48080                        CASM-CHQ-NO-FROM ' '
+B48080                        CASM-CHQ-NO-TO
+
+B48080     IF WA-SERIAL-NO = CASM-CHQ-NO-TO AND
+B48080        WA-SERIAL-NO = CASM-CHQ-NO-FROM AND
+B48080        (WS-NO-BAN-INDICATOR = "02" OR "04")
+B48080
+B48080        SET TXOP-AREA-STOP TO TRUE
+A48124        PERFORM B030-BAN-TXOP THRU B030-EXIT
+A48124        IF (WA-SUSP-TRANS = "Y")
+A48124           MOVE "07"          TO TXOP-CAS-SUFF
+A48124        ELSE
+B48080           MOVE CASM-BAN-TYPE TO TXOP-CAS-SUFF
+A48124        END-IF
+B48080        PERFORM X1010-GET-TXOP THRU X1019-EXIT
+B48080        MOVE  UTTXOPCA-TEXT    TO WA-GRID-TIPO-PROHIBI
+B48080        MOVE WA-SERIAL-NO      TO WA-GRID-CHQ-NUM-FROM
+B48080                                  WA-GRID-CHQ-NUM-TO
+B48080        MOVE CASM-CHQ-AMOUNT   TO WA-GRID-CHQ-AMOUNT
+B48080*        MOVE "PROHIBIDO"       TO WA-GRID-CHQ-STAT
+B48080        SET TXOP-AREA-CASM     TO TRUE
+B48080        MOVE "03"              TO TXOP-CAS-SUFF
+B48080        PERFORM X1010-GET-TXOP THRU X1019-EXIT
+B48080        MOVE  UTTXOPCA-TEXT    TO WA-GRID-CHQ-STAT
+B48080        MOVE 1 TO WS-NO-ACT
+B48080        GO TO B028-EXIT
+B48080     END-IF.
+B48080
+B48080     IF WA-SERIAL-NO  <= CASM-CHQ-NO-TO AND
+B48080        WA-SERIAL-NO  >= CASM-CHQ-NO-FROM
+B48080        AND (WS-NO-BAN-INDICATOR NOT = "02")
+B48080        SET TXOP-AREA-STOP TO TRUE
+A48124        PERFORM B030-BAN-TXOP THRU B030-EXIT
+A48124        IF (WA-SUSP-TRANS = "Y")
+A48124           MOVE "07"          TO TXOP-CAS-SUFF
+A48124        ELSE
+B48080           MOVE CASM-BAN-TYPE TO TXOP-CAS-SUFF
+A48124        END-IF
+B48080        PERFORM X1010-GET-TXOP THRU X1019-EXIT
+B48080        MOVE  UTTXOPCA-TEXT    TO WA-GRID-TIPO-PROHIBI
+B48080        MOVE WA-SERIAL-NO      TO WA-GRID-CHQ-NUM-FROM
+B48080                                  WA-GRID-CHQ-NUM-TO  
+D48043        MOVE CASM-CHQ-AMOUNT   TO WA-GRID-CHQ-AMOUNT
+B48080*        MOVE "PROHIBIDO"       TO WA-GRID-CHQ-STAT
+B48080        SET TXOP-AREA-CASM     TO TRUE
+B48080        MOVE "03"              TO TXOP-CAS-SUFF
+B48080        PERFORM X1010-GET-TXOP THRU X1019-EXIT
+B48080        MOVE  UTTXOPCA-TEXT    TO WA-GRID-CHQ-STAT
+B48080        MOVE 1 TO WS-NO-ACT
+B48080        GO TO B028-EXIT
+B48080     END-IF.
+B48080
+B48080     MOVE CASM-SOC         TO WA-ALT-SOC.
+B48080     MOVE CASM-ACCT-NO     TO WA-ALT-ACCT-NO.
+B48080     MOVE CASM-REC-CODE    TO WA-ALT-REC-CODE.
+B48080     MOVE CASM-REC-STATUS  TO WA-ALT-REC-STATUS.
+B48080     MOVE CASM-CHQ-NO-FROM TO WA-ALT-CHQ-NO-FROM
+B48080     MOVE CASM-CHQ-NO-TO   TO WA-ALT-CHQ-NO-TO
+B48080     MOVE CASM-REC-NO      TO WA-ALT-REC-NO.
+B48080     GO TO B028-LOOP.
+B48080
+B48080 B028-EXIT.
+B48080     EXIT.
+
+B48080 B029-CHK-LEVAN.
+B48080
+B48080     MOVE STRT-AREA-SOC-NO TO WA-CABM-SOC-NO.
+B48080     MOVE CASM-ACCT-NO     TO WA-CABM-ACCT-NO.
+B48080     MOVE CASM-CHQ-NO-FROM TO WA-CABM-CHQ-NO-FROM.
+B48080     MOVE CASM-CHQ-NO-TO   TO WA-CABM-CHQ-NO-TO.
+B48080     MOVE 0                TO WA-CABM-REC-NO.
+B48080
+B48080 B029-DATE-LEVAN.
+B48080     MOVE "READNEXT"       TO DBIOMOD-FUNCTION.
+B48080     MOVE WA-CABM-ALT-KEY  TO DBIOMOD-KEY.
+B48080     MOVE 3                TO DBIOMOD-KEY-NO.
+B48080     PERFORM D050-ACCESS-CABM THRU D050-EXIT.
+B48080     IF DBIOMOD-STAT NOT = "****" AND "MRNF"
+B48080        GO TO B029-EXIT
+B48080     END-IF.
+B48080
+A48086     IF CABM-SOC-NO = STRT-AREA-SOC-NO
+A48086        AND
+A48086        CABM-ACCT-NO = CASM-ACCT-NO
+A48086        AND
+A48086        CABM-CHQ-NO-FROM = CASM-CHQ-NO-FROM
+A48086        AND
+A48086        CABM-CHQ-NO-TO   = CASM-CHQ-NO-TO 
+A48124        AND
+A48124        CABM-STATUS = 03
+A48086        CONTINUE
+A48086     ELSE
+A48086        MOVE "MRNF" TO DBIOMOD-STAT
+A48086     END-IF.
+A48086
+B48080     IF DBIOMOD-STAT = "MRNF"
+B48080        GO TO B029-EXIT
+B48080     END-IF.
+B48080
+B48080*A48086     IF (CABM-SOC-NO      NOT = WA-CABM-SOC-NO)      OR
+B48080*A48086        (CABM-ACCT-NO     NOT = WA-CABM-ACCT-NO)     OR
+B48080*A48086        (CABM-CHQ-NO-FROM NOT = WA-CABM-CHQ-NO-FROM) OR
+B48080*A48086        (CABM-CHQ-NO-TO   NOT = WA-CABM-CHQ-NO-TO)
+B48080*A48086        GO TO B029-EXIT
+B48080*A48086     END-IF
+B48080
+B48080     IF WA-CABM-CHQ-NO-TO   = CASM-CHQ-NO-TO AND
+B48080        WA-CABM-CHQ-NO-FROM = CASM-CHQ-NO-FROM 
+B48080        MOVE CABM-BAN-EXPIRY-DT   TO UT0020-BINARY-DATE
+B48080        MOVE 1                    TO UT0020-FUNCTION
+B48080        PERFORM X600-UT0020-PARA THRU X609-EXIT
+B48080        MOVE UT0020-DATE-DDMMCCYY TO WA-GRID-CHQ-DATE-LEV
+B48080     END-IF
+B48080 
+B48080     MOVE CABM-ACCT-NO     TO WA-CABM-ACCT-NO.
+B48080     MOVE CABM-CHQ-NO-FROM TO WA-CABM-CHQ-NO-FROM.
+B48080     MOVE CABM-CHQ-NO-TO   TO WA-CABM-CHQ-NO-TO.
+B48080     MOVE CABM-REC-NO      TO WA-CABM-REC-NO.
+B48080     GO TO B029-DATE-LEVAN.
+
+B48080 B029-EXIT.
+B48080     EXIT.
+
+A48124 B030-BAN-TXOP.
+A48124     MOVE "N"              TO WA-SUSP-TRANS
+A48124     MOVE STRT-AREA-SOC-NO TO WA-CABM-SOC-NO
+A48124     MOVE CASM-ACCT-NO	 TO WA-CABM-ACCT-NO
+A48124     MOVE CASM-CHQ-NO-FROM TO WA-CABM-CHQ-NO-FROM
+A48124     MOVE CASM-CHQ-NO-TO	 TO WA-CABM-CHQ-NO-TO
+A48124     MOVE 0		 TO WA-CABM-REC-NO.
+A48124     MOVE "READNEXT"	 TO DBIOMOD-FUNCTION
+A48124     MOVE WA-CABM-ALT-KEY	 TO DBIOMOD-KEY
+A48124     MOVE 3		 TO DBIOMOD-KEY-NO
+A48124     PERFORM D050-ACCESS-CABM THRU D050-EXIT
+A48124     IF DBIOMOD-STAT = "****"
+A48124        IF (CABM-SOC-NO = STRT-AREA-SOC-NO)      AND
+A48124           (CABM-ACCT-NO = CASM-ACCT-NO)         AND
+A48124           (CABM-CHQ-NO-FROM = CASM-CHQ-NO-FROM) AND
+A48124           (CABM-CHQ-NO-TO   = CASM-CHQ-NO-TO)
+A48124           IF (CABM-CHQ-BAN)           AND
+A48124              (CABM-BAN-TYPE = '5')    AND
+A48124              (CABM-OTHER-REASONS = "SUSPENSION T.")
+A48124              MOVE "Y"     TO WA-SUSP-TRANS
+A48124           END-IF
+A48124        END-IF
+A48124     END-IF.
+A48124 B030-EXIT.
+A48124     EXIT.
+
+T48088 B035-PROC-CHQ-ACT.
+J45865     MOVE 0         TO SW-FIN-LOOP
+           MOVE "N"                        TO WA-MORE-SEARCH.
+T48088     PERFORM F055-VAL-DATA-IN.
+T48088     IF MORE-SEARCH THEN
+T48088        IF WA-IN-41-SAV-CHQ-NUM >= WA-IN-41-SAV-CHQ-FRM
+J45865*T48088*           PERFORM B036-LEER-CASM
+J45865            MOVE "****"              TO DBIOMOD-STAT
+T48088        ELSE
+T48088           MOVE WA-IN-41-SAV-CHQ-NUM TO WA-FIRST-CHQ-NO
+T08142                                        CASM-CHQ-NO-TO
+T48088           MOVE WA-IN-41-SAV-CHQ-FRM TO WA-LAST-CHQ-NO1 
+T08142                                        CASM-CHQ-NO-FROM
+T48088           MOVE "****"               TO DBIOMOD-STAT              
+T48088        END-IF
+T48088     ELSE
+T48088        PERFORM B036-LEER-CASM
+T48088     END-IF. 
+T48088     IF DBIOMOD-STAT = "****" THEN
+T48088        MOVE 1       TO WA-NUM-RECS
+T48088        MOVE SPACES  TO WA-GRID-TIPO-PROHIBI
+T48088                        WA-GRID-CHQ-PICKUP-BRCH
+T48088                        WA-GRID-USER-PROHIBI
+T48088                        WA-GRID-CHQ-DATE
+T48088                        WA-GRID-CHQ-DATE-LEV
+T48088
+J45865*             MOVE 0        TO SW-FIN-LOOP
+             PERFORM UNTIL FIN-LOOP
+T48088         PERFORM VARYING WA-SERIAL-NO FROM WA-FIRST-CHQ-NO BY 1
+J45865*T48088*             UNTIL (WA-SERIAL-NO > WA-LAST-CHQ-NO1)
+J45865*T48088*             OR WA-MSG-ERR-FLAG = 1 OR WA-NUM-RECS > 20
+J45865              UNTIL WA-MSG-ERR-FLAG = 1 OR  WA-NUM-RECS > 20
+T48088           MOVE ZEROS      TO WA-OUTPUT-ERR-MSG-NO
+T48088           MOVE "00"       TO WS-NO-BAN-INDICATOR
+T48088           MOVE 0          TO WS-NO-ACT
+J45865           IF WA-CASV-FOUND
+T48088           PERFORM B027-FIND-CHQ-STAT  THRU B027-EXIT
+J45865           END-IF
+T48088           IF WA-MSG-ERR-FLAG = 0
+T48088              MOVE SPACES           TO WA-GRID-TIPO-PROHIBI
+J45865              IF WA-CHQ-NO-FOUND
+T48088              PERFORM B028-CHK-BAN  THRU B028-EXIT
+J45865              END-IF
+T48088              MOVE LENGTH OF WA-OUT-DATA TO WA-OUTPUT-MSG-LENGTH
+T48088              ADD 1 TO WA-OUTPUT-MSG-LENGTH
+T48088              MOVE 2 TO WA-FORM
+L48080              IF WS-NO-ACT = 0
+L48080                 IF WA-SCR-NUM = 1
+L48080                    MOVE 0 TO STRT-AREA-IEXEC-CNTL
+L48080                 ELSE
+L48080                    MOVE 4 TO STRT-AREA-IEXEC-CNTL
+L48080                    MOVE 1 TO WA-SCR-NUM
+L48080                 END-IF
+L48080              END-IF
+B48080              MOVE 50241 TO STRT-AREA-TRN-NO
+B48080              MOVE 998   TO WA-OUTPUT-ERR-MSG-NO
+B48080              IF WS-NO-ACT = 0
+F48080                 IF RANGEWISE-SEARCH
+F48080                    IF WA-GRID-CHQ-NUM-FROM >= 
+F48080                       WA-IN-40-CHQ-NUM-FROM AND
+T48088                       WA-GRID-CHQ-NUM-TO <= 
+T48088                       WA-IN-40-CHQ-NUM-TO
+T48088                       PERFORM S0020-SEND THRU S0029-EXIT
+T48088                    END-IF 
+T48088                 ELSE
+T48088                    PERFORM S0020-SEND THRU S0029-EXIT
+T48088                 END-IF
+T48088              END-IF
+T48088           END-IF
+T48088           IF WS-NO-ACT = 0
+T48088              IF RANGEWISE-SEARCH
+T48088                 IF WA-GRID-CHQ-NUM-FROM >= 
+T48088                                  WA-IN-40-CHQ-NUM-FROM
+T48088                    AND
+T48088                    WA-GRID-CHQ-NUM-TO <= WA-IN-40-CHQ-NUM-TO
+T48088                    COMPUTE WA-NUM-RECS = WA-NUM-RECS + 1
+T48088                 END-IF 
+T48088              ELSE
+T48088                 COMPUTE WA-NUM-RECS = WA-NUM-RECS + 1
+J45865                 IF   WA-INPUT-CHQ-NUM-TO > ZEROES
+J45865                 AND  WA-SERIAL-NO >= WA-INPUT-CHQ-NUM-TO
+J45865                     MOVE 1  TO SW-FIN-LOOP
+J45865                     MOVE 21 TO WA-NUM-RECS
+J45865                 END-IF  
+T48088              END-IF
+T48088           END-IF
+T48088         END-PERFORM
+T48088         IF WA-SERIAL-NO >= WA-LAST-CHQ-NO1 AND WA-NUM-RECS < 20
+T48088            MOVE STRT-AREA-SOC-NO       TO WA-ALT-SOC
+T08142                                           CASM-SOC
+T48088            MOVE WA-IN-40-ACCT-NO       TO WA-ALT-ACCT-NO
+T08142                                           CASM-ACCT-NO
+T48088            MOVE 02                     TO WA-ALT-REC-CODE
+T08142                                           CASM-REC-CODE
+T48088            MOVE 00                     TO WA-ALT-REC-STATUS
+T08142                                           CASM-REC-STATUS
+T48088            MOVE WA-SERIAL-NO           TO WA-ALT-CHQ-NO-FROM
+T08142                                           CASM-CHQ-NO-FROM
+T48088            MOVE 0                      TO WA-ALT-CHQ-NO-TO
+T08142                                           CASM-CHQ-NO-TO
+K71486            MOVE WA-SAVE-REC-NO-T       TO WA-WORK-BIN9
+K71486            MOVE WA-WORK-4X             TO WA-ALT-REC-NO
+T48088*K71486                                           WA-ALT-REC-NO
+T08142                                           CASM-REC-NO
+T48088            PERFORM B036-LEER-CASM
+T48088            IF DBIOMOD-STAT EQUAL "****" THEN
+T48088               MOVE CASM-CHQ-NO-FROM    TO WA-FIRST-CHQ-NO
+T48088               MOVE CASM-CHQ-NO-TO      TO WA-LAST-CHQ-NO1
+                  ELSE
+                     MOVE 1 TO SW-FIN-LOOP 
+T48088            END-IF
+               ELSE
+		  MOVE 1 TO SW-FIN-LOOP
+T48088         END-IF
+              END-PERFORM
+T48088        IF WA-NUM-RECS > 1        
+T48088           IF WA-NUM-RECS = 21 OR 
+T48088              WA-SERIAL-NO > WA-LAST-CHQ-NO1
+                    MOVE WA-SERIAL-NO  TO WA-IN-41-SAV-CHQ-NUM  
+T48088              PERFORM S0090-SEND-ACCT-INFO THRU S0090-EXIT
+T48088           END-IF
+T48088        ELSE
+T48088           MOVE 188 TO WA-OUTPUT-ERR-MSG-NO
+T48088           MOVE 1   TO WA-MSG-ERR-FLAG
+T48088           STRING " CASM ACCESS ERROR RANGO : "
+T48088                  " DBIO-STAT =         " DBIOMOD-STAT
+T48088                  " DBIOMOD-KEY =       " DBIOMOD-KEY
+T48088                  " DBIOMOD-FUNCTION =  " DBIOMOD-FUNCTION
+T48088           DELIMITED BY SIZE INTO UT8500CA-INPUT-MSG
+T48088           SET  UT8500CA-NORMAL-DISPLAY TO TRUE
+T48088           CALL "UT8500"        USING UT8500CA-AREA
+T48088           MOVE "CASM"          TO WA-OUTPUT-DATA-SET
+T48088           MOVE DBIOMOD-STAT    TO WA-OUTPUT-STATUS
+T48088        END-IF
+T48088     ELSE
+T48088        IF DBIOMOD-STAT = "MRNF" THEN 
+T48088           MOVE 3440 TO WA-OUTPUT-ERR-MSG-NO
+T48088           MOVE 1   TO WA-MSG-ERR-FLAG
+T48088           STRING " CASM ACCESS ERROR : "
+T48088                  " DBIO-STAT =         " DBIOMOD-STAT
+T48088                  " DBIOMOD-KEY =       " DBIOMOD-KEY
+T48088                  " DBIOMOD-FUNCTION =  " DBIOMOD-FUNCTION
+T48088           DELIMITED BY SIZE INTO UT8500CA-INPUT-MSG
+T48088           SET  UT8500CA-NORMAL-DISPLAY TO TRUE
+T48088           CALL "UT8500"        USING UT8500CA-AREA
+T48088           MOVE "CASM"          TO WA-OUTPUT-DATA-SET
+T48088           MOVE DBIOMOD-STAT    TO WA-OUTPUT-STATUS
+T48088        END-IF
+T48088     END-IF.
+T48088 B035-EXIT.
+T48088     EXIT.
+
+T48088 B036-LEER-CASM. 
+T48088     MOVE "READNEXT"        TO DBIOMOD-FUNCTION.
+T48088*T08142     MOVE WA-ALT-CASM-KEY   TO DBIOMOD-KEY.
+T48088*T08142     MOVE 1                 TO DBIOMOD-KEY-NO.
+T08142      MOVE CASM-KEY          TO DBIOMOD-KEY
+T08142      MOVE 0                 TO DBIOMOD-KEY-NO
+T48088     PERFORM D030-CASM-DB-ACCESS THRU D039-EXIT.
+T48088     MOVE DBIOMOD-RECORD    TO CASM-REC.
+T48088     IF DBIOMOD-STAT NOT = "****" AND "MRNF"
+T48088        MOVE 155 TO WA-OUTPUT-ERR-MSG-NO
+T48088        MOVE 1   TO WA-MSG-ERR-FLAG
+T48088        STRING " CASM ACCESS ERROR : "
+T48088               " DBIO-STAT =         " DBIOMOD-STAT
+T48088               " DBIOMOD-KEY =       " DBIOMOD-KEY
+T48088               " DBIOMOD-FUNCTION =  " DBIOMOD-FUNCTION
+T48088        DELIMITED BY SIZE INTO UT8500CA-INPUT-MSG
+T48088        SET  UT8500CA-NORMAL-DISPLAY TO TRUE
+T48088        CALL "UT8500"        USING UT8500CA-AREA
+T48088        MOVE "CASM"          TO WA-OUTPUT-DATA-SET
+T48088        MOVE DBIOMOD-STAT    TO WA-OUTPUT-STATUS
+T48088     ELSE
+T48088        IF CASM-SOC      = STRT-AREA-SOC-NO
+T48088           AND
+T48088           CASM-ACCT-NO  = WA-IN-40-ACCT-NO
+T48088*T08142           AND
+T48088*T08142         CASM-REC-CODE = "02"
+T08142          IF CASM-REC-CODE = "02"
+J45865            IF  CASM-CHQ-NO-FROM = WA-INPUT-CHQ-NUM-FROM
+J45865             AND  CASM-CHQ-NO-TO   = WA-INPUT-CHQ-NUM-TO
+T48088           MOVE CASM-CHQ-NO-TO   TO WA-LAST-CHQ-NO1
+T48088           MOVE CASM-CHQ-NO-FROM TO WA-FIRST-CHQ-NO
+T48088                                    WA-IN-41-SAV-CHQ-FRM
+K71486           MOVE CASM-REC-NO      TO WA-WORK-4X
+K71486           MOVE WA-WORK-BIN9     TO WA-SAVE-REC-NO-T
+J45865           SET WA-CASV-FOUND     TO TRUE
+J45865            ELSE 
+J45865              IF  WA-INPUT-CHQ-NUM-FROM = ZEROES
+J45865               AND WA-INPUT-CHQ-NUM-TO  = ZEROES
+J45865 
+T48088           MOVE CASM-CHQ-NO-TO   TO WA-LAST-CHQ-NO1
+T48088           MOVE CASM-CHQ-NO-FROM TO WA-FIRST-CHQ-NO
+T48088                                    WA-IN-41-SAV-CHQ-FRM
+K71486           MOVE CASM-REC-NO      TO WA-WORK-4X
+K71486           MOVE WA-WORK-BIN9     TO WA-SAVE-REC-NO-T
+J45865           SET WA-CASV-FOUND     TO TRUE
+J45865           SET WA-CHQ-FOUND TO TRUE
+J45865              ELSE 
+J45865                 SET WA-CASV-NO-FOUND  TO TRUE
+J45865                 SET WA-CHQ-NO-FOUND   TO TRUE
+J45865                GO TO B036-LEER-CASM 
+J45865               END-IF  
+J45865              END-IF
+T08142          ELSE
+T08142           GO TO B036-LEER-CASM 
+T08142*          END-IF
+T48088        ELSE
+T48088           MOVE "MRNF" TO DBIOMOD-STAT
+T48088        END-IF
+T48088     END-IF.
+
+E48130 B040-CHK-LEVAN.
+E48130     MOVE STRT-AREA-SOC-NO TO WA-CABM-SOC-NO.
+E48130     MOVE CABM-ACCT-NO     TO WA-CABM-PK-ACCT-NO.
+E48130     MOVE CABM-REC-NO      TO WA-CABM-PK-REC-NO.
+E48130 B040-DATE-LEVAN.
+E48130     MOVE "READNEXT"       TO DBIOMOD-FUNCTION.
+E48130     MOVE WA-CABM-KEY      TO DBIOMOD-KEY.
+E48130     MOVE 3                TO DBIOMOD-KEY-NO.
+E48130     PERFORM D050-ACCESS-CABM THRU D050-EXIT.
+E48130     IF DBIOMOD-STAT NOT = "****" AND "MRNF"
+E48130        GO TO B049-EXIT
+E48130     END-IF.
+E48130     IF CABM-ACCT-NO NOT = WA-CABM-PK-ACCT-NO
+E48130        SET  WS-STOP-FLAG TO TRUE
+E48130        GO TO B049-EXIT
+E48130     END-IF.
+E48130     IF DBIOMOD-STAT = "MRNF"
+E48130        GO TO B049-EXIT
+E48130     END-IF.
+E48130     IF WA-CABM-CHQ-NO-TO   = CABM-CHQ-NO-TO AND
+E48130        WA-CABM-CHQ-NO-FROM = CABM-CHQ-NO-FROM 
+E48130        MOVE CABM-BAN-EXPIRY-DT   TO UT0020-BINARY-DATE
+E48130        MOVE 1                    TO UT0020-FUNCTION
+E48130        PERFORM X600-UT0020-PARA THRU X609-EXIT
+E48130     END-IF
+E48130     MOVE CABM-ACCT-NO     TO WA-CABM-ACCT-NO
+E48130                              WA-CABM-PK-ACCT-NO.
+E48130     MOVE CABM-CHQ-NO-FROM TO WA-CABM-CHQ-NO-FROM.
+E48130     MOVE CABM-CHQ-NO-TO   TO WA-CABM-CHQ-NO-TO.
+E48130     MOVE CABM-REC-NO      TO WA-CABM-REC-NO
+E48130                              WA-CABM-PK-REC-NO.
+E48130     GO TO B040-DATE-LEVAN.
+E48130 B049-EXIT.
+E48130     EXIT.
+
+
+
+B48080 D045-ACCESS-CASV.
+B48080     MOVE CASV-KEY-AREA  TO DBIOMOD-KEY.
+B48080     MOVE "READNEXT"     TO DBIOMOD-FUNCTION.
+B48080     MOVE "CASV"         TO DBIOMOD-FILE
+B48080                            DBIOMOD-SUFFIX.
+B48080     MOVE "DBIO"         TO DBIOMOD-PREFIX.
+B48080     MOVE SPACE          TO DBIOMOD-STATUS
+B48080                            DBIOMOD-RELEASE-LOCK
+B48080                            DBIOMOD-ACCESS-COMMAND
+B48080                            DBIOMOD-ACCESS-COND.
+B48080     MOVE 0              TO DBIOMOD-KEY-NO.
+B48080
+B48080     CALL DBIOMODNAME USING DBIOMOD-FILE
+B48080                            DBIOMOD-KEY
+B48080                            CASV-DATA-REC
+B48080                            DBIOMOD-FUNCTION
+B48080                            DBIOMOD-KEY-NO
+B48080                            DBIOMOD-RELEASE-LOCK
+B48080                            DBIOMOD-ACCESS-COMMAND
+B48080                            DBIOMOD-ACCESS-COND
+B48080                            DBIOMOD-STATUS.
+B48080
+B48080 D045-EXIT.
+B48080     EXIT.
+B48080
+B48080 D030-CASM-DB-ACCESS.
+B48080     MOVE "CASM"                TO DBIOMOD-FILE
+B48080                                   DBIOMOD-SUFFIX.
+B48080     MOVE "DBIO"                TO DBIOMOD-PREFIX.
+B48080     MOVE SPACE                 TO DBIOMOD-STATUS
+B48080                                   DBIOMOD-ACCESS-COMMAND
+B48080                                   DBIOMOD-ACCESS-COND.
+B48080     CALL "DBIOCASM" USING DBIOMOD-FILE
+B48080                           DBIOMOD-KEY
+B48080                           DBIOMOD-RECORD
+B48080                           DBIOMOD-FUNCTION
+B48080                           DBIOMOD-KEY-NO
+B48080                           DBIOMOD-RELEASE-LOCK
+B48080                           DBIOMOD-ACCESS-COMMAND
+B48080                           DBIOMOD-ACCESS-COND
+B48080                           DBIOMOD-STATUS.
+B48080     IF DBIOMOD-STAT NOT = "****"
+B48080        MOVE 1        TO WA-MSG-ERR-FLAG
+B48080     END-IF.
+B48080 D039-EXIT.
+B48080     EXIT.
+
+B48080 D050-ACCESS-CABM.
+B48080     MOVE "CABM"            TO DBIOMOD-FILE
+B48080                               DBIOMOD-SUFFIX.
+B48080     MOVE "DBIO"            TO DBIOMOD-PREFIX.
+B48080     MOVE SPACE             TO DBIOMOD-STATUS
+B48080                               DBIOMOD-RELEASE-LOCK
+B48080                               DBIOMOD-ACCESS-COMMAND
+B48080                               DBIOMOD-ACCESS-COND.
+B48080
+B48080     CALL DBIOMODNAME USING DBIOMOD-FILE
+B48080                            DBIOMOD-KEY
+B48080                            CABM-REC
+B48080                            DBIOMOD-FUNCTION
+B48080                            DBIOMOD-KEY-NO
+B48080                            DBIOMOD-RELEASE-LOCK
+B48080                            DBIOMOD-ACCESS-COMMAND
+B48080                            DBIOMOD-ACCESS-COND
+B48080                            DBIOMOD-STATUS.
+B48080
+B48080 D050-EXIT.
+B48080     EXIT.
+
+F48080 F045-VAL-DATA-IN.
+F48086     MOVE  WA-IN-40-CHQ-NUM-TO TO  WA-IN-40-CHQ-NUM-TO-ORI
+A48086     IF WA-IN-40-CHQ-NUM-FROM NOT = ZEROS AND SPACES
+A48086        IF WA-IN-40-CHQ-NUM-TO LESS WA-IN-40-CHQ-NUM-FROM
+A48086           MOVE 353 TO WA-OUTPUT-ERR-MSG-NO
+A48086           MOVE 1   TO WA-MSG-ERR-FLAG
+A48086           STRING " CASM ACCESS ERROR RANGO : "
+A48086                  " DBIO-STAT =         " DBIOMOD-STAT
+A48086                  " DBIOMOD-KEY =       " DBIOMOD-KEY
+A48086                  " DBIOMOD-FUNCTION =  " DBIOMOD-FUNCTION
+A48086           DELIMITED BY SIZE INTO UT8500CA-INPUT-MSG
+A48086           SET  UT8500CA-NORMAL-DISPLAY TO TRUE
+A48086           CALL "UT8500"        USING UT8500CA-AREA
+A48086           MOVE "CASM"          TO WA-OUTPUT-DATA-SET
+A48086           MOVE DBIOMOD-STAT    TO WA-OUTPUT-STATUS
+A48086           GO TO F045-EXIT
+F48086        ELSE
+F48086           IF WA-IN-40-CHQ-NUM-TO > WA-LAST-CHQ-NO
+F48086              MOVE  WA-LAST-CHQ-NO 
+F48086                TO  WA-IN-40-CHQ-NUM-TO
+A48086        END-IF  
+A48086
+A48086        IF WA-IN-40-CHQ-NUM-FROM >= WA-FIRST-CHQ-NO
+A48086           AND
+A48086           WA-IN-40-CHQ-NUM-FROM <= WA-LAST-CHQ-NO
+A48086           CONTINUE
+A48086        ELSE
+A48086           MOVE 353 TO WA-OUTPUT-ERR-MSG-NO
+A48086           MOVE 1   TO WA-MSG-ERR-FLAG
+A48086           STRING " CASM ACCESS ERROR RANGO : "
+A48086                  " DBIO-STAT =         " DBIOMOD-STAT
+A48086                  " DBIOMOD-KEY =       " DBIOMOD-KEY
+A48086                  " DBIOMOD-FUNCTION =  " DBIOMOD-FUNCTION
+A48086           DELIMITED BY SIZE INTO UT8500CA-INPUT-MSG
+A48086           SET  UT8500CA-NORMAL-DISPLAY TO TRUE
+A48086           CALL "UT8500"        USING UT8500CA-AREA
+A48086           MOVE "CASM"          TO WA-OUTPUT-DATA-SET
+A48086           MOVE DBIOMOD-STAT    TO WA-OUTPUT-STATUS
+A48086           GO TO F045-EXIT
+A48086        END-IF
+A48086     END-IF
+F48080******
+F48080     IF WA-IN-40-CHQ-NUM-FROM NOT = ZEROS AND SPACES
+F48080       SET WA-RANGE-SEARCH TO TRUE
+F48080       IF WA-IN-40-CHQ-NUM-TO = ZEROS OR SPACES
+F48080           MOVE 9999999999999 TO WA-CHQ-NUM-TO
+A48086                                 WA-IN-40-CHQ-NUM-TO 
+F48080        ELSE 
+F48080           MOVE WA-IN-40-CHQ-NUM-TO TO WA-CHQ-NUM-TO
+F48080        END-IF 
+F48080     END-IF
+F48080******
+F48080     IF WA-RANGE-SEARCH
+F48080        IF WA-AMT-SEARCH OR DATEWISE-SEARCH 
+F48080            MOVE 1 TO WA-MSG-ERR-FLAG
+F48080        ELSE 
+F48080            SET RANGEWISE-SEARCH TO TRUE
+F48080        END-IF
+F48080     END-IF.
+F48080  
+F48080 F045-EXIT.
+F48080     EXIT.
+T48088 
+T48088 F055-VAL-DATA-IN.
+T48088     IF (WA-IN-41-SAV-CHQ-NUM  = 0 AND
+T48088        (WA-IN-41-SAV-DATE     = 0) AND
+T48088        (WA-IN-41-SAV-REC-NO   = SPACES OR ZEROS) AND
+T48088        (WA-IN-41-SAV-AMOUNT   = 0) AND 
+T48088        (WA-IN-41-SAV-CHQ-FRM  = 0) AND
+T48088        (WA-IN-41-SAV-REC-CODE = SPACES OR ZEROS) AND
+T48088        (WA-IN-41-SAV-REC-STAT = SPACES OR ZEROS))
+T48088        MOVE "N" TO WA-MORE-SEARCH
+T48088        MOVE "003"                  TO WA-ALT-SOC
+T08142                                       CASM-SOC
+T48088        MOVE WA-IN-40-ACCT-NO       TO WA-ALT-ACCT-NO
+T08142                                       CASM-ACCT-NO
+T48088        MOVE "02"                   TO WA-ALT-REC-CODE
+T08142                                       CASM-REC-CODE
+T48088        MOVE 0                      TO WA-ALT-REC-STATUS
+T08142                                       CASM-REC-STATUS
+T48088                                       WA-ALT-CHQ-NO-FROM
+T08142                                       CASM-CHQ-NO-FROM
+T48088                                       WA-ALT-CHQ-NO-TO
+T08142                                       CASM-CHQ-NO-TO
+T48088                                       WA-ALT-REC-NO
+T08142                                       CASM-REC-NO
+T48088     ELSE
+J45865        SET WA-CASV-FOUND            TO TRUE
+J45865        MOVE  WA-IN-41-SAV-CHQ-NUM  TO WA-SERIAL-NO
+J45865                                    WA-FIRST-CHQ-NO
+J45865        IF WA-INPUT-CHQ-NUM-TO > ZEROES
+J45865         AND WA-IN-41-SAV-CHQ-NUM > WA-INPUT-CHQ-NUM-TO 
+J45865         MOVE 1  TO SW-FIN-LOOP 
+J45865         SET  WA-CHQ-FOUND            TO TRUE  
+J45865         SET  WA-CASV-NO-FOUND           TO TRUE
+J45865        END-IF   
+T48088        MOVE "Y" TO WA-MORE-SEARCH
+T48088        MOVE 003                    TO WA-ALT-SOC
+T08142                                       CASM-SOC
+T48088        MOVE WA-IN-40-ACCT-NO       TO WA-ALT-ACCT-NO
+T08142                                       CASM-ACCT-NO
+T48088        MOVE 02                     TO WA-ALT-REC-CODE
+T08142                                       CASM-REC-CODE
+              MOVE 00                     TO WA-ALT-REC-STATUS 
+T08142                                       CASM-REC-STATUS
+              MOVE WA-IN-41-SAV-CHQ-NUM   TO WA-ALT-CHQ-NO-FROM
+T08142                                       CASM-CHQ-NO-FROM
+T48088        MOVE 0                      TO WA-ALT-CHQ-NO-TO
+T08142                                       CASM-CHQ-NO-TO
+K71486        MOVE WA-IN-41-SAV-REC-NO    TO WA-WORK-BIN9
+K71486                                       WA-SAVE-REC-NO-T
+K71486        MOVE WA-WORK-4X             TO CASM-REC-NO
+T48088                                       WA-ALT-REC-NO
+T08142*K71486                                       CASM-REC-NO
+T48088     END-IF.
+T48088*******
+SSSSSS*-------START  OF IR OLRR FIX
+SSSSSS S0011-FETCH-OLRR.
+SSSSSS        MOVE STRT-AREA-SOC-NO  TO OLRR-ALT11-INST-NO.
+SSSSSS        MOVE WA-IN-40-ACCT-NO  TO OLRR-ALT11-ACCOUNT-NO.
+SSSSSS        IF WA-IN-41-CHQ-STAT = "01"
+              MOVE CASV-CHQ-NUMBER   TO OLRR-ALT11-CHEQUE-NO
+SSSSSS        ELSE
+              MOVE WA-SERIAL-NO      TO OLRR-ALT11-CHEQUE-NO
+              END-IF
+
+SSSSSS        MOVE ZEROES            TO OLRR-ALT11-CCYYMMDD.
+SSSSSS        MOVE ZEROES            TO OLRR-ALT11-HHMMSSHS.
+SSSSSS        MOVE SPACES                    TO OLRR-ALT11-ACTION.
+SSSSSS        MOVE "READNEXT"        TO DBIOMOD-FUNCTION.
+SSSSSS        MOVE OLRR-ALT-KEY-11   TO DBIOMOD-KEY.
+SSSSSS        MOVE 9                 TO DBIOMOD-KEY-NO.
+SSSSSs         MOVE "OLRR"            TO DBIOMOD-FILE
+SSSSSS                                  DBIOMOD-SUFFIX.
+SSSSSS        MOVE "DBIO"            TO DBIOMOD-PREFIX.
+SSSSSS        MOVE SPACE             TO DBIOMOD-STATUS
+SSSSSS                                  DBIOMOD-RELEASE-LOCK
+SSSSSS                                  DBIOMOD-ACCESS-COMMAND
+SSSSSS                                  DBIOMOD-ACCESS-COND.
+SSSSSS        CALL DBIOMODNAME USING
+SSSSSS                       DBIOMOD-FILE
+SSSSS5                       DBIOMOD-KEY
+SSSSSS                       WA-OLRR-RECORD-AREA
+SSSSSS                       DBIOMOD-FUNCTION
+SSSSSS                       DBIOMOD-KEY-NO
+SSSSSS                       DBIOMOD-RELEASE-LOCK
+SSSSSS                       DBIOMOD-ACCESS-COMMAND
+SSSSSS                       DBIOMOD-ACCESS-COND
+SSSSSS                       DBIOMOD-STATUS.
+SSSSSS        IF DBIOMOD-STAT NOT = "****" AND "MRNF"
+SSSSSS           MOVE 155         TO WA-OUTPUT-ERR-MSG-NO
+SSSSS5           MOVE  1          TO WA-MSG-ERR-FLAG
+SSSSSS           STRING " OLRR ACCESS ERROR : "
+SSSSSS               " DBIO-STAT =         " DBIOMOD-STAT
+SSSSSS               " DBIOMOD-KEY =       " DBIOMOD-KEY
+SSSSSS               " DBIOMOD-FUNCTION =  " DBIOMOD-FUNCTION
+SSSSSS           DELIMITED BY SIZE INTO UT8500CA-INPUT-MSG
+SSSSSS           SET  UT8500CA-NORMAL-DISPLAY TO TRUE
+SSSSSS           CALL "UT8500"        USING UT8500CA-AREA
+SSSSSS           MOVE "OLRR"          TO WA-OUTPUT-DATA-SET
+SSSSSS           MOVE DBIOMOD-STAT    TO WA-OUTPUT-STATUS
+SSSSSS           GO TO S0011-EXIT
+SSSSSS        END-IF.
+SSSSSS      IF WA-IN-41-CHQ-STAT = "08"    
+SSSSSS        IF DBIOMOD-STAT = "****"
+SSSSSS          AND  (WA-IN-40-ACCT-NO = OLRR-ACCOUNT-NO)
+SSSSSS          AND   (WA-SERIAL-NO    = OLRR-CHEQUE-NO)
+SSSSSS           AND  (OLRR-ACTION     = SPACES)
+SSSSSS      PERFORM X1020-RETRIEVE-TXOP THRU X1029-EXIT
+SSSSSS      MOVE  UTTXOPCA-TEXT  TO WA-GRID-CHQ-STAT
+SSSSSS              GO TO S0011-EXIT
+SSSSSS          ELSE
+SSSSSS                    GO TO S0011-EXIT
+SSSSSS        END-IF
+SSSSSS      END-IF.
+SSSSSS       IF WA-IN-41-CHQ-STAT = "01"
+SSSSSS         IF DBIOMOD-STAT = "****"
+SSSSSS           AND  (WA-IN-40-ACCT-NO = OLRR-ACCOUNT-NO)
+SSSSSS           AND   (CASV-CHQ-NUMBER = OLRR-CHEQUE-NO)
+SSSSSS           AND  (OLRR-ACTION     = SPACES)
+SSSSSS               MOVE "Y" TO WA-PENDING-SKIP-REC
+SSSSSS               ELSE
+SSSSSS               GO TO S0011-EXIT
+SSSSSS          END-IF
+SSSSSS        END-IF.
+SSSSSS S0011-EXIT.
+SSSSSS EXIT.
+SSSSSS*---------------------END OF FIX OLRR--------------------
+
+E48130 C670-VAL-INPUT-UTRCHQ.
+E48130     INITIALIZE WS-42-DATA.
+E48130     IF STRT-AREA-TRN-NO = 50240
+E48130       MOVE WA-IN-40-ACCT-NO  TO WS-42-ACCT-NO
+E48130       MOVE WA-IN-40-CHQ-STAT TO WS-42-CHQ-STAT
+E48130       MOVE ZEROES            TO WS-42-CHQ-NUM-FROM
+E48130                                 WS-42-CHQ-NUM-TO
+E48130                                 WS-42-AMT-FROM
+E48130                                 WS-42-AMT-TO
+E48130      IF WA-IN-40-DATE-FROM NOT = ZEROS AND SPACES
+E48130         SET WA-DATE-SEARCH TO TRUE
+E48130         MOVE WA-IN-40-DATE-FROM TO WS-42-DATE-FROM
+E48130         IF WA-IN-40-DATE-TO = ZEROS OR SPACES
+E48130            MOVE WA-IN-40-DATE-FROM TO WS-42-DATE-TO
+E48130         ELSE
+E48130            MOVE WA-IN-40-DATE-TO TO WS-42-DATE-TO
+E48130         END-IF
+E48130      ELSE
+E48130         SET ACCTWISE-SEARCH TO TRUE
+E48130      END-IF
+E48130      MOVE WS-AUX-CHB-FLAG   TO WS-42-CHB-FLAG
+E48130      MOVE 1                 TO WS-42-NO-REG
+E48130     ELSE
+E48130        IF STRT-AREA-TRN-NO = 50242
+E48130           MOVE WA-IN-42-ACCT-NO      TO WS-42-ACCT-NO
+E48130           MOVE WA-IN-42-CHQ-STAT     TO WS-42-CHQ-STAT
+E48130           MOVE WA-IN-42-CHQ-NUM-FROM TO WS-42-CHQ-NUM-FROM
+E48130           MOVE WA-IN-42-CHQ-NUM-TO   TO WS-42-CHQ-NUM-TO
+E48130           MOVE WA-IN-42-AMT-FROM     TO WS-42-AMT-FROM
+E48130           MOVE WA-IN-42-AMT-TO       TO WS-42-AMT-TO
+E48130          IF WA-IN-42-DATE-FROM NOT = ZEROS AND SPACES
+E48130             SET WA-DATE-SEARCH TO TRUE
+E48130             MOVE WA-IN-42-DATE-FROM TO WS-42-DATE-FROM
+E48130             IF WA-IN-42-DATE-TO = ZEROS OR SPACES
+E48130                MOVE WA-IN-42-DATE-FROM TO WS-42-DATE-TO
+E48130             ELSE
+E48130               MOVE WA-IN-42-DATE-TO TO WS-42-DATE-TO
+E48130             END-IF
+E48130          ELSE
+E48130             SET ACCTWISE-SEARCH TO TRUE
+E48130          END-IF
+E48130          MOVE WA-IN-42-CHB-FLAG TO WS-42-CHB-FLAG
+E48130          MOVE WA-IN-42-NO-REG   TO WS-42-NO-REG
+E48130          ADD 10 TO WA-IN-42-NO-REG
+E48130          ADD -1 TO WA-IN-42-NO-REG
+E48130          DIVIDE WA-IN-42-NO-REG BY 10 GIVING WA-PAR-ENT
+E48130                                  REMAINDER WA-REST
+E48130          IF WA-REST = 0
+E48130            COMPUTE WS-42-NO-REG-AUX = ( 10 * WA-PAR-ENT ) + 1
+E48130          END-IF
+E48130        ELSE
+E48130           MOVE 8055 TO WA-OUTPUT-ERR-MSG-NO
+E48130           MOVE 1   TO WA-MSG-ERR-FLAG
+E48130        END-IF
+E48130     END-IF.
+E48130
+E48130 C670-EXIT.
+E48130    EXIT.
+
+E48130 C770-READ-UTRCHQ.
+E48130     INITIALIZE UTRCHQCA-CALL-AREA.
+E48130     IF WA-DATE-SEARCH
+E48130       MOVE WS-42-DATE-FROM      TO UT0030-DATE-DDMMCCYY
+E48130       PERFORM  X700-UT0030-PARA THRU X799-EXIT
+E48130       MOVE UT0030-BINARY-DATE   TO UTRCHQCA-TRN-DATE-F
+E48130       MOVE WS-42-DATE-TO        TO UT0030-DATE-DDMMCCYY
+E48130       PERFORM  X700-UT0030-PARA THRU X799-EXIT
+E48130       MOVE UT0030-BINARY-DATE   TO UTRCHQCA-TRN-DATE-T
+E48130       MOVE "D"                  TO UTRCHQCA-FLAG-B
+E48130     ELSE
+E48130       MOVE SPACES               TO UTRCHQCA-FLAG-B
+E48130     END-IF.
+E48130
+E48130     MOVE STRT-AREA-SOC-NO     TO UTRCHQCA-INST-NO
+E48130     MOVE WS-42-ACCT-NO        TO UTRCHQCA-ACCT-NO
+E48130     MOVE WS-42-CHB-FLAG       TO UTRCHQCA-FLAG-CHB.
+E48130     MOVE WS-42-NO-REG         TO UTRCHQCA-NO-REG.
+E48130     CALL "UTRCHQ"  USING  UTRCHQCA-CALL-AREA
+E48130     IF UTRCHQCA-NO-REG = 0
+E48130       MOVE 188 TO WA-OUTPUT-ERR-MSG-NO
+E48130       MOVE 1   TO WA-MSG-ERR-FLAG
+E48130       CONTINUE
+E48130     ELSE
+E48130        MOVE UTRCHQRA-CHQ-NO-R (1)
+E48130             TO WS-42-CHQ-NUM-FROM
+E48130        MOVE UTRCHQRA-CHQ-NO-R (UTRCHQCA-NO-REG)
+E48130             TO WS-42-CHQ-NUM-TO
+E48130        MOVE UTRCHQRA-CHQ-AMT-R (1)
+E48130             TO WS-42-AMT-FROM
+E48130        MOVE UTRCHQRA-CHQ-AMT-R (UTRCHQCA-NO-REG)
+E48130             TO WS-42-AMT-TO
+E48130        PERFORM VARYING WA-INDI FROM 1 BY 1 
+E48130                   UNTIL WA-INDI > UTRCHQCA-NO-REG
+E48130          MOVE UTRCHQRA-TRN-DATE-R(WA-INDI)
+E48130                           TO WS-T-42-DATE(WA-INDI)
+E48130          MOVE UTRCHQRA-CHQ-NO-R(WA-INDI) 
+E48130               TO WS-T-42-CHQ-NUM(WA-INDI)
+E48130          MOVE UTRCHQRA-CHQ-AMT-R(WA-INDI) 
+E48130               TO WS-T-42-CHQ-AMOUNT(WA-INDI)
+E48130          MOVE UTRCHQRA-DESC-1-R(WA-INDI)
+E48130               TO WS-T-42-DESC-1(WA-INDI)
+E48130          MOVE UTRCHQRA-DESC-2-R(WA-INDI)
+E48130               TO WS-T-42-DESC-2(WA-INDI)
+E48130          MOVE UTRCHQRA-DESC-3-R(WA-INDI)
+E48130               TO WS-T-42-DESC-3(WA-INDI)
+E48130        END-PERFORM
+E48130     IF STRT-AREA-TRN-NO = 50240
+E48130        MOVE 11 TO WS-42-NO-REG
+E48130     END-IF
+E48130     IF STRT-AREA-TRN-NO = 50242
+E48130        MOVE WS-42-NO-REG-AUX TO WS-42-NO-REG
+E48130     END-IF
+E48130     PERFORM C870-SEND-ACCT-INFO THRU C870-EXIT
+E48130     END-IF.
+E48130 C770-EXIT.
+E48130    EXIT.
+
+E48130 C870-SEND-ACCT-INFO.
+E48130   INITIALIZE WA-OUTPUT-MSG.
+E48130   MOVE WS-42-ACCT-NO          TO WA-OUT-42-ACCT-NO
+E48130   MOVE WS-42-CHQ-STAT         TO WA-OUT-42-CHQ-STAT
+E48130   MOVE WS-42-CHQ-NUM-FROM     TO WA-OUT-42-CHQ-NUM-FROM
+E48130   MOVE WS-42-CHQ-NUM-TO       TO WA-OUT-42-CHQ-NUM-TO
+E48130   MOVE WS-42-AMT-FROM         TO WA-OUT-42-AMT-FROM
+E48130   MOVE WS-42-AMT-TO           TO WA-OUT-42-AMT-TO
+E48130   MOVE WS-42-DATE-FROM        TO WA-OUT-42-DATE-FROM
+E48130   MOVE WS-42-DATE-TO          TO WA-OUT-42-DATE-TO
+E48130   MOVE WS-42-CHB-FLAG         TO WA-OUT-42-CHB-FLAG
+E48130   MOVE WS-42-NO-REG           TO WA-OUT-42-NO-REG.
+E48130
+E48130   PERFORM VARYING WA-INDI FROM 1 BY 1 
+E48130                          UNTIL WA-INDI > UTRCHQCA-NO-REG
+E48130     MOVE WS-T-42-DATE(WA-INDI) TO UT0020-BINARY-DATE
+E48130     MOVE 1           TO UT0020-FUNCTION
+E48130     PERFORM X600-UT0020-PARA THRU X609-EXIT
+E48130     MOVE UT0020-DATE-DDMMCCYY 
+E48130                      TO WA-OUT-42-DATE(WA-INDI)
+E48130     MOVE WS-T-42-CHQ-NUM(WA-INDI)
+E48130                      TO WA-OUT-42-CHQ-NUM(WA-INDI)
+E48130     MOVE WS-T-42-CHQ-AMOUNT(WA-INDI)
+E48130                      TO WA-OUT-42-CHQ-AMOUNT(WA-INDI)
+E48130     MOVE WS-T-42-DESC-1(WA-INDI)
+E48130                      TO WA-OUT-42-DESC-1(WA-INDI)
+E48130     MOVE WS-T-42-DESC-2(WA-INDI)
+E48130                      TO WA-OUT-42-DESC-2(WA-INDI)
+E48130     MOVE WS-T-42-DESC-3(WA-INDI)
+E48130                      TO WA-OUT-42-DESC-3(WA-INDI)
+E48130   END-PERFORM.
+E48130   MOVE 6                      TO STRT-AREA-IEXEC-CNTL
+E48130   MOVE 998                    TO WA-OUTPUT-ERR-MSG-NO
+E48130   MOVE 50242                  TO STRT-AREA-TRN-NO
+E48130   COMPUTE WA-OUTPUT-MSG-LEN-AUX = ( 128 * UTRCHQCA-NO-REG )
+E48130            + 173.
+E48130*   MOVE LENGTH OF WA-OUT-42-DETAILS TO WA-OUTPUT-MSG-LENGTH.
+E48130   MOVE WA-OUTPUT-MSG-LEN-AUX TO WA-OUTPUT-MSG-LENGTH.
+E48130   PERFORM S0020-SEND THRU S0029-EXIT.
+E48130 C870-EXIT.
+E48130 EXIT.
+
+
+
+
+
+
+
+
+

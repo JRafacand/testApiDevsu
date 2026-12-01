@@ -1,0 +1,2479 @@
+#             
+# Start of PVCS Information :   
+#  $Workfile:   makeio.input   $  
+#  $Archive:   //01hw142509/pvcs/archives/Clients/BDP/BANCS-24/sh/makeio.input-arc  $  
+#  $Revision:   1.99  $  
+#  $Date:   Jan 19 2011 12:15:48   $  
+#  $Author:   dhariawala  $  
+#  $Log:   //01hw142509/pvcs/archives/Clients/BDP/BANCS-24/sh/makeio.input-arc  $  
+#-----------------------------------------------------------------
+#   SRP - 17181 TAG - T17181 - ADDED NEW TABLE PRCM RECUPERACION MIAU
+#----------------------------------------------------------------
+#   SRP - 34056 TAG - A34056 - ADDED NEW TABLE CHAPTER2
+#-----------------------------------------------------------------
+#   BDP Version Tortoise - 1.150 Date - 25 Dec 2016
+#   SRP - 08140 TAG - R08140 - ADDED NEW TABLE IMG9
+#-----------------------------------------------------------------
+#   BDP Version Tortoise - 1.148 Date - 26 sep 2016
+#   SRP - 48139 TAG - K48139 - ADDED NEW TABLE PRY_CAMARA-DIGITAL FIII
+#-----------------------------------------------------------------
+#   BDP Version Tortoise - 1.147 Date - 07 jul 2016
+#   SRP - 48134 TAG - Z48134 - ADDED NEW TABLES AS PART OF FACUTRACION ELECTRONICA
+#-----------------------------------------------------------------
+#   BDP Version Tortoise - 1.146 Date - 01 jul 2016
+#   SRP - 48137 TAG - E48137 - ADDED NEW TABLE SECURITY LOGS TABLE LSEC
+#-----------------------------------------------------------------
+#   BDP Version Tortoise - 1.140 Date - 01 FEB 2016
+#   SRP - 08135 TAG - V08135 - ADDED NEW TABLE ODT 7118370 IBAP.
+#-----------------------------------------------------------------
+#   BDP Version Tortoise - 1.139 Date - 01 OCT 2015
+#   SRP - 48133 TAG - C48133 - ADDED NEW TABLE PRY_E02 CR2.
+#-----------------------------------------------------------------
+#   BDP Version Tortoise - 1.138 Date - 06 OCT 2014
+#   SPR - 48124  TAG - R48124 - ADDED NEW TABLE DAGE FOR GEOREFER
+#-----------------------------------------------------------------
+#   BDP Version Tortoise - 1.137 Date - 23 JUN 2014
+#   SPR - 48123  TAG - R48123 - ADDED NEW TABLE IEST FOR IESS
+#-----------------------------------------------------------------
+#   BDP Version Tortoise - 1.136 Date - 08 JUN 2014
+#   SPR - 48123  TAG - G48123 - ADDED PARAM TABLE PINP
+#-----------------------------------------------------------------
+#   BDP Version Tortoise - 1.135 Date - 19 May 2014
+#   SPR - 48122  TAG - S48122 - Added Table IFTN
+#-----------------------------------------------------------------
+#   BDP Version Tortoise - 1.134 Date - 24 Mar 2014
+#   SPR - 48120  TAG - P48120 - Added Table FATC
+#----------------------------------------------------------------- 
+#   BDP Version Tortoise - 1.133 Date - 11 Mar 2014 
+#   SPR - 48120  TAG - U48120 -  ADDED TABLE socd                    
+#----------------------------------------------------------------- 
+#   BDP Version Tortoise - 1.132 Date - 16 Aug 2013 
+#   SPR - 48096  TAG - B48096 -  MODIFIED ENTRIES FOR INPB AND INPH 
+#----------------------------------------------------------------- 
+#   BDP Version Tortoise - 1.131 Date - 08 Aug 2013 
+#   SPR - 48088  TAG - S48092 -  ADDED TABLE BCLK and BCLG  
+#----------------------------------------------------------------- 
+#   BDP Version Tortoise - 1.130 Date - 08 JUL 2013 
+#   SPR - 49090  TAG - A49090 -  SWEEP ACCOUNT DEVELOPMENT 
+#----------------------------------------------------------------- 
+#   BDP Version Tortoise - 1.129 Date - 05 JUL 2013 
+#   SPR - 48101  TAG - C48101 -  ADDED TABLE oclq 
+#----------------------------------------------------------------- 
+#   BDP Version Tortoise - 1.128 Date - 02 JUL 2013 
+#   SPR - 48101  TAG - A48101 -  ADDED TABLE tlog and ccom 
+#----------------------------------------------------------------- 
+#   BDP Version Tortoise - 1.127 Date - 21 MAY 2013 
+#   SPR - 21053  TAG - S21053 -  ADDED TABLE firh           
+#----------------------------------------------------------------- 
+#   BDP Version Tortoise - 1.125 Date - 17 Abr 2013 
+#   SPR - 48088  TAG - A48088 -  ADDED TABLE inpb and inph 
+#----------------------------------------------------------------- 
+#   BDP Version Tortoise - 1.126 Date - 14 Jun 2013 
+#   SPR - 48089  TAG - T77777 -  ADDED TABLE bobt, bodp, boej 
+#----------------------------------------------------------------- 
+#   BDP Version Tortoise - 1.126 Date - 13 Jun 2013 
+#   SPR - 48089  TAG - S48400 -  ADDED TABLE boaj 
+#----------------------------------------------------------------- 
+#   BDP Version Tortoise - 1.126 Date - 13 Jun 2013 
+#   SPR - 48089  TAG - L48089 -  ADDED TABLE sbsr 
+#----------------------------------------------------------------- 
+#   BDP Version Tortoise - 1.126 Date - 10 May 2013 
+#   SPR - 48089  TAG - A48089 -  ADDED TABLE SPCM 
+#----------------------------------------------------------------- 
+#   BDP Version Tortoise - 1.124 Date - 26 Mar 2013 
+#   SPR - 48089  TAG - S48089 -  ADDED TABLE ACLK CLOG FOR TC 
+#-----------------------------------------------------------------  
+#   BDP Version Tortoise - 1.124 Date - 26 Mar 2013  
+#   SPR - 48088  TAG - R48088 -  ADDED TABLE FOR ISD PROJECT  
+#-----------------------------------------------------------------  
+#   BDP Version Tortoise - 1.123 Date - 29 Dec 2012  
+#   SPR - 48091  TAG - P48091 -  ADDED TABLE IVAT for IVA   
+#-----------------------------------------------------------------  
+#   BDP Version Tortoise - 1.122 Date - 28 Jun 2012  
+#   SPR - 48088  TAG - S48088 -  ADDED TABLE cuxp   
+#-----------------------------------------------------------------  
+#   BDP Version Tortoise - 1.121 Date - 20 Jun 2012  
+#   SPR - 48088  TAG - T48088 -  ADDED TABLE prcb   
+#-----------------------------------------------------------------  
+#   BDP Version Tortoise - 1.119 Date - 05 Mar 2012  
+#   SPR - 48085  TAG - H48085 -  ADDED TABLE swph   
+#-----------------------------------------------------------------  
+#   BDP Version Tortoise - 1.118 Date - 25 Mar 2012  
+#   SPR - 48083  TAG - 48083 -  ADDED TXLG  
+#-----------------------------------------------------------------  
+#   BDP Version Tortoise - 1.117  Date - 23 MAR 2012  
+#   SPR - 48083  Tag - T48083 - ADDED SIGNATURE ADDITION TABLE  
+#                               REMOVED THE SAME AS ALREADY  
+#                               PRESENT  
+#-----------------------------------------------------------------  
+#   BDP Version Tortoise - 1.116  Date - 06 MAR 2012  
+#   SPR - 48083  Tag - X48083 - CHANGE TO PARAM THE TABLE CMGL  
+#-----------------------------------------------------------------  
+#   BDP Version Tortoise - 1.115  Date - 01 MAR 2012  
+#   SPR - 48083  Tag - D48083 - ADDITION OF TABLE WHICH FOR      
+#                               ACT AND CUST SIGNATORY RELATION    
+#-----------------------------------------------------------------  
+#   BDP Version Tortoise - 1.114  Date - 06 Feb 2012  
+#   SPR - 48080  Tag - A48080 - ADDITION OF TABLE WHICH ARE NOT   
+#                               DEFINED HERE AND CHANGING THE  
+#                               TABLE TYPE FOR CLEARING TABLES  
+#-----------------------------------------------------------------  
+#   BDP Version Tortoise - 1.113  Date - 31 Jan 2012  
+#   SPR - 48081  Tag - N48080 - NEW TABLE ADDED FOR CAMARA ACCTNG  
+#-----------------------------------------------------------------  
+#   BDP Version Tortoise - 1.112  Date - 10 Jan 2012  
+#   SPR - 48081  Tag - P48081 - CR310  
+#-----------------------------------------------------------------  
+#   BDP Version Tortoise - 1.111  Date - 06 Dec 2011  
+#   SPR - 48074  Tag - A48074 - Adding Tables missed  
+#-----------------------------------------------------------------  
+#   BDP Version Tortoise - 1.110  Date - 22 Nov 2011  
+#   SPR - 48045  Tag - ADDED VLUT TABLE FOR DWH FILE SGCAMDIA  
+#-----------------------------------------------------------------  
+#   BDP Version Tortoise - 1.109  Date - 20 Nov 2011  
+#   SPR - 48073  Tag - ADDED ODLQ TABLE FOR OD LIQUIDATION ENQ  
+#-----------------------------------------------------------------  
+#   BDP Version Tortoise - 1.108  Date - 20 Nov 2011  
+#   SPR - 48074  Tag - ADDED NARR TABLE FOR NARRATIVE TEXT  
+#-----------------------------------------------------------------  
+#   BDP Version Tortoise - 1.107  Date - 30 OCT 2011  
+#   SPR - 48056  Tag - LOAN SYNC TO PASIVOS TORTOISE  
+#-----------------------------------------------------------------  
+#   BDP Version Tortoise - 1.106 Date - 14 Sept 2011  
+#   SPR - 48064  Tag - S48064 - NEW TABLE ADDED FOR FEE - CR 262  
+#-----------------------------------------------------------------  
+#   BDP Version Tortoise - 1.105 Date - 14 Sep  2011  
+#   SPR - 48047  Tag - H48047 - CHANGE EFTM TABLE FROM NIGHT TO COMMON  
+#-----------------------------------------------------------------  
+#   BDP Version Tortoise - 1.104 Date - 20 July 2011  
+#   SPR - 48054  Tag - S48054 - NEW TABLE FOR TRANSACTION LOG  
+#-----------------------------------------------------------------  
+#   BDP Version Tortoise - 1.103 Date - 19 July 2011  
+#   SPR - 48043  Tag - H48047 - NEW TABLE FOR ATM LOG   
+#-----------------------------------------------------------------  
+#   BDP Version Tortoise - 1.102 Date - 28 June 2011  
+#   SPR - 48043  Tag - M48043 - NEW TABLE FOR INWARD FILE INTERFACE  
+#-----------------------------------------------------------------  
+#   BDP Version Tortoise - 1.101 Date - 13 APR 2011  
+#   SPR - 48022  Tag - M48022 - NEW TABLE FOR OUTWARD CLG PROCESS  
+#-----------------------------------------------------------------  
+#   BDP Version Tortoise - 1.100 Date - 09 Feb 2011  
+#   SPR - 48009  Tag - H48009 - POA DEVELOPMENT  
+#-----------------------------------------------------------------   
+#-----------------------------------------------------------------  
+#   BDP Version Tortoise - 1.99 Date - 01 Feb 2011  
+#   SPR - 48001  Tag - S48001 - SBS DET. ON A/C CREATION  
+#-----------------------------------------------------------------  
+#   BDP Version Tortoise - 1.98 Date - 04 Dic 2015  
+#   SPR - 48001  Tag - B48132 - ATM_CUADRE_RECICLADOR  
+#-----------------------------------------------------------------  
+#    Rev 1.98   Jan 19 2011 12:15:48   dhariawala  
+# Resolution for 47139: BDP : CR 159 Interbank Transactions  
+# Resolution for 47140: BDP : CR 239 Virtual Limit, Statement Accounts  
+# Added camr,incq into makeio.input  
+#   
+#    Rev 1.97   Jan 18 2011 17:07:44   dhariawala  
+# Resolution for 47130: BDP : CR 237 : ATM Integration  
+# Added entry of cmgl  
+#   
+#    Rev 1.96   Dec 28 2010 17:57:16   dhariawala  
+# Resolution for 46921: BDP : CR 172 Statement Generation  
+# Added entry of stmt cycle code   
+# CR 172  
+#   
+#    Rev 1.95   Dec 27 2010 18:23:12   pray  
+# Resolution for 44678: Onsite Retrofits 2  
+# ONSITE RETROFITS  
+#   
+#    Rev 1.94   Dec 17 2010 15:01:34   dhariawala  
+# Resolution for 46809: BDP : CR 178 Biometric Validations  
+# Added biom entry for biometric  
+# CR 178  
+#   
+#    Rev 1.93   Nov 26 2010 18:41:34   pray  
+# Resolution for 46575: CR 229 : Securitization Development  
+# CR 229 Securtization Development  
+#   
+#    Rev 1.92   Nov 02 2010 17:05:28   pray  
+# Resolution for 46251: BDP : CR 182 Retention Tax  
+# Fix for CR 182  
+#   
+#    Rev 1.91   Aug 05 2010 14:52:52   pray  
+# Resolution for 45222: CR 207 - Overdue In Loan Accounts  
+# cr 207 - table entry added   
+#   
+#    Rev 1.90   Jul 02 2010 15:19:38   pray  
+# Resolution for 44847: CR 194: Transaction Access Parameters  
+# addition of tacp entry  
+#   
+#    Rev 1.89   Jun 24 2010 16:17:36   pray  
+# Resolution for 44438: CR 198 : Enquiry Repay schedule  
+# add 'reps' entry in list  
+#   
+#    Rev 1.88   Jun 15 2010 16:13:10   pray  
+# Resolution for 44438: CR 198 : Enquiry Repay schedule  
+# CR 198 Customization  
+#   
+#    Rev 1.87   May 03 2010 14:00:58   pray  
+# Resolution for 43935: BDP CR 219 Tax Slip Prinitng and SRI Auditing  
+# CR 219 changes  
+#   
+#    Rev 1.86   Apr 22 2010 16:00:32   pray  
+# Resolution for 43734: CR 195  
+# fix for cr195  
+#   
+#    Rev 1.85   Apr 22 2010 15:02:42   pray  
+# Resolution for 43734: CR 195  
+# development for cr 195  
+#   
+#    Rev 1.84   Mar 23 2010 18:18:26   pray  
+# Resolution for 42777: Arrears Penalty parameterization development  
+# new table to track arr pen charges.  
+#   
+#    Rev 1.83   Mar 09 2010 13:18:58   pray  
+# Resolution for 42848: CR 188  
+# CR 188 dev  
+#   
+#    Rev 1.82   Mar 09 2010 11:23:46   pray  
+# Resolution for 42724: Term Deposits Regression fixes  
+# CR 116  
+#   
+#    Rev 1.81   Mar 05 2010 18:45:12   pray  
+# Resolution for 42798: CR 158  
+# CR 158 dev  
+#   
+#    Rev 1.80   Mar 05 2010 18:41:22   pray  
+# Resolution for 42816: CR 171 - CIF  
+# cr 171 dev  
+#   
+#    Rev 1.79   Mar 04 2010 13:10:02   pray  
+# Resolution for 42777: Arrears Penalty parameterization development  
+# Added two tables for CR 205  
+#   
+#    Rev 1.78   Feb 24 2010 18:16:42   pray  
+# Resolution for 42629: BDP Interfaces BPM integration  
+# BPWM table  
+#   
+#    Rev 1.77   Jan 22 2010 15:32:24   pray  
+# Resolution for 41823: CR214 - TD Endorsement  
+# BDP: CR214 TD Endorsement History table add EHIS  
+#   
+#    Rev 1.76   Jan 07 2010 14:34:16   pray  
+# Resolution for 41452: CR 187 - Rollovers, Prohibition and pledging  
+# rollover details table added  
+#   
+#    Rev 1.75   Dec 28 2009 14:16:30   pray  
+# Resolution for 41540: Loans CR 161  
+# CR 161 - Collection agent table added.  
+#   
+#    Rev 1.74   Dec 28 2009 12:45:14   pray  
+# Resolution for 41452: CR 187 - Rollovers, Prohibition and pledging  
+# CR 187  
+#   
+#    Rev 1.73   Sep 25 2009 14:23:14   nmota  
+# Resolution for 39477: Portfolio Purchase Development  
+# Portfolio Purchase Development - added three new tables.  
+#   
+#    Rev 1.72   Aug 25 2009 15:08:42   nmota  
+# Resolution for 37365: BDP Leasing Fixes  
+# Leasing customization  
+#   
+#    Rev 1.71   Aug 21 2009 11:09:58   nmota  
+# Resolution for 38226: CR 168 - Numbered Forms  
+# New table for CR 168  
+#   
+#    Rev 1.70   Aug 04 2009 15:55:46   nmota  
+# Resolution for 37366: BDP Portfolio Sale Fixes  
+# New table for securitization  
+#   
+#    Rev 1.69   Jul 21 2009 12:03:56   nmota  
+# Resolution for 37365: BDP Leasing Fixes  
+# Changes for global limit blocking  
+#   
+#    Rev 1.68   Jul 10 2009 14:30:54   nmota  
+# Resolution for 35497: UAT Round four fixes.  
+# UAT IR 281 AND 285  
+#   
+#    Rev 1.67   Jun 03 2009 18:32:12   nmota  
+# Resolution for 36659: BDP CHNL01 Fees and Charges  
+# New table for CHNL01 (CSAB)  
+#   
+#    Rev 1.66   Jun 02 2009 11:06:56   nmota  
+# Resolution for 35145: Banco Official  
+# New table created for Banco official  
+#   
+#    Rev 1.65   May 26 2009 17:04:32   nmota  
+# Resolution for 36244: Term Deposits Go Live  
+# New TMDT.  
+#   
+#    Rev 1.64   Apr 08 2009 16:05:32   nmota  
+# Resolution for 35645: BDP Dev for 10312  
+# BDP 10312 corr development.  
+#   
+#    Rev 1.63   Mar 30 2009 10:16:42   nmota  
+# Resolution for 35478: CR58  Future Savings  
+# BDP CR58 Future Savings Enhancement  
+#   
+#    Rev 1.62   Mar 19 2009 16:19:06   nmota  
+# Resolution for 35313: CR131 - Publication Charges  
+# Addition of publication parameter tables  
+#   
+#    Rev 1.61   Mar 16 2009 18:00:18   nmota  
+# Resolution for 35214: CR 46- Channel Access Management  
+# Channel Access Management development   
+#   
+#    Rev 1.60   Feb 17 2009 12:06:02   nmota  
+# Resolution for 31901: BDP Loans CR  
+# BDP insurance changes. cr 143.  
+#   
+#    Rev 1.59   Feb 16 2009 13:47:30   nmota  
+# Resolution for 31901: BDP Loans CR  
+# BDP changes for cr 130  
+#   
+#    Rev 1.58   Feb 10 2009 18:24:28   nmota  
+# Resolution for 34661: CR 140 User type parameterisation  
+# User Type customisation CR 140   
+#   
+#    Rev 1.57   Feb 03 2009 17:31:22   nmota  
+# Resolution for 31901: BDP Loans CR  
+# BDP cr 151. addition of new table pspm   
+# (prod swi param master)  
+#   
+#    Rev 1.56   Jan 09 2009 18:15:40   nmota  
+# Resolution for 32380: BDP Loans Dev - IV  
+# BDP Development For Factoring   
+#   
+#    Rev 1.55   Jan 08 2009 13:36:26   nmota  
+# Resolution for 32380: BDP Loans Dev - IV  
+# BDP- Factoring Development  
+#   
+#    Rev 1.54   Dec 18 2008 20:53:42   nmota  
+# Resolution for 31214: BDP IR fix (Branch Ops and Support)  
+# BDP signatures new flow  
+#   
+#    Rev 1.53   Dec 18 2008 11:12:16   nmota  
+# Resolution for 30700: BDP-Branch-Clearing  
+# Resolution for 30732: BDP-Branch-Services  
+# fix for service 008  
+#   
+#    Rev 1.52   Dec 04 2008 11:37:20   nmota  
+# Resolution for 30700: BDP-Branch-Clearing  
+# Resolution for 31901: BDP Loans CR  
+# CR 130, adding new loans parameters  
+#   
+#    Rev 1.51   Dec 02 2008 19:43:24   nmota  
+# Resolution for 30700: BDP-Branch-Clearing  
+# CLG009 table chanegs  
+#   
+#    Rev 1.50   Nov 26 2008 12:19:26   nmota  
+# Resolution for 30700: BDP-Branch-Clearing  
+# Added New table for performance tuning in Outward Clearing  
+#   
+#    Rev 1.49   Oct 29 2008 15:46:26   nmota  
+# BDP CR 67 changes  
+# Resolution for 31904: BDP Deposits CR  
+#   
+#    Rev 1.48   Sep 23 2008 12:57:28   rranjan  
+# Signature Additions  
+# Resolution for 31214: BDP IR fix (Branch Ops and Support)  
+#   
+#    Rev 1.47   Sep 20 2008 14:47:10   rranjan  
+# INFFA and JUNTA Development   
+# Resolution for 32424: Services Phase III development  
+#   
+#    Rev 1.46   Aug 25 2008 12:09:10   rranjan  
+# Asst CR90  
+# Resolution for 31901: BDP Loans CR  
+#   
+#    Rev 1.45   Aug 18 2008 13:37:34   rranjan  
+# Commenting out tables   
+# lota,rksm, cpdv, ipnc from the file  
+# Resolution for 31169: BDP-DEP-IR-Fix  
+#   
+#    Rev 1.44   Aug 07 2008 17:44:32   rranjan  
+# CIF001 DEVELOPMENT  
+# Resolution for 32156: CIF001 Devlopement - 2  
+#   
+#    Rev 1.43   Aug 05 2008 13:08:32   rranjan  
+# commented customised pcos  
+# Resolution for 30700: BDP-Branch-Clearing  
+#   
+#    Rev 1.42   Aug 03 2008 15:02:08   rranjan  
+# BDP insurance  
+# Resolution for 31901: BDP Loans CR  
+#   
+#    Rev 1.41   Aug 01 2008 19:35:10   rranjan  
+# onsite IR fixes  
+# Resolution for 30700: BDP-Branch-Clearing  
+#   
+#    Rev 1.40   Jul 31 2008 20:50:50   rranjan  
+# bdp intr arr penalty  
+# Resolution for 31901: BDP Loans CR  
+#   
+#    Rev 1.39   Jul 30 2008 19:49:08   rranjan  
+# BDP intl cr neg rep  
+# Resolution for 31901: BDP Loans CR  
+#   
+#    Rev 1.38   Jul 29 2008 12:51:54   rranjan  
+# Asst CR 68,90, 52  
+# Resolution for 31901: BDP Loans CR  
+#   
+#    Rev 1.37   Jul 22 2008 11:58:22   rranjan  
+# Onstie fix (removing bsix / iopl tables  and correcting tcpl entry)  
+# Resolution for 32057: BDP Onsite Fix  
+#   
+#    Rev 1.36   Jul 21 2008 14:38:32   rranjan  
+# CIF001 Development  
+# Resolution for 31904: BDP Deposits CR  
+#   
+#    Rev 1.35   Jul 15 2008 11:15:30   rranjan  
+# INTF 013 BacTrader  
+# Resolution for 30970: Integration with BdP Treasury system BAC-Trader  
+#   
+#    Rev 1.34   Jul 08 2008 12:57:26   rranjan  
+# Asst CR TMTI  
+# Resolution for 31901: BDP Loans CR  
+#   
+#    Rev 1.33   Jul 07 2008 11:01:18   rranjan  
+# Asset CR 25   
+# Resolution for 31901: BDP Loans CR  
+#   
+#    Rev 1.32   Jun 30 2008 11:52:40   rranjan  
+# Removal of dupicate entires  
+# Resolution for 31214: BDP IR fix (Branch Ops and Support)  
+#   
+#    Rev 1.31   Jun 30 2008 11:46:56   mjha  
+# BDP Cleanup  
+# Resolution for 31754: BDP Cleaup  
+#  
+#   Rev 1.30   Jun 27 2008 11:05:26   mjha  
+#BDP Cleanup  
+#Resolution for 31754: BDP Cleaup  
+#  
+#   Rev 1.29   Jun 26 2008 16:12:34   rranjan  
+#Fix for extra entries in makeio.input  
+#Resolution for 31214: BDP IR fix (Branch Ops and Support)  
+#  
+#   Rev 1.28   Jun 24 2008 15:19:48   rranjan  
+#Fix for absence of entries of tables.  
+#Resolution for 31214: BDP IR fix (Branch Ops and Support)  
+#  
+#   Rev 1.27   Jun 24 2008 12:00:46   rranjan  
+#Fix to correct the absence of a few tables in makeio.input  
+#Resolution for 31214: BDP IR fix (Branch Ops and Support)  
+#  
+#   Rev 1.26   Jun 18 2008 15:19:06   mjha  
+#BDP Cleaup  
+#Resolution for 31754: BDP Cleaup  
+#  
+#   Rev 1.25   Jun 18 2008 10:18:40   rranjan  
+#Fix for table doesnt exist..   
+#Resolution for 31214: BDP IR fix (Branch Ops and Support)  
+#  
+#   Rev 1.24   Jun 13 2008 18:10:02   rranjan  
+#vpis dev  
+#Resolution for 30839: BDP-Branch-VPIS  
+#  
+#   Rev 1.23   May 20 2008 15:53:50   rranjan  
+#SER 003 Account Statement SPR 31510  
+#Resolution for 31510: Services Account Statement  
+##  
+#   Rev 1.22   May 16 2008 12:51:12   rranjan  
+#Transfer Activation SPR-30963  
+#  
+#   Rev 1.21   May 13 2008 15:34:16   rranjan  
+#Easy Pagos development  
+#Resolution for 30971: EasyPagos Interface Development  
+#  
+#   Rev 1.20   Apr 29 2008 11:21:42   rranjan  
+#Services 15   
+#Resolution for 30732: BDP-Branch-Services  
+#  
+#   Rev 1.19   Apr 25 2008 16:06:34   rranjan  
+#Fix for IR 12591  
+#Resolution for 31214: BDP IR fix (Branch Ops and Support)  
+#  
+#   Rev 1.18   Apr 23 2008 10:48:20   rranjan  
+#SERVICES-15  
+#Resolution for 30586: BDP-Branch-Loans  
+#Resolution for 30732: BDP-Branch-Services  
+#  
+#   Rev 1.17   Apr 16 2008 14:59:26   rranjan  
+#VPIS-2  
+#Resolution for 30586: BDP-Branch-Loans  
+#Resolution for 30839: BDP-Branch-VPIS  
+#  
+#   Rev 1.16   Apr 16 2008 12:05:32   rranjan  
+#Code Fix for DEP020  
+#Resolution for 30761: BDP-Branch- Deposits-2  
+#  
+#   Rev 1.15   Apr 15 2008 17:33:56   rranjan  
+#SERVICES-9  
+#Resolution for 30586: BDP-Branch-Loans  
+#Resolution for 30732: BDP-Branch-Services  
+#  
+#   Rev 1.14   Apr 15 2008 11:12:14   rranjan  
+#Code Fix for CIF001  
+#Resolution for 30761: BDP-Branch- Deposits-2  
+#  
+#   Rev 1.13   Apr 14 2008 18:38:22   rranjan  
+#VPIS-ROUND-2  
+#Resolution for 30586: BDP-Branch-Loans  
+#Resolution for 30839: BDP-Branch-VPIS  
+#  
+#   Rev 1.12   Apr 13 2008 19:34:18   rranjan  
+#Initial revision.  
+#Resolution for 30954: BDP-Branch-Interfaces  
+#Resolution for 30954: Generic interface development for BdP  
+#Resolution for 30586: BDP-Branch-Loans  
+#Resolution for 30954: Generic interface development for BdP  
+#  
+#   Rev 1.11   Apr 13 2008 19:03:08   rranjan  
+#Initial revision.  
+#Resolution for 30954: BDP-Branch-Interfaces  
+#Resolution for 30954: Generic interface development for BdP  
+#Resolution for 30586: BDP-Branch-Loans  
+#Resolution for 30954: Generic interface development for BdP  
+#  
+#   Rev 1.10   Apr 11 2008 21:31:10   rranjan  
+#SERVICES-6  
+#Resolution for 30586: BDP-Branch-Loans  
+#Resolution for 30732: BDP-Branch-Services  
+#  
+#   Rev 1.9   Apr 11 2008 21:13:32   rranjan  
+#SCR - 30700  
+#Resolution for 30700: BDP-Branch-Clearing  
+#  
+#   Rev 1.8   Apr 11 2008 16:53:30   sbudhia  
+#DEP029, DEP021, DEP25  
+#Resolution for 30761: BDP-Branch- Deposits-2  
+#  
+#   Rev 1.7   Apr 11 2008 10:50:36   rranjan  
+#ASST040 Code Fix          
+#Resolution for 30586: BDP-Branch-Loans  
+#  
+#   Rev 1.6   Apr 07 2008 19:38:08   rranjan  
+#ASST035 Code Fix  
+#Resolution for 30586: BDP-Branch-Loans  
+# End of PVCS Information  
+#  
+#!bin/ksh  
+a701:d:24hour:common:na:GENERATE MT701  
+aach:i:24hour:common:na:DCS ACCOUNT ARREARS CONDITION HISTORY  
+abex:d:24hour:common:na:ACCOUNT BALANCE EXTRACT  
+accm:i:24hour:common:na:ACCESS MASTER  
+acfr:i:24hour:common:na:ACCOUNT/FACILITY RELATIONSHIP  
+achn:d:24hour:common:na:ACCESS CHANNEL  
+acih:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+acim:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+aclk:d:24hour:common:na:ACCOUNT CARD LINKAGE TABLE  
+acln:i:24hour:common:na:ACCOUNT LONG NAME  
+acot:i:24hour:common:na:DEPOSITS ACCOUNT TOTALS FILE  
+acsd:d:24hour:common:na:ACCOUNT SEARCH DETAILS  
+acsn:i:24hour:common:na:ACCOUNT SHORT NAME  
+adam:b:24hour:common:na:ADD INCOME TABLE  
+adsi:d:24hour:common:na:AUDIT DETAILS SECURITIES ISSUE  
+aert:i:24hour:common:na:ESCALATOR RATES FOR TERM ACCOUNTS  
+afcm:d:24hour:common:param:AUTOMATED FEE CAPTURE MASTER  
+agem:d:24hour:common:na:AGE RESTRICTION TABLE  
+agen:b:normal:common:param:SWIFT AGENCY ARRANGEMENTS  
+amih:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+amim:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+amla:d:24hour:common:na:ANTI MONEY LAUNDERING A  
+amlb:d:24hour:common:na:ANTI MONEY LAUNDERING B  
+amrt:d:24hour:common:na:AMORTISATION OF PROVISIONAL FEE  
+amsp:d:normal:common:param:AMS COMMISSION PLAN PARAM  
+anum:b:normal:night:param:AUTO ACCOUNT NUMBER  
+apac:i:normal:common:param:DCS ACCOUNT TYPE PERMITTED ARREARS CONDITIONS  
+apph:d:normal:common:na:TREASURY - APPROVAL QUEUE HISTORY TABLE  
+appp:d:normal:common:param:APPICATION PARAMETER FILE  
+appq:d:normal:common:na:TREASURY - APPROVAL QUEUE TABLE  
+arra:i:normal:common:param:DCS ARREARS ACTION PARAMS  
+arrc:i:normal:common:param:DCS ARREARS CONDITIONS DEFINITION  
+arrh:d:24hour:common:na:DCS ARREARS HISTORY  
+arrm:d:24hour:common:na:DCS ARREARS MASTER  
+arrs:d:24hour:common:na:ARREARS MASTER FILE  
+asag:d:24hour:common:na:AUTHORIZED GROUPS OF SIGNATORIES  
+asay:d:24hour:common:na:AUTHORIZED SIGNATORIES OF ACCOUNTS  
+astr:d:24hour:common:na:SIGNATURE VALIDATIONS TRANSACTION DETAILS  
+atac:i:normal:common:param:DCS ACTIONS FOR ACCT TYPE & ARREARS CONDITION  
+#atcp:d:24hour:common:na:  
+atel:i:normal:common:param:DCS ACCT TYPE TELLER ASSIGNMENT  
+ater:d:24hour:common:na:ATM ERROR REPORT TABLE  
+atml:d:24hour:common:na:ATML TABLE  
+cmgf:d:24hour:common:na:ATM CUADRE RECICLADOR
+atmo:d:24hour:common:na:ATM CUADRE RECICLADOR
+atmm:d:24hour:common:na:ATMM TABLE  
+atmt:d:24hour:night:na:atmmatch  
+#atot:d:24hour:common:na:  
+atsm:d:24hour:night:na:ATM  
+audt:d:normal:common:na:AUDIT LOG TABLE  
+autp:d:normal:common:param:AUTHORISATION CODE PARAMETERS  
+audm:d:normal:common:param:AUTHORISATION CODE PARAMETERS  
+auhh:d:normal:common:param:AUTHORISATION CODE PARAMETERs
+avrh:d:24hour:common:na:ACCOUNT VARIABLE RATE HISTORY  
+bacl:b:normal:common:param:LOANS TRACKING ACTION LIST  
+bact:b:normal:common:param:LOANS TRACKING ACTION PARAMETERS  
+badv:d:24hour:common:na:LOANS ADVANCES IN LOANS SCHEDULING  
+baid:d:24hour:common:na:LOANS CLAWBACK DETAILS  
+basd:b:normal:common:param:BASE RATE TABLE ROW DESCRIPTION  
+basm:b:normal:common:param:BASE RATE MASTER RECORD  
+bblc:d:24hour:common:na:LOANS LOCATION DETAILS  
+bblk:d:24hour:common:na:BULK EXTENSION DETAILS  
+bbud:i:normal:common:param:LOANS TRACKING BUDGET MASTER  
+bchq:d:24hour:common:na:LOANS CHEQUE BOOK DETAILS  
+bclg:d:24hour:common:na:BANCO DEL COMUNAL CARD PAYMENT DTLS 
+bclk:d:24hour:common:na:BANCO COMUNAL PENDING PAYMENTS TABLE 
+bcon:i:normal:common:param:LOANS TRACKING CONDITIONS MASTER  
+bcov:i:normal:common:param:LOANS TRACKING CONDITIONS  
+bcpy:d:24hour:common:na:CHEQUE PAYEE DETAILS  
+bdef:i:normal:common:param:LOANS TRACKING DELEGATION  
+bdeh:i:24hour:common:na:LOANS DISCHARGE ENQUIRY MASTER  
+bdoc:i:24hour:common:na:LOANS TRACKING DOCUMENT MASTER  
+bdov:i:24hour:common:na:LOANS TRACKING DOCUMENT  
+bdtm:d:24hour:common:na:LOANS DOCUMENT FLAG MASTER  
+bdtp:d:24hour:common:na:BRANCH CALENDAR  
+beqm:d:24hour:common:na:LOANS ACCRUED INTEREST EQUIVALENT  
+bftx:d:24hour:common:na:BACKDATED TRANSACTIONS FOR DATA WAREHOUSING  
+bgfa:d:24hour:common:na:AMEND/EXTEND FOREIGN BANK GUARANTEE  
+bgfm:d:24hour:common:na:FOREIGN BANK GUARANTEE MASTER  
+bgfr:d:24hour:common:na:REGISTER/SETTLE CLAIM FOR FOREIGN BG  
+bgia:d:24hour:common:na:AMEND/EXTEND INLAND BANK GUARANTEE  
+bgim:d:24hour:common:na:INLAND BANK GUARANTEE MASTER  
+bgir:d:24hour:common:na:REGISTER/SETTLE CLAIM FOR INLAND BG  
+bgrp:d:24hour:common:na:BROKER GROUP  
+bilm:d:24hour:common:na:BILM TABLE  
+bilv:d:24hour:common:na:BILV TABLE  
+bins:d:24hour:common:na:LOANS INSURANCE DETAILS  
+bipd:d:24hour:common:na:LOANS REPAYMENT ENQUIRY  
+birm:d:24hour:common:na:LOANS INTEREST RELIEF  
+birp:d:normal:common:param:LOANS INTEREST RELIEF PARAMETER  
+bivm:i:24hour:common:na:DEPOSIT A/C CLOSURE CORRECTION  
+bjnl:d:24hour:common:na:  
+bkac:d:24hour:common:na:CUSTOMER ACCT BROKERAGE DETAILS  
+bkaj:d:24hour:common:na:BROKER COMMISSION ADJUSTMENT  
+bkbc:d:24hour:common:na:BROKER ALLOWED COMMISSION TYPE  
+bkca:d:24hour:common:na:BROKERAGE CUSTOMER ACCT RELATIONSHIP  
+bkch:d:24hour:common:na:BROKER COMMISSION PLAN HISTORY  
+bkcm:d:24hour:common:na:BROKERAGE COMMISSION TABLE  
+bkcp:d:24hour:common:na:BROKER COMMISSION PAYMENT HISTORY  
+bkcs:d:24hour:common:na:ACCT COMMISSION STOP HISTORY  
+bkfh:d:24hour:common:na:BROKER STATUS HISTORY TABLE  
+bkfi:d:24hour:common:na:BROKER FINANCIAL DETAILS  
+bkhp:d:24hour:common:na:BROKER SET RELEASE HOLD  
+bkpc:d:24hour:common:na:PRODUCT COMMISSION TYPES  
+bkpm:d:24hour:common:na:PRODUCT MIX CODES  
+bkpr:d:24hour:common:na:PRODUCT PORTFOLIO RESTRICTION  
+bkrh:d:24hour:common:na:ACCT COMMISSION RATE CHANGE HISTORY  
+#bkrp:d:24hour:common:na:BKI REPORT TABLE  
+bksm:i:24hour:common:na:BLACKLISTED CUSTOMER DESCRIPTION  
+bkst:d:24hour:common:na:BROKER STATEMENT HISTORY  
+bkxa:d:24hour:common:na:BROKERED ACCTS EXTRACT FILE  
+bkxt:d:24hour:common:na:BROKERED ACCTS EXTRACT FILE  
+blaa:i:24hour:common:na:LOANS ADVANCE  
+blbb:i:24hour:common:na:ADDITIONAL LOAN APPROVAL  
+blcc:i:24hour:common:na:PROPERTY DETAILS  
+bldd:i:24hour:common:na:INCOME DETAILS  
+blee:i:24hour:common:na:INSURANCE DETAILS  
+blfc:i:24hour:common:na:LOANS FOREIGN CURRENCY ADJUSTMENT CLAUSE  
+blff:i:24hour:common:na:TITLE DETAILS  
+blgg:i:24hour:common:na:SOLICITOR DETAILS  
+blhh:i:24hour:common:na:STATISTICAL DETAILS  
+blii:i:24hour:common:na:LEASE DETAILS  
+bljj:i:24hour:common:na:MORTGAGE DETAILS  
+blkk:i:24hour:common:na:CO-SIGNOR DETAILS  
+blll:i:24hour:common:na:JUDGEMENT DETAILS  
+blmm:i:24hour:common:na:INTEREST RELIEF DETAILS  
+bln1:i:24hour:common:na:BORROWERS ADVANCE SCHEDULE  
+blnf:i:24hour:common:na:LOANS FUND ALLOCATION MASTER  
+blnn:i:24hour:common:na:NEGOTIATED PAYMENT DETAILS  
+bloc:d:24hour:common:na:BLOCKAGE MASTER TABLE  
+bloo:i:24hour:common:na:AGREED PAYMENT DETAILS  
+blpp:i:24hour:common:na:EXTENSION DETAILS  
+blqq:i:24hour:common:na:COLLATERAL DETAILS  
+blrr:i:24hour:common:na:BUILDERS DETAILS  
+blsl:i:24hour:common:na:SERIAL LOAN INTEREST AMOUNTS  
+blss:i:24hour:common:na:FINANCE DETAILS  
+bltt:i:24hour:common:na:GUARANTOR DETAILS  
+bluu:i:24hour:common:na:SPECIAL CONDITIONS  
+blvv:i:24hour:common:na:SECURITY DOCUMENT DETAILS  
+blww:i:24hour:common:na:LOANS CAPPED & COLLAR OPTIONS  
+blxx:i:24hour:common:na:LOANS USER DEFINED REPORTING DETAILS  
+blyy:i:24hour:common:na:MATCHED RATE TABLE  
+blzz:i:24hour:common:na:BORROWERS LOAN DEFERRAL DETAIL VARIABLE  
+bnam:i:normal:common:param:LOANS TRACKING NAMES/ADDRESSES  
+#bnmt:d:normal:common:param:ATM sql  
+bnum:d:24hour:common:param:AUTO NUMBER GENERATION MASTER  
+boca:d:24hour:common:na:BULK OPENING CUSTOMER/ACCOUNTS  
+boct:c:DBIOBOCT:common:na:CONTROL RECORD FOR LOANS  
+bodm:d:24hour:common:na:CONTROLS DIVISIONS FOR LOAN APPLICATION  
+bofm:d:24hour:common:na:RULES_DIVISIONS_AND_PROGRAMS  
+bofs:d:24hour:common:na:LOANS OFF SYSTEM DATA  
+bofy:d:24hour:common:na:LOANS FINANCIAL YEAR DETAILS TABLE  
+bois:d:24hour:common:na:BOIS SHADOW TABLE  
+bolm:d:24hour:common:na:CREATION AND CHANGES IN LOAN MATRIX TABLE  
+bolt:i:24hour:common:na:LOANS LEDGER TOTALS MASTER  
+bomg:d:24hour:common:na:WRITEOFF LOAN ACCOUNT IMAGE  
+book:d:normal:common:na:POSITION BOOK  
+bopc:d:24hour:common:na:BOPCUS FC TRANSACTION MASTER  
+bopg:d:24hour:common:na:LOANS GRACE POSTPONEMENT MASTER  
+borc:d:24hour:common:na:FORCED INT CAPITALIZATION HISTORY  
+borg:d:24hour:common:na:LOAN GENERAL MASTER  
+borm:i:24hour:common:na:LOANS MASTER FILE  
+borv:i:24hour:common:na:LOANS VARIABLE FILE  
+bosm:d:24hour:common:na:SUB-LIST TABLE  
+bost:i:24hour:common:na:LOANS INSTITUTION TOTALS  
+bosx:d:24hour:common:na:CROSS-REFERENCE ACCOUNT NUMBER FILE  
+botm:d:24hour:common:na:PRICING TERMS TABLE  
+bovm:d:24hour:common:na:RULES AND RULE VALUES TABLE  
+bpay:d:24hour:common:na:PAYERS DETAIL  
+bpdm:d:24hour:common:na:BROWSER PROPERTY DETAILS  
+bpmx:i:24hour:common:na:BRANCH PRODUCT TX COUNT EXTRACT  
+bpnm:d:normal:common:param:TREASURY - BRANCH PREFERRED NOSTRO MAINTENANCE  
+bpta:d:24hour:common:na:UNIVERSAL UNIQUE INPUT ATTRIBUTES  
+bptd:d:24hour:common:na:UNIVERSAL UNIQUE INPUT REGISTER  
+bpwm:d:24hour:common:na:BPM PORTAL WEBTELLER INTERFACE FOR BDP  
+#brcm:b:25hour:common:param:BRCM_PARAMETERS  
+brdt:d:24hour:common:na:BULK EXTENSION OF ACCT NUMBERS  
+bref:d:24hour:common:na:NEW REGISTER OF BILL COLLECTION CENTRE MERCHANTS  
+brhm:b:normal:common:param:BRANCH PARAMETERS  
+brlp:d:24hour:common:param:BRANCH LIMITS PARAMETER MASTER  
+brls:b:24hour:common:param:OUTWARD CLEARING PARAMETERS  
+brmf:d:normal:common:param:MANAGED FUNDS BORROWER DETAILS  
+brok:d:24hour:common:param:BROKER TABLE  
+brom:d:24hour:common:na:BROKER MASTER TABLE  
+brop:b:24hour:common:param:BROKER PARAMETERS  
+brte:i:normal:common:param:BROKER RATES PARAMETERS  
+brth:b:24hour:common:na:LOANS RATE HISTORY  
+brvm:d:normal:common:param:BRANCH VERSION MAINTAIN MASTER  
+brvv:d:normal:common:param:BRANCH VERSION MAINTAIN VARIABLE  
+bsgp:b:24hour:common:na:BUSINESS GROUP CODES  
+bshr:d:24hour:common:na:LOANS SHARE DETAILS  
+bsid:d:24hour:common:na:BESS INTERFACE  
+bsin:d:24hour:common:na:BESS INTERFACE  
+#bsix:c:24hour:common:na:BESS INTERFACE  
+bsmo:d:24hour:common:na:BESS INTERFACE  
+bsod:d:24hour:common:na:BESS INTERFACE  
+bsot:d:24hour:common:na:BESS INTERFACE  
+bsta:i:24hour:common:na:LOANS TRACKING STATUS MASTER  
+btbo:d:24hour:common:na:B2B TABLE  
+btdj:d:24hour:common:na:INTERFACE BATCH DAY JOURNAL  
+btel:i:normal:common:param:LOANS TRACKING TELLER MASTER  
+btem:i:normal:common:param:LOANS TRACKING TELLER MASTER  
+btmp:d:24hour:common:na:BENEFICIARY DETAILS  
+btsf:d:24hour:common:na:BTSF TABLE  
+btsv:d:24hour:common:na:BTSV TABLE  
+btxn:c:24hour:common::  
+busp:d:normal:common:param:BUSINESS CODE PARAMETERS  
+cacc:d:24hour:common:na:COLLATERALS - ACCOUNT DETAILS  
+cact:d:24hour:common:na:DIVIDEND COMPANY ACCOUNT DETAILS  
+cadj:d:24hour:common:na:CONTRACT ACCOUNT DAY JOURNAL  
+cadt:d:normal:common:na:CAS AUDIT LOG TABLE  
+#cadv:d:normal:common:na:CUSTOMER ADVICE FOR GPG  
+cafm:i:normal:common:param:CAPPED & COLLAR MASTER  
+calm:d:normal:common:na:TREASURY - CONTROL CENTRE CALL BALANCE MASTER  
+calv:d:normal:common:na:TREASURY - CONTROL CENTRE CALL DAILY MASTER  
+card:d:24hour:common:na:  
+casi:i:24hour:common:na:INSTITUTION TOTALS MASTER  
+casm:d:24hour:common:na:CASM TABLE  
+caso:i:24hour:common:na:CASHIER TOTALS - OTHER CURRENCIES  
+cass:i:24hour:common:na:CAS PERSONAL CHEQUES  
+cast:i:24hour:common:na:CASHIER TOTALS - NATIVE CURRENCY  
+casv:d:24hour:common:na:DISHONOURED CHEQUES  
+cbar:d:24hour:common:na:CBAR TABLE  
+cbed:d:24hour:common:na:CBED TABLE  
+cbem:d:24hour:common:na:CBEM TABLE  
+cbfl:d:24hour:common:na:CENTRAL BANK FILE - MT103  
+cbil:i:24hour:common:na:COLLATERAL BILL OF SALE  
+cbla:d:24hour:common:na:BLOCK LIST TABLE  
+cblk:d:24hour:common:na:BLOCK LIST TABLE  
+cbnm:b:24hour:common:na:CENTRAL BANK NUMBER  
+cbra:d:24hour:common:na:  
+cbrb:d:24hour:common:na:  
+cbrc:d:24hour:common:na:  
+cbrd:d:24hour:common:na:  
+cbre:d:24hour:common:na:  
+cbrg:d:24hour:common:na:  
+cbrh:d:24hour:common:na:BRANCH REF NUM FOR CORRESPONDENCE  
+cbrj:d:24hour:common:na:  
+cbrk:d:24hour:common:na:  
+cbrl:d:24hour:common:na:  
+cbrm:d:24hour:common:na:  
+cbrn:d:24hour:common:na:  
+cbro:d:24hour:common:na:  
+cbrp:d:24hour:common:na:  
+cbsc:d:24hour:common:na:  
+ccbk:d:normal:common:param:CONTROL CENTRE AND BOOK RELATIONSHIP  
+cccp:b:24hour:common:param:EURO CONVERSION TABLES  
+ccdm:d:24hour:common:na:CREDIT CARD  
+ccih:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+ccim:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+ccld:d:normal:common:na:TREASURY - CONTROL CENTRE LADDER LOG DETAILS  
+ccod:d:24hour:common:param:CITY CODE PARAMETER  
+ccom:d:24hour:common:param:PARAM TABLE FOR COLLECTION COMPANY 
+ccpm:d:normal:common:na:TREASURY - CONTROL CENTRE CURRENCY PAIR POSITION  
+ccyb:d:normal:common:param:CURRENCY BASKET  
+ccym:d:normal:common:param:TREASURY - CURRENCY PARAMETERS  
+cdac:d:24hour:common:na:CARD TO ACCOUNT REFERENCE  
+cdet:d:24hour:common:na:CUSTOMER DETAIL  
+cdlr:d:normal:common:param:TREASURY - DEALER/CONTROL CENTRE TABLE  
+cdoc:i:24hour:common:na:COLLATERAL DOCUMENT DETAILS  
+cdrp:d:normal:common:param:CHEQUE DISHONOUR REASON PARAMETER  
+cdry:d:24hour:common:na:CS DIARY  
+cdst:b:24hour:common:na:COMMERCIAL DESTINATION CODES  
+ceco:d:24hour:common:na:CUSTOMER ECONOMIC DETAILS  
+cefx:d:normal:common:na:COUNTERPARTY EFX  
+celm:d:normal:common:na:TREASURY - EXPOSURE LIMITS  
+cequ:d:24hour:common:na:COLLATERAL - EQUITY DETAILS  
+cexa:d:24hour:common:na:CAP ADEQ EXTRACT - ACCOUNT DETAILS  
+cexc:d:24hour:common:na:CAP ADEQ EXTRACT - CUSTOMER DETAILS  
+cexp:d:24hour:common:na:CAP ADEQ EXTRACT - PROVISIONS MOVEMENT  
+cexs:d:24hour:common:na:CAP ADEQ EXTRACT - SECURITY DETAILS  
+cexv:d:24hour:common:na:CAP ADEQ EXTRACT - ACCOUNTS VALUES  
+cfda:d:24hour:common:na:FEE DISCLOSURE - COUNT  
+cfdp:d:24hour:common:na:FEE DISCLOSURE - PARAM  
+cfrm:d:normal:common:na:TREASURY - CONFIRMATION MASTER  
+cftm:b:normal:common:param:CHARGE SYSTEM MANUAL COMMISSION  
+cftv:b:normal:common:param:CHARGE SYSTEM MANUAL COMMISSION HISTORY  
+cfwd:d:normal:common:param:TREASURY - FORWARD POINT TABLE  
+cfwh:d:24hour:common:na:  
+cfxm:d:24hour:common:na:CFXM TABLE  
+cfxv:d:24hour:common:na:CFXV TABLE  
+cgcm:i:24hour:common:na:CHEQUE GUARANTEE CARD MASTER  
+cgfm:d:24hour:common:na:REGISTER INWARD COUNTER GUARANTEE  
+chan:d:24hour:common:param:ACCESS CHANNEL PARAM  
+chem:b:24hour:common:na:GROUP ID MASTER  
+chev:b:24hour:common:na:GROUP ID DETAILS   
+chfs:d:24hour:common:na:CHANNELLING FUNDING SOURCE TABLE  
+chno:d:24hour:common:na:CHEQUE NUMBER RANGES  
+chpd:d:24hour:common:na:STANDING ORDERS EXTENSION TABLE  
+chpm:d:24hour:common:na:COLLATERAL - HIRE PURCHASE DETAILS  
+chpt:d:24hour:common:na:RESTART LOGIC RECOVERY COUNTER TABLE  
+chqd:d:24hour:common:na:CHQD TABLE FOR EXTERNAL VOSTRO CHEQUES  
+chqm:b:24hour:common:na:INSTITUTION CHEQUE MASTER  
+chqp:d:24hour:common:na:BANK CHEQUE PRINT DETAILS  
+chqt:i:24hour:common:na:BANK CHEQUE INTERIM MASTER  
+chrl:d:24hour:common:param:TREASURY - CLEARING HOUSE RELATIONSHIP  
+cisc:d:normal:common:param:TREASURY - COUNTRY OF ISSUE  
+city:b:24hour:common:param:OUTWARD  - CITY PARAMETERS  
+clea:i:24hour:common:na:COL LEASE DETAILS  
+clia:d:24hour:common:na:TABLA DE CANALES DE REFERENCIA DE CLIENTES
+clmt:d:24hour:common:param:COMTINGENT PRODUCT LIMIT  
+clnm:b:normal:common:param:COLLATERAL AUTOMATIC NUMBERING FILE  
+clog:b:normal:common:na:CAREDIT CARD PAYMENT LOGS TABLE  
+clr1:d:normal:common:param:ADDITIONAL CLEAR DAYS REFERENCE FILE  
+clrd:b:normal:common:param:CLEAR/DEFER DAYS PARAMETERS  
+clrp:d:normal:common:param:CLEARING PARAMETER FILE  
+#clrr:b:24hour:commom:na:CLEAR DEPOSIT DATES  
+clsm:d:24hour:common:na:UPLOAD CLIST DATA FROM SAMA  
+cltm:d:24hour:common:param:CONTINGENT PRODUCT LIMIT SET  
+cltp:d:24hour:common:param:CUTOFF LEAD TIMES  
+cmih:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+cmim:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+cncl:d:normal:common:na:STORE CANCELLED DEBIT/CREDIT SCHEDULES  
+cnfg:i:normal:common:param:TELLER/BRANCH/TERMINAL ASSOCIATION  
+cntr:d:normal:common:param:TREASURY - CONTROL CENTRE TABLE  
+cnum:i:normal:night:param:AUTO CUSTOMER NUMBER  
+#codm:b:24hour:common:INSTRUMENT DETAILS  
+cofl:d:24hour:common:na:CORRESPONDENCE DETAILS MASTERFILE  
+cofs:b:24hour:common:na:CUSTOMER EXTERNAL BANK A/C DETAILS  
+cola:d:24hour:common:na:COLLATERAL ACCOUNT MASTER  
+coll:b:24hour:common:na:COLLATERAL TYPE/SUBTYPE CODES  
+colm:i:24hour:common:na:COLLATERAL MASTER  
+colh:d:24hour:common:na:COLLATERAL HISTORY MASTER  
+colr:i:24hour:common:na:COL PRIORITY RELATIONSHIP  
+colt:b:normal:common:param:COLLATERAL TYPE FILE  
+comu:d:24hour:common:param:COMMUNE CODE PARAMETER  
+conm:i:24hour:common:na:CONSOLIDATION MASTER  
+corb:d:normal:common:na:CORRESPONDENT BANK FILE  
+cord:d:24hour:common:na:CORPORATE CUSTOMER DETAIL  
+corf:d:normal:common:na:  
+corm:d:24hour:common:na:CORPORATE COMPANY DETAIL  
+corr:d:24hour:common:na:BILL PAY REJECTED TRANSACTION DETAIL  
+cotp:d:24hour:common:param:CUTOFF TIME TYPES  
+cpen:d:24hour:common:na:ACCOUNT CANCEL DETAILS  
+cpgl:d:normal:common:param:TREASURY - CGL PARAMETERS FOR COUNTERPARTY  
+cpld:d:normal:common:param:TREASURY - CURRENCY PAIR LADDER DETAIL  
+cplm:d:normal:common:param:TREASURY - CURRENCY PAIR LADDER MASTER  
+cpls:d:normal:common:na:TREASURY - CURRENCY PAIR LADDER SUMMARY  
+cplt:d:24hour:common:na:TREASURY - CURRENCY PAIR LADDER TOTAL  
+cpor:d:24hour:common:na:COLLATERAL - PORTFOLIO DETAILS  
+cppl:d:normal:common:na:TREASURY - CURRENCY PAIR LADDER SUMMARY  
+cpri:i:24hour:common:na:COLLATERAL - PRIORITY DETAILS  
+cpro:i:24hour:common:na:COLLATERAL - PROPERTY DETAILS  
+cptm:d:normal:common:na:TREASURY - CONTRACT PROJECTED TRANSACTION MASTER  
+cpty:b:normal:common:na:TREASURY - COUNTER PARTY TABLE  
+cpac:b:24hour:common::  
+#cpdv:b:24hour:common::  
+cref:d:24hour:common:na:ROUTER SYSTEM  
+crel:d:normal:common:param:TREASURY - CURRENCY RELATIONSHIPS  
+crem:d:24hour:common:na:EXTERNAL CREDIT RATING CODES  
+crim:d:24hour:common:na:CREDIT DETAILS MADE TO CUSTOMER/ACCOUNT  
+crmt:i:normal:common:param:CURRENCY RETAIL MARGIN TABLE  
+crop:d:24hour:common:na:COMMODITY TABLE  
+crpt:d:24hour:common:param:CREDIT RATINGS FOR INSTITUTION  
+crtt:i:normal:common:param:CURRENCY RATE TYPE TABLE  
+csaa:b:normal:common:param:CHARGE SYSTEM TXN/CAPPPING  
+csab:b:normal:common:param:AVERAGE BALANCE TIERING FOR CHARGES  
+csam:i:normal:common:param:CHARGE SYSTEM AGE TABLE MASTER  
+csav:i:normal:common:param:CHARGE SYSTEM AGE TABLE HISTORY  
+csbm:b:normal:common:param:BRANCH TABLE MASTER  
+cscm:b:normal:common:param:CHARGE SYSTEM CHARGE TABLE MASTER  
+cscv:b:normal:common:param:CHARGE SYSTEM CHARGE TABLE HISTORY  
+csec:b:24hour:common:param:FEE EXCEPTION/REDIRECTION MASTER  
+csem:b:normal:common:param:CHARGE SYSTEM TXN/EVENT MASTER NEW  
+csep:d:normal:common:param:CHARGE SYSTEM EVENT PARAMETERS  
+csev:b:normal:common:param:CHARGE SYSTEM TXN/EVENT HISTORY NEW  
+csex:b:normal:common:param:CHARGE SYSTEM EXEMPTION PARAMETERS  
+csfm:b:normal:common:param:CHARGE SYSTEM FEE TABLE MASTER  
+csfv:b:normal:common:param:CHARGE SYSTEM FEE TABLE HISTORY  
+csgm:b:normal:common:param:CHARGE SYSTEM GEOGRAPHIC TABLE  
+cshr:i:24hour:common:param:COLATERALS - SHARE DETAILS  
+csjm:b:normal:common:param:CHARGE SYSTEM TXN REPORTS MASTER  
+csjv:b:normal:common:param:CHARGE SYSTEM REPORTS  
+csrm:i:normal:common:param:CHARGE SYSTEM REBATE TABLE MASTER  
+csrv:i:normal:common:param:CHARGE SYSTEM REBATE TABLE HISTORY  
+cssi:b:normal:common:param:TREASURY - COUNTERPARTY STD SETTLEMENT INSTRUCT  
+cstm:b:normal:common:param:CHARGE SYSTEM TXN/EVENT MASTER  
+cstv:b:normal:common:param:CHARGE SYSTEM TXN/EVENT HISTORY  
+ctaa:i:24hour:common:na:CONTINGENT ACCOUNTING CONTACT NAME/ADDRESS  
+ctam:i:24hour:common:na:CONTINGENT ACCOUNTING MASTER  
+ctap:d:normal:common:param:CONTINGENT ACCOUNTING PARAMETERS  
+ctav:i:24hour:common:na:CONTINGENT ACCOUNTING TRANSACTION DETAIL  
+ctbb:i:24hour:common:na:CONTINGENT ACCOUNTING BANK DETAILS  
+ctcc:i:24hour:common:na:CONTINGENT ACCOUNTING OTHER PARTY DETAILS  
+ctct:d:24hour:common:na:CONTROL RECORD FOR CONTIGENT ACCOUNTING  
+ctdd:i:24hour:common:na:CONTINGENT ACCOUNTING SHIPPING DETAILS  
+ctdm:d:normal:common:param:TELLER DETAILS TABLE  
+ctee:i:24hour:common:na:CONTINGENT ACCOUNTING GOODS DETAILS  
+ctff:i:24hour:common:na:CONTINGENT ACCOUNTING PAYMENT DETAILS  
+ctom:d:normal:common:param:TELLER DETAILS TABLE CURRENCY  
+ctst:i:24hour:common:na:CONTINGENT ACCOUNTING STATISTICAL TOTALS  
+cttl:i:24hour:common:na:COLATERALS - TITLE DETAILS  
+ctuu:i:24hour:common:na:CONTINGENT ACCOUNTING PERIOD DETAILS  
+ctxx:i:24hour:common:na:CONTINGENT ACCOUNTING USER DEFINED VALUES  
+ctym:d:normal:common:param:COUNTRY CODE PARAMETERS  
+ctyp:b:normal:common:param:CUSTOMER TYPE  
+cua3:i:24hour:common:na:CUST OTH LANGUAGE N&A  
+cuaa:b:24hour:common:na:CUST NAME ADDRESS & CONTACT  
+cub3:i:24hour:common:na:CUST OTH LANGUAGE ALT N&A  
+cubb:i:24hour:common:na:CUST ALT NAME ADDRESS & CONTACT  
+cucc:b:24hour:common:na:CUST A/C LINK & STATEMENT INFO  
+cud0:i:24hour:common:na:CUST CHEQUE PERSONALISATION DETAILS  
+cud1:i:24hour:common:na:CUST DETAILS - FINANCIAL  
+cud3:i:24hour:common:na:CUST OTH LANGUAGE CHQ PERSONALISATION  
+cud4:i:24hour:common:na:BUSINESS CUSTOMER COMPANY DETAILS  
+cud5:i:24hour:common:na:CUST EMPLOYMENT DETAILS  
+cud6:i:24hour:common:na:LIABILITIES WITH OTHER INSTITUTIONS  
+cud7:i:24hour:common:na:PURCHASE PROPERTY DETAILS  
+cud8:i:24hour:common:na:CUSTOMER BUSINESS INFORMATION  
+cudd:i:24hour:common:na:CUST EMPLOYMENT, INCOME & ASSET/LIAB  
+cued:d:24hour:common:na:CUSTOMER CHANNEL ACCESS TRACKING FOR EOD  
+cuee:i:24hour:common:na:CUST ID DETAILS  
+cuff:i:24hour:common:na:CUST SWEEP DETAILS  
+cugg:i:24hour:common:na:CUST SET OFF/OVERDRAFT DETAILS  
+cuh1:i:24hour:common:na:CUST MARKETING DETAILS  
+cuid:i:24hour:common:na:CUSTOMER ID DETAILS  
+cuii:i:24hour:common:na:CUSTOMER OTHER INFORMATION  
+cuin:d:24hour:common:na:ADDITIONAL CUSTOMER INFORMATION  
+cujj:i:24hour:common:na:CUST LIMITS & EXPOSURES DETAILS  
+cukk:i:24hour:common:na:CUST HOLDER DETAILS  
+cumi:d:24hour:common:na:CUSTOMER MISCELLANEOUS DETAILS  
+cumm:i:24hour:common:na:CUST MIRAS LOAN DETAILS (UK)  
+cuoo:i:24hour:common:na:CUST EXTERNAL ACCOUNT ASSOCIATIONS  
+cupp:i:24hour:common:na:CUPP TABLE  
+cuqq:i:24hour:common:na:CUST CHEQUE GUARANTEE CARD  
+curc:d:24hour:common:na:TABLA DE CELULARES DE REFERENCIAS DE CLIENTES
+curh:i:normal:common:param:CURRENCY HISTORY  
+curm:b:normal:common:param:CURRENCY MASTER  
+cusc:d:24hour:common:na:NORMALISED CUSTOMER ACCOUNT LINK TABLE  
+cusl:d:normal:common:na:TREASURY - CUSTOMER EXPOSURE LIMITS BUCKETS  
+cusm:i:24hour:common:param:CUSTOMER MASTER  
+cusr:d:24hour:common:na:CUSTOMER REFERENCE DETAILS  
+cusq:d:normal:common:na:COMMON CIF FOR BANCS AND QUARTZ  
+curr:d:24hour:common:na: CURRENCY RESTRICTION TABLE  
+cuxx:i:24hour:common:na:CUST USER DEFINED REPORTING CODES  
+cuzz:i:24hour:common:na:CUST GUARANTOR DETAILS ("G" LINK)  
+cval:i:24hour:common:na:COL VALUATION DETAILS  
+cvcn:d:24hour:common:na:CONVERSION - RESTART RECOVERY CONTROL FILE  
+cxrt:d:normal:common:param:TREASURY - CURRENCY EXCHANGE RATE TABLE  
+cybm:d:normal:common:param:MEMBER CURRENCIES OF THE CURRENCY BASKET  
+daut:d:24hour:common:na:POS AUTHORIZATION MASTER  
+dayj:c:DBIODAYJ:day:na:DAY JOURNAL  
+#db0001:c:DB0001:na:na:  
+#db0002:c:DB0002:na:na:  
+#db0011:c:DB0011:na:na:  
+#db0012:c:DB0012:na:na:  
+#db0013:c:DB0013:na:na:  
+#db0014:c:DB0014:na:na:  
+#db0015:c:DB0015:na:na:  
+#db0016:c:DB0016:na:na:  
+#db0017:c:DB0017:na:na:  
+#db0018:c:DB0018:na:na:  
+#db0100:c:DB0100:na:na:  
+#db0110:c:DB0110:na:na:  
+#db0120:c:DB0120:na:na:  
+#db0130:c:DB0130:na:na:  
+#db0140:c:DB0140:na:na:  
+#db0200:c:DB0200:na:na:  
+#db0210:c:DB0210:na:na:  
+#db0220:c:DB0220:na:na:  
+#db0250:c:DB0250:na:na:  
+#db0260:c:DB0260:na:na:  
+#db0270:c:DB0270:na:na:  
+#dbcounts:c:DBCOUNTS:na:na:  
+dcod:d:normal:common:na:DISCHARGE CODE AND REASON  
+dcpm:d:normal:common:na:TREASURY - DEALER CURRENCY PAIR MASTER  
+dcpt:d:normal:common:param:TREASURY - DEALER CURRENCY PAIR TEMPLATE  
+dcrh:b:24hour:common:na:DEPOSITS - CREDIT RATE HISTORY  
+ddca:d:24hour:common:na:DEMAND DRAFT CREDIT ADVICE  
+ddcm:i:24hour:common:na:DIRECT DEBIT/CREDIT MASTER  
+ddfh:d:24hour:common:na:DEMAND_DRAFT_HISTORY_SCH55  
+ddft:d:24hour:common:na:DEMAND_DRAFT_PROCESSING  
+ddih:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+ddim:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+dlim:d:24hour:common:na:DEAL_TICKET_INVENTORY_TABLE  
+dlih:d:24hour:common:na:DEAL_TICKET_HISTORY_TABLE  
+ddmf:d:24hour:common:na:DEMAND DRAFT MATCH FILE  
+ddrh:b:24hour:common:na:DEPOSITS - DEBIT RATE HISTORY  
+dduf:d:24hour:common:na:DEMAND DRAFT UNMATCH FILE  
+denm:d:24hour:common:na:DENOMINATIONS - MASTER TABLE  
+depp:d:normal:common:param:DEPOSITS PARAMETER  
+dfrm:i:24hour:common:param:CP DOWNLOADABLE FORM  
+dhsn:d:24hour:common:param:DISHONOUR ITEMS SERIAL NUMBER  
+diar:d:24hour:common:param:DIARY  
+didr:i:24hour:common:na:DIRECT DEBIT MASTER  
+dism:d:24hour:common:na:DIVIDEND MASTER SHAREHOLDER  
+disp:i:normal:common:param:LOAN DISCOUNT RATE PARAMETERS  
+divc:d:24hour:common:na:DIVIDEND DISTRIBUTION COMPANY RECORD LAYOUT  
+divm:d:24hour:common:na:BNI DIVIDEND PAYMENT MASTER  
+divq:d:24hour:common:na:DIVIDEND DISTRIBUTION RECORD LAYOUT  
+divs:d:24hour:common:na:DIVIDEND DISTRIBUTION STOP RECORD LAYOUT  
+divt:d:24hour:common:na:DIVIDEND DISTRIBUTION OF DELETE RECORD LAYOUT  
+divv:d:24hour:common:na:DIVIDEND DISTRIBUTION DIVIDEND RECORD LAYOUT  
+dj01:c:DBIODJ01:day:na:DAY JOURNAL 01  
+dj02:d:normal:common:na:Journal 02  
+#dj02:c:DBIODJ02:day:na:DAY JOURNAL 02  
+dj03:c:DBIODJ03:day:na:DAY JOURNAL 03  
+dj04:c:DBIODJ04:day:na:DAY JOURNAL 04  
+dj05:c:DBIODJ05:day:na:DAY JOURNAL 05  
+dj06:c:DBIODJ06:day:na:DAY JOURNAL 06  
+dj07:c:DBIODJ07:day:na:DAY JOURNAL 07  
+dj08:c:DBIODJ08:day:na:DAY JOURNAL 08  
+dmcm:d:24hour:common:na:DOMAIN CODE MASTER  
+dmcv:d:24hour:common:na:DOMAIN CODE VARIABLE  
+#dmgl:d:24hour:common:na::  
+docm:d:24hour:common:na:ADDRESS ASSIGNMENT TO DOCUMENT DISPATCH  
+docp:d:normal:common:param:DOCUMENTATION TYPE PARAMETERS  
+#dpfm:i:normal:common:na:DAY PROCESS FILE  
+dplk:d:24hour:common:na:DPLK-RETIREMENT FUND  
+dptm:c:DBIODPTM:day:na:DAY PROCESS MASTER  
+dptv:b:24hour:common::  
+dsam:d:24hour:common:na:DSA CREATE AMEND DETAILS  
+dsdm:d:24hour:common::  
+dtep:d:normal:common:param:TEXT-ONLINE-DATE  
+dtmp:d:24hour:common:na:DEPOSITOR DETAILS  
+dwdm:d:normal:common:na:DIVIDEND_WARRANT_DETAILS_MASTER  
+e100:b:24hour:common:na:EURO CONVERSION TABLES  
+e101:b:24hour:common:na:EURO CONVERSION TABLES  
+e110:b:24hour:common:na:EURO CONVERSION TABLES  
+ecih:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+ecim:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+ecom:d:24hour:common:na: ECONOMIC ACTIVITY RESTRICTION TABLE  
+ed1p:d:normal:common:param:DRIVER RECORD FOR TRANSACTION ON GLOBAL BASIS  
+ed2p:d:normal:common:param:DRIVER RECORD FOR TRANSACTION ON INSTITUTION BASIS  
+ed3p:d:normal:common:param:DRIVER RECORD FOR TRANSACTION RESTRICTION  
+ed4p:d:normal:common:param:CP TRANSACTION PARAMETERS  
+eftm:d:normal:common:na:EFT MATCH FILE  
+eftq:d:24hour:common:na:EFTQ FR PAYMENTS OUTWRD MSG  
+ehis:d:24hour:common:na:ENDORSEMENT HISTORY  
+elmm:b:24hour:common:na:E-MAIL MASTER  
+emdp:d:24hour:common:na:EMPLOYER DATABASE - DEPARTMENT DETAILS  
+emex:d:24hour:common:na:EMPLOYER DATABASE - PAYMENT EXCEPTIONS  
+emlb:d:normal:common:na:Employer - Branch Details  
+emll:d:normal:common:na:Employer - Log Details  
+emlm:d:normal:common:na:Employer Master Details  
+empe:d:24hour:common:na:EMPLOYER DATABASE - EMPLOYEE DETAILS  
+empm:b:24hour:common:na:EMPLOYER MASTER TABLE  
+empr:d:24hour:common:na:EMPLOYER DATABASE - EMPLOYER BASE DETAILS  
+emrm:b:24hour:common:na:EMPLOYER NAME TABLE  
+enqm:b:normal:common:param:ENQUIRIES (STANDARD REPORT PARAMS)  
+enqv:i:24hour:common:na:ENQUIRIES (STANDARD REPORT DETAILS)  
+enum:d:24hour:common:param:EMPLOYER DATABASE - NEXT AVAILABLE SEQUENCE  
+eodp:d:normal:common:na:SECURITY TRANSACTION MASTER  
+epay:d:normal:common:na:EMPLOYEE PAYROLL MASTER  
+epip:d:normal:common:param:POSTING INSTRUCTIONS FOR ERROR MESSAGES  
+eref:d:24hour:common:na:CROSS-REFERENCE ACCOUNT NUMBER FILE  
+ermp:d:normal:common:param:ERROR MSG PARAMETER FILE  
+estf:i:24hour:common:na:ESTABLISHMENT FEES DETAILS  
+etbd:d:24hour:common:na:ETBD TABLE  
+etbv:d:24hour:common:na:ETBV TABLE  
+etid:d:24hour:common:na:ETID TABLE  
+etiv:d:24hour:common:na:ETIV TABLE  
+exaa:i:24hour:common:na:CUSTOMER FACILITY DETAILS  
+exba:d:24hour:common:na:AMENDMENT OF COLLECTION BILLS FOR EXPORT NON LC  
+exbb:i:24hour:common:na:CUSTOMER LIABILITY DETAILS  
+exbc:d:normal:common:na:PAYMENT OF COLLECTION BILLS FOR EXPORT NON LC  
+exbd:d:24hour:common:na:PURCHASE/DISCOUNTING OF NON-LC EXPORT BILLS  
+exbn:d:24hour:common:na:PAYMENT OF DISCOUNTED BILLS FOR EXPORT NON LC  
+exbr:d:24hour:common:na:REGISTER OF BILLS UNDER EXPORT NON LC  
+exca:d:normal:common:na:EXPOSURE LIMIT CURRENCY AMOUNTS  
+excb:d:24hour:common:na:PAYMENT OF COLLECTION BILLS  
+exds:d:normal:common:param:EXPOSURE SPLIT DESCRIPTIONS  
+exee:i:24hour:common:na:ACCOUNT DOCUMENTS  
+exff:i:24hour:common:na:ADDITIONAL INFO ABOUT REFERENCE ITEMS  
+exhh:i:24hour:common:na:OVERDRAFT REAL ESTATE DETAILS  
+exla:d:24hour:common:na:ADVISE EXPORT LETTER OF CREDIT AMENDMENT FILE  
+exlc:d:normal:common:na:EXPOSURE LIMIT CURRENCIES  
+exlm:d:24hour:common:na:ADVISE EXPORT LETTER OF CREDIT MASTER FILE  
+exln:d:24hour:common:na:SETTLEMENT OF PORTFOLIO REVERSAL  
+exlr:d:24hour:common:na:REGISTER OF BILLS UNDER EXPORT LC  
+exnb:d:24hour:common:na:PAYMENT OR REALISATION OF NEGOTIATION BILL  
+expf:d:normal:common:param:EXPOSURE LIMIT PRODUCT FLAGS  
+expm:i:24hour:common:na:EXPOSURE MASTER  
+expt:d:normal:common:param:TREASURY - EXPOSURE TYPE PARAMETERS  
+exst:d:normal:common:na:TREASURY - EXPOSURE SUMMARY TOTAL TABLE  
+extl:d:24hour:common:na:TRANSFER OF EXPORTS LC TO SECOND BENEFICIARY  
+extt:i:24hour:common:na:ACCOUNT GUARANTORS  
+f1sp:d:24hour:common:na:FINANCE ONE SPOT POSITION LAYOUT  
+facb:b:24hour:common:na:GLOBAL LIMITS BLOCKAGE  
+facd:b:24hour:common:na:FACILITY DETAILS  
+facm:b:24hour:common:na:FACILITY MASTER  
+facp:i:normal:common:param:FACILITY PARAMETERS  
+facr:i:normal:common:param:FACILITY ACCOUNT RELATIONSHIP  
+fadt:d:24hour:common:na:LOANS FUTURE DATE DETAILS  
+fcif:d:24hour:common:na:  
+#fcnr:d:24hour:common:na:FX AND NON-RESIDENT DTL  
+fcsp:d:normal:common:param:STATUS CODE DESCRIPTION PARAMETERS  
+fdcd:d:24hour:common:na:FUTURE DATE CASH DEPOSIT TABLE  
+fdcv:d:24hour:common:na:FUTURE DATE CASH DEPOSIT TABLE  
+fdih:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+fdim:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+femr:b:24hour:common:param:FEE MEMO RECORDS  
+feqm:d:24hour:common:na:FEE AND CHARGE AMOUNT EQUIVALENT  
+fiba:d:normal:common:na:FLEXIBLE INTEREST BEARING ACCOUNT (FIBA)  
+fifo:d:24hour:common:na:FIFO ACCUMULATED FEES  
+firh:d:24hour:common:na:FOR FIRMAS HISTORY 
+flow:d:normal:common:na:TREASURY - SECURITIES CASH FLOW  
+fmsy:i:24hour:common:na:RESTART - CUSTOMER DATA CHANGE REFRESH  
+fndt:d:24hour:common:param:FUND TYPE MASTER TABLE  
+fnum:i:normal:night:param:FACILITIES - AUTOMATIC NUMBERING  
+form:b:normal:common:param:CP FORM PARAMETERS  
+frlm:d:24hour:common:na:CURRENCY LIMITS   
+fsta:d:24hour:common:na:FEES STATISTICS MASTER  
+ftag:b:normal:common:param:CP FORM TAG PARAMETERS  
+ftpa:i:24hour:common:na:FUNDS TRANSFER - ACCOUNT  
+ftpc:i:24hour:common:na:FUNDS TRANSFER - CUSTOMER  
+ftpe:i:24hour:common:na:FUNDS TRANSFER - FEES  
+ftpf:i:24hour:common:na:FUNDS TRANSFER - PRICING  
+ftpx:i:24hour:common:na:FUNDS TRANSFER - EXCHANGE  
+fvlp:d:24hour:common:param:FORWARD VALUE LIMITS  
+fxbf:c:DBIOFXBF:common:na:TREASURY - FX SEARCH BLOTTER FILLER  
+fxcm:d:normal:common:na:TREASURY - CURRENCY MASTER  
+fxdb:d:normal:common:na:TREASURY - FX DEALER BLOTTER  
+fxdt:c:DBIOFXDT:common:na:TREASURY - FX DEALER TRANSACTIONS  
+fxgl:d:normal:common:param:TREASURY - FX CGL PARAMETERS  
+fxmp:d:normal:common:na:FEE EXEMPT MASTER  
+fxom:d:normal:common:na:TREASURY - FX TRANSACTION MASTER  
+fxpl:d:normal:common:na:TREASURY - DAILY REVALUATION P&L  
+fxpm:d:normal:common:param:TREASURY - PRODUCT PARAMETERS  
+fxtm:d:normal:common:na:TREASURY - FX TRANSACTION MASTER  
+qzac:d:normal:common:na:BANCS QUARTZ INTEGRATION - DEAL REGISTER  
+qzgl:d:normal:common:param:FEE EXEMPT MASTER  
+gapp:d:normal:common:param:GROUP APPICATION PARAMETER FILE  
+gbih:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+gbim:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+gcih:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+gcim:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+gect:d:24hour:common:na:CONTROL RECORD FOR GENERAL LEDGER  
+gena:d:normal:common:param:BRANCH ACCTG - SUSPENSE A/C GENERATORR  
+genf:d:normal:common:param:CENTRAL GENERAL PARAMETER  
+genp:d:normal:common:param:GL PARAMETER FILE  
+geom:d:24hour:common:na: GEOGRAPHICAL RESTRICTION TABLE  
+#gext:d:24hour:common:na:REPORTING EXTRACT FILE  
+glac:d:24hour:common:na:GLAC TABLE  
+glcp:d:normal:common:param:CGL PARAMETER FILE  
+glcv:d:normal:common:param:CONVERSION TABLE FOR GLI SPLIT POSTING  
+gldm:i:24hour:common:param:BRANCH ACCOUNTING MASTER  
+gldv:i:24hour:common:na:BRANCH ACCOUNTING VARIABLE  
+glfd:d:24hour:common:na:finance one description table  
+glif:i:24hour:common:na:GENERAL LEDGER INTERFACE  
+glim:i:24hour:common:na:GENERAL LEDGER INTERFACE CONTROL TABLE  
+gliv:i:24hour:common:na:GENERAL LEDGER INTERFACE DETAIL  
+glpp:d:normal:common:param:GL PARAMETER FILE  
+glst:i:24hour:common:na:BRANCH ACCOUNTING STAT TOTALS  
+gosi:d:24hour:common:na:TABLE FOR GOSI CUSTOMERS RECORD  
+gost:d:24hour:common:na:TABLE FOR GOSI RELATED TRANSACTIONS  
+gpac:d:24hour:common:na:GROUP ACCT LINK  
+grcm:d:24hour:common:na:MINSTRY ACCOUNT DETAILS  
+grcv:d:24hour:common:na:MINSTRY ACCOUNT DETAILS  
+grpc:d:24hour:common:param:CORPORATE GROUP CODE PARAMETER  
+grpi:d:normal:common:na:GROUP ITEM LINK IMAGE  
+gsmm:b:24hour:common:na:  
+gsmv:b:24hour:common:na:  
+gtem:i:24hour:common:na:GUARANTEE MASTER  
+hegr:d:24hour:common:na:  
+hilo:d:24hour:common:na:HIGHEST & LOWEST O/S CUST CURRENT ACCOUNT  
+hist:d:normal:common:param:LOANS PAYMENT PRIORITISATION BY PRODUCT  
+hjdt:d:24hour:common:na:HIGIRA DATE CONVERSION TABLE  
+hold:c:24hour:common:na:HOLD PROCESSING  
+holg:d:24hour:common:param:CUT-OFF TIME/HOLIDAY - GPG  
+holt:d:normal:common:param:HOLIDAYS BY COUNTRY/STATE/YEAR  
+iacc:i:24hour:common:na:CHEQUES ISSUED FOR ACCOUNT  
+iadd:i:24hour:common:na:ACCOUNT CHARGES  
+iadp:d:normal:common:param:INSTITUTION PARAMETER FILE  
+iaee:i:24hour:common:na:ACCOUNT DOCUMENT DETAILS  
+iaff:i:24hour:common:na:ACCOUNT REFERENCE DETAILS  
+iagg:b:24hour:common:na:ACCOUNT WITHHOLDING TAX DETAILS  
+iahh:i:24hour:common:na:OVERDRAFT REAL ESTATE DETAILS  
+iama:i:24hour:common:na:ENQUIRY ENHANCED DETAILS  
+iatt:i:24hour:common:na:ACCOUNT GUARANTOR DETAILS  
+iaxx:i:24hour:common:na:DEPOSITS USER DEFINED REPORTING CODES  
+iayy:i:24hour:common:na:MATCHED RATE TABLE  
+icpr:d:normal:common:param:TREASURY - INSTITUTION CURRENCY TABLE  
+idtp:d:normal:common:param:CUST ID TYPE & POINTS  
+idum:i:24hour:common:na:IDUM TABLE  
+ieqm:d:24hour:common:na:DEPOSIT ACCRUED INTEREST EQUIVALENT  
+ifbu:d:24hour:common:na:INTERFACES_TRICKLE_FEED_BATCH_UPLOAD  
+iftt:d:24hour:common:na:INTERFACE TRANSACTIONS  
+ifts:d:24hour:common:na:INTERFACE TRANSACTIONS ONLY NIGHT REGION
+ifth:d:24hour:common:na:HISTORY TABLE OF IFTS TABLE
+inbs:d:24hour:common:na:INTERNET BANKING TRANSACTIONS  
+iila:d:24hour:common:na:AMENDMENT OF INLAND LETTER OF CREDIT DETAILS  
+iilm:d:24hour:common:na:INLAND LETTER OF CREDIT DETAILS  
+iilp:d:24hour:common:na:PAYMENT OF BILLS UNDER INLAND LC  
+iilr:d:24hour:common:na:LODGEMENT OF INLAND LC BILLS  
+iina:d:24hour:common:na:AMEND INLAND INWARD NON LC COLLECTION BILLS  
+iinm:d:24hour:common:na:LODGEMENT OF INLAND INWARD NON LC BILL  
+iinp:d:24hour:common:na:PAYMENT OF INLAND INWARD NON LC COLLECTION BILL  
+iisg:d:24hour:common:na:SHIPPING GUARANTEE DETAILS UNDER INLAND LC  
+imba:d:24hour:common:na:AMENDMENT OF COLLECTION BILL FOR IMPORT NON LC  
+imbc:d:24hour:common:na:CLAIM CHARGES  
+imbp:d:24hour:common:na:PAYMENT OF IMPORT COLLECTION BILLS  
+imbr:d:24hour:common:na:LODGEMENT OF COLLECTION BILLS  
+img0:c:normal:common:na:LINK IMAGE  
+img1:d:normal:common:na:LINK IMAGE 1  
+img2:d:normal:common:na:LINK IMAGE 2  
+img3:d:normal:common:na:LINK IMAGE 3  
+img4:d:normal:common:na:LINK IMAGE 4  
+img5:d:normal:common:na:LINK IMAGE 5  
+img6:d:normal:common:na:LINK IMAGE 6  
+img7:d:normal:common:na:LINK IMAGE 7  
+img8:d:normal:common:na:LINK IMAGE 8  
+im01:d:normal:common:na:LINK IMAGE 1
+im02:d:normal:common:na:LINK IMAGE 2
+im03:d:normal:common:na:LINK IMAGE 3
+im04:d:normal:common:na:LINK IMAGE 4
+im05:d:normal:common:na:LINK IMAGE 5
+im06:d:normal:common:na:LINK IMAGE 6
+im07:d:normal:common:na:LINK IMAGE 7
+im08:d:normal:common:na:LINK IMAGE 8
+im09:d:normal:common:na:LINK IMAGE 9
+im10:d:normal:common:na:LINK IMAGE 10
+im11:d:normal:common:na:LINK IMAGE 11
+im12:d:normal:common:na:LINK IMAGE 12
+im13:d:normal:common:na:LINK IMAGE 13
+im14:d:normal:common:na:LINK IMAGE 14
+im15:d:normal:common:na:LINK IMAGE 15
+im16:d:normal:common:na:LINK IMAGE 16
+im17:d:normal:common:na:LINK IMAGE 17
+imgi:d:normal:common:na:LINK IMAGE  
+imla:d:24hour:common:na:AMENDMENT OF LETTER OF CREDIT DETAILS  
+imlm:d:24hour:common:na:ISSUE LETTER OF CREDIT DETAILS  
+imlp:d:24hour:common:na:PAYMENT OF IMPORT BILLS UNDER LC  
+imlr:d:24hour:common:na:LODGEMENT OF IMPORT LC BILLS  
+#ipm1:d:24hour:common:na:  
+#ipm2:d:24hour:common:na:  
+#ips1:d:24hour:common:na:  
+#ipnc:b:24hour:common::  
+imsg:d:24hour:common:na:SHIPPING GUARANTEE DETAILS  
+incm:d:24hour:common:param:INCOME TABLE  
+inct:c:DBIOINCT:common:na:CONTROL RECORD FOR DEPOSITS  
+inmm:c:DBIOINMM:common:na:Temp Table
+ihhh:c:DBIOIHHH:common:na:Temp Table
+incu:b:24hour:common:na:EURO TABLE  
+indm:d:normal:common:na:ANTI LAUNDERING MONEY REQUIREMENTS  
+indu:b:normal:common:param:INDUSTRY PARAMETER TABLE  
+infw:d:24hour:common:na:DEPOSIT WRITE OFF TABLE  
+infm:i:24hour:common:na:DEP FUND MASTER  
+inft:d:24hour:common:param:INFLATION RATE TABLE  
+infv:i:24hour:common:na:DEP FUND VARIABLE  
+infz:d:24hour:common:na:INFZ SHADOW TABLE  
+ingr:i:24hour:common:na:GROUP TRANSACTION RECORD  
+inhd:d:24hour:common:na:HIGHEST DEBIT BALANCE OF CURRENT ACCOUNT  
+inmb:i:24hour:common:na:DEPOSITS BALANCE ENQUIRY HISTORY  
+inpm:d:normal:common:na:INPUT MESSAGE DATA  
+inrb:d:normal:common:param:INDUSTRY RESERVE BANK PARAMETER  
+insa:d:24hour:common:param:PARAMETER TABLE  
+insb:d:normal:common:param:INSTITUTION PARAMETER FILE  
+insp:d:normal:common:param:INSTITUTION PARAMETER FILE  
+inst:d:24hour:common:na:  
+insu:i:24hour:common:na:INSURANCE DETAILS  
+intc:d:24hour:common:na:  
+intf:i:normal:common:param:BONUS INTEREST TRANSFER TABLE  
+ints:d:24hour:common:na:SNAPSHOT OF ACCOUNTS INTEREST POSITION  
+invb:d:24hour:common:na:DEPOSITS INVESTOR MASTER EXTENSION  
+invs:d:24hour:common:na:DEPOSITS SPECIAL SWEEP ACCOUNTS DETAILS  
+invc:d:24hour:common:na:FORCED INT CAPITALIZATION HISTORY  
+invh:d:24hour:common:na:DEPOSITS HISTORY VARIABLE  
+invi:d:24hour:common:na:TABLA DE ESTADO CLIENTES
+invm:i:24hour:common:na:DEPOSITS INVESTOR MASTER  
+invv:i:24hour:common:na:DEPOSITS INVESTOR VARIABLE  
+ioih:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+ioim:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+iola:d:24hour:common:na:AMENDMENT OF LC DETAILS (INLAND OUTWARD LC)  
+iolc:d:24hour:common:na:CONFIRM LC DETAILS (INLAND OUTWARD LC)  
+iolm:d:24hour:common:na:ISSUE LC DETAILS (INLAND OUTWARD LC)  
+iolp:d:24hour:common:na:PAYMENT OF LC BILLS DETAILS (INLAND OUTWARD LC)  
+iolr:d:24hour:common:na:REGISTER LC BILLS DETAILS (INLAND OUTWARD LC)  
+iolt:d:24hour:common:na:TRANSFER LC DETAILS (INLAND OUTWARD LC)  
+iona:d:24hour:common:na:AMEND INLAND OUTWARD NON LC COLLECTION BILLS  
+ionm:d:24hour:common:na:REGISTER/PURCHASE OF INLAND OUTWARD NON LC BILL  
+ionp:d:24hour:common:na:PAYMENT OF INLAND OUTWARD NON LC BILLS  
+iorh:d:24hour:common:na:INTER_OFFICE_INSTRUMENT_HISTORY_TABLE  
+iort:d:24hour:common:na:INTER_OFFICE-INSTRUMENT_RANGE_TABLE  
+ipnl:d:24hour:common:na:IPO MASTER LOG  
+ipnm:d:24hour:common:na:IPO SUBSCRIPTION MASTER  
+ipnv:d:24hour:common:na:IPO ACCEPTED SUBSCRIPTION DETAILS  
+itxn:c:24hour:common::  
+itym:d:24hour:common:param:INVENTORY TYPE MASTER  
+ityp:d:24hour:common:param:INVENTORY TYPE MASTER DETAILS  
+ivc1:i:24hour:common:na:INVOICE INTEREST DETAILS  
+ivc2:i:24hour:common:na:INVOICE PREPAID INTEREST DETAILS  
+ivc3:i:24hour:common:na:INVOICE PRINCIPAL REPAYMENTS  
+ivc4:i:24hour:common:na:INVOICE MISC DEBITS  
+ivc5:i:24hour:common:na:INVOICE MISC DEBITS DESCRIPTION  
+ivcm:i:24hour:common:na:INVOICE MASTER STATIC DETAILS  
+ivth:d:24hour:common:na:INVENTORY_ACCOUNT_RELATIONSHIP_HISTORY  
+ivtm:d:24hour:common:na:INVENTORY_ACCOUNT_RELATIONSHIP_MASTER  
+iwcm:d:normal:common:na:INWARD CHEQUES MASTER FILE  
+#iwcv:d:normal:common:na:INWARD CHEQUES TRANSACTIONS FILE  
+jerr:i:normal:common:na:JOURNAL ERROR LOG FROM SEC. UPDATE  
+jobm:d:24hour:common:na:  
+jr01:i:normal:common:na:JOURNAL 1  
+jr02:i:normal:common:na:JOURNAL 2  
+jr03:i:normal:common:na:JOURNAL 3  
+jr04:i:normal:common:na:JOURNAL 4  
+jr05:i:normal:common:na:JOURNAL 5  
+jr06:i:normal:common:na:JOURNAL 6  
+jr07:i:normal:common:na:JOURNAL 7  
+jr08:i:normal:common:na:JOURNAL 8  
+jrep:d:24hour:common:na:JOBS REPORT GENERATION LOG  
+laim:d:24hour:common:na:LOAN APPLICATION ADDITIONAL INFORMATION MASTER  
+lapm:d:24hour:common:na:  
+latm:d:24hour:common:na:  
+lcdm:d:24hour:common:na:TO STORE FUNDS ACCOUNTS AND UPDATE BALANCES  
+lcim:d:24hour:common:na:LETTER OF COMFORT/SBLC MASTER  
+ldbv:d:normal:common:na:TREASURY - LADDER DAILY BALANCE DETAIL  
+legm:b:normal:common:na:LEGM FR SCORE  
+ldrp:d:normal:common:param:LOANS DISCHARGE REASON PARAMATER FILE  
+legp:d:normal:common:param:LEGAL ENTITY CODE PARAMETER  
+lfcm:d:24hour:common:na:TO STORE FUNDS,FUNDS CODE,DESCRIPTION AND COVERAGE  
+ligp:d:24hour:common:param:TELLER LIMITS BY GROUP  
+lilm:d:24hour:common:na:INSTITUTION LOAN LIMITS  
+limm:i:24hour:common:na:LIMITS MASTER  
+limp:d:normal:common:param:LIMITS PARAMETER FILE  
+lmar:i:24hour:common:na:LIMITS ARREARS (PIBA)  
+lmcr:i:24hour:common:na:LIMITS REPAYMENTS (PIBA)  
+lmir:i:24hour:common:na:LIMITS INVOICE LAYOUT (PIBA)  
+lngm:b:normal:common:param:LANGUAGE CODE MASTER  
+lnut:d:24hour:common:na:LOAN UTILIZATION  
+loap:d:24hour:common:na:DETAILS OF THE INTIAL APPROVAL RULES  
+#loga:d:normal:common:na:CENTRAL SIGNATURE ADD LOG FILE  
+#logc:d:normal:common:na:CENTRAL SIGNATURE ADD LOG FILE  
+#logd:d:normal:common:na:CENTRAL SIGNATURE ADD LOG FILE  
+loge:d:24hour:common:na:LOAN MATRIX LOG  
+logl:d:24hour:common:na:LOAN MAT  
+logt:d:24hour:common:na:LOAN MATRIX LOG  
+lolg:d:24hour:common:na:LOG FILE FOR CHARGES IN APPLICATION MASTER FILE  
+lols:d:24hour:common:na:  
+lome:d:24hour:common:na:DETAILS OF THE INTIAL APPROVAL RULES (IVR)  
+lona:d:24hour:common:na:APPLICATION MASTER FILE  
+lone:d:24hour:common:na:APPLICATION MASTER FILE IVR  
+lonf:d:normal:common:na:CENTRAL LOAN AUTOMATION PROCESS MASTER  
+lonl:d:24hour:common:na:LOAN MATRIX AL TAYSEER  
+lonp:d:normal:common:param:BORROWERS PARAMETER FILE  
+lons:d:24hour:common:na:LOAN MATRIX AL TAYSEER  
+lont:d:24hour:common:na:LOAN MATRIX AL TAYSEER  
+losm:d:24hour:common:na:LOS DATA DUMP TABLE  
+#lota:b:24hour:common:na:LOTA TABLE  
+lsbo:d:24hour:common:na:LOS BROKERAGE ORIGATOR DETAILS  
+lsbp:d:24hour:common:na:LOS BROKER PRODUCT MAPPING  
+lscv:d:24hour:common:na:LOS CODE VALUES  
+#lsdt:d:24hour:common:na:LOS DATE TABLE  
+lslp:d:24hour:common:param:LOS LOAN PARAM  
+ltrm:d:24hour:common:na:LOCAL TAYSEER RESOLD COMMODITY INFORMATION  
+ltum:d:24hour:common:na:LOAN TOP UP MASTER  
+mand:d:24hour:common:na:INDIVIDUAL MANDATES IN DIRECT DEBITS  
+marm:d:24hour:common:na: MARITAL STATUS RESTRICTION TABLE  
+mcrm:d:24hour:common:na:BASE FOREIGN CURRENCY ACCOUNT  
+mdbv:d:normal:common:na:TREASURY - LADDER DAILY BALANCE DETAILS  
+mfam:d:24hour:common:na:MANAGED FUNDS FUNDER MASTER  
+mfer:d:24hour:common:na:MANAGED FUNDS ERROR TABLE  
+mffm:d:24hour:common:na:MANAGED FUNDS AGREEMENT MASTER  
+miaa:d:24hour:common:na:MATURITY INSTRUCTIONS ANNUITY ACCOUNTS  
+micm:i:24hour:common:na:ID CARD MASTER  
+micr:d:24hour:common:na:MICR CLEARING FILE  
+micv:i:24hour:common:na:ID CARD VARIABLE  
+mirt:d:normal:common:param:TREASURY - MONEY MARKET REFERENCE TABLE  
+#misc:c:IOMISC:na:na:  
+#mgst:d:24hour:common:na:  
+mmat:d:normal:common:na:RETAIL MATCHING RECORDS FOR GPG NBD  
+mmbf:c:DBIOMMBF:common:na:TREASURY - SEARCH BLOTTER FILLER  
+mmdb:d:normal:common:na:TREASURY - MONEY MARKET DEALER BLOTTER  
+mmdp:d:normal:common:param:TREASURY - MONEY MARKET DEAL PARAMETERS  
+mmdt:c:DBIOMMDT:common:param:TREASURY - MONEY MARKET DEALER TRAN FILLER  
+mmgl:d:normal:common:param:TREASURY - MONEY MARKET CGL PARAMETERS  
+mmom:d:normal:common:na:TREASURY - MONEY MARKET CONTRACT MASTER  
+mmpm:d:normal:common:param:TREASURY - MONEY MARKET PARAMETERS  
+mmtm:d:normal:common:na:TREASURY - MONEY MARKET TX MASTER  
+mnam:b:normal:common:na:MONTHLY INCOME TABLE  
+mnmp:d:normal:common:param:MNEMONIC PARAMETER FILE  
+mspm:i:normal:common:param:MARKETING PROMOTION PARAMETERS  
+msub:d:24hour:common:na:MANAGED FUND SUBSIDIES  
+mulm:d:24hour:common:na:MULM TABLE  
+mulv:d:24hour:common:na:MULV TABLE  
+naam:d:24hour:common:na:NAAM TABLE  
+nadm:d:24hour:common:na:NAME SEARCH MASTER  
+nagm:d:24hour:common:na:GUARANTOR NAME SEARCH  
+nahm:d:24hour:common:na:HOLDER NAME SEARCH  
+naid:d:normal:common:na:NON ACCOUNT HOLDER ID  
+natm:b:normal:common:na:NATM FOR SCORE  
+ncel:d:normal:common:na:TREASURY - NON CUSTOMER EXPOSURE LIMITS  
+ncem:d:normal:common:na:TREASURY - NON CUSTOMER EXPOSURE MASTER  
+ndnl:d:24hour:common:na:NON DEALING PERSON LIST TO CAPTURE BLACKLIST DATA  
+nftc:d:24hour:common:param:NON FIN PARAMETER MAINTENANCE FOR MISFILE  
+noai:d:normal:common:param:SWIFT - NOSTRO APPLICATION INTERFACE  
+nocb:d:normal:common:na:TREASURY - NOSTRO CLOSE BALANCE  
+nopm:d:normal:common:na:TREASURY - CONTRACT PROJECTED TX MASTER  
+nopv:d:normal:common:na:TREASURY - CONTRACT PROJECTED TRANSACTION DETAILS  
+nost:b:normal:common:param:NOSTRO TABLE  
+note:d:24hour:common:na:MISCELLANEOUS NOTES  
+nrdm:d:24hour:common:na:NON RESIDENT DETAILS MASTER  
+nstr:d:normal:common:param:NOSTRO BY PRODUCT MASTER FILE  
+obbd:d:24hour:common:param:CLEARING BANK-BRANCH  
+obcr:i:normal:common:param:SWIFT - OTHER BANK CURRENCY RELATIONSHIPS  
+occm:d:24hour:common:na:OUTWARD CLEARING DEPOSIT  
+ocid:b:24hour:common:na:INSTRUMENT INFO  
+oclm:d:24hour:common:na:OUTWARD COLLECTION DETAILS  
+ocot:i:24hour:common:na:OVERDRAFT TOTALS FILE  
+ocri:b:24hour:common:na:OUTWRD-CHEQUE RETURN DETAILS  
+odar:d:24hour:common:na:OVERDRAFT AREAS MASTER  
+odat:d:24hour:common:na:  
+odtd:d:24hour:common:na:OVERDRAFT OF TIME DEPOSITS  
+odum:d:24hour:common:na:OVERDRAFT USER MASTER  
+offt:b:24hour:common:na:MORTGAGE OFFSET TABLE  
+ogir:d:24hour:common:na:OUTGOING MESSAGES STATUS FILE  
+oldn:d:24hour:common:na:OLD-NEW NUMBER RELATION  
+olrr:d:normal:common:na:ONLINE REJECT REFERRAL MASTER  
+onvm:d:24hour:common:na:ONVM TABLE  
+orgm:d:24hour:common:na:ORIGINATOR MASTER TABLE  
+ospl:d:24hour:common:na:OUTGOING MESSAGES STATUS FILE  
+ossi:d:normal:common:param:OUR SECURITIES SSI DETAILS  
+othb:b:normal:common:param:OTHER BANK CORRESPONDENT DETAILS  
+#othp:d:normal:common:OTHP NCB TABLE  
+owcm:d:normal:common:na:OUTWARD CHEQUES MASTER FILE  
+#owcv:d:normal:common:na:OUTWARD CHEQUES TRANSACTIONS FILE  
+padj:d:normal:common:na:TREASURY - FOREX MATURED POSITION P&L ADJ.  
+pads:d:24hour:common:na:PAYMENTS AUDIT HISTORY  
+padt:d:24hour:common:na:PAYMENTS AUDIT HISTORY  
+padv:d:normal:common:na:PAYMENT ADVICE FOR GPG  
+palt:d:24hour:common:na:  
+pasm:d:24hour:common:na:This table will store Passport Details  
+paya:i:24hour:common:na:DCS NEGOTIATED PAYMENTS  
+paym:i:normal:common:param:PAYMENT METHOD PARAMETERS  
+pcfc:d:24hour:common:na:PRESHIPMENT CREATION AND DISBURSAL  
+pchq:i:24hour:common:na:PAYMENT CHEQUES  
+pcod:d:normal:common:param:POST CODE MASTER  
+pcre:d:24hour:common:na:PRESHIPMENT REPAYMENT  
+penl:d:normal:common:Withdrawal penalty interest  
+pfcm:d:normal:common:na:PREFERRED FUNDING CURRENCY  
+pinp:d:24hour:common:na:PIN DE CHEQUE PARAMETER TABLE
+pins:d:24hour:common:na:PREMIUM INSURANCE TABLE  
+pint:d:24hour:common:na:LOANS PREPAID INTEREST DETAILS  
+pndf:d:24hour:common:param:PENDING FEES MASTER  
+poih:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+poim:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+pord:d:normal:common:na:TREASURY - PORTFOLIO DEAL MASTER  
+porl:d:normal:common:param:TREASURY - PORTFOLIO LEGS MASTER  
+porm:d:normal:common:na:TREASURY - PORTFOLIO MASTER  
+porp:d:normal:common:param:TREASURY - PORTFOLIO PARAMETERS  
+port:i:normal:common:param:POSTING RESTRICTIONS DESCRIPTIONS  
+posa:d:24hour:common:na:ATM  
+posb:d:24hour:common:na:ATM  
+posc:d:normal:common:na:CCY POS MASTER - CNTL CENTRE LEVEL  
+posd:d:normal:common:na:POSD TABLE  
+posl:d:normal:common:na:CCY POS MASTER - CNTL CENTRE LEVEL  
+posm:d:normal:common:na:TREASURY - CURRENCY POSITION MASTER  
+posq:d:normal:common:na:TREASURY - POSITION TRANFER TO QUARTZ  
+#pqtx:d:normal:common:na:PQTX TABLE  
+prce:d:normal:common:param:TREASURY - SECURITIES PRICE CODES  
+#prdt:d:normal:common:na:STATUTORY REPORTS PRODUCT TYPE  
+pref:b:24hour:common:param:PREFERENTIAL PRICING TEMPLATE TABLE  
+prgm:d:24hour:common:na:PRGM TABLE  
+prjd:d:normal:common:na:PROJECT DATA  
+prof:d:24hour:common:na: PROFESSION RESTRICTION TABLE  
+prom:b:normal:common:na:SPECIAL PROVISIONS MASTER  
+prpd:d:24hour:common:na:PREFERENTIAL PRICING ACCOUNT DETAILS TABLE  
+prpg:d:24hour:common:param:PREFERENTIAL PRICING GROUP TABLE  
+psgm:i:24hour:common:na:PEOPLESOFT G/L - MASTER TABLE FOR GLI  
+psgv:i:24hour:common:na:PEOPLESOFT G/L - DETAIL TABLE FOR GLI  
+pspm:d:24hour:common:na:PRODUCT SWITCH PARAMETER TABLE  
+pssd:d:24hour:common:na:PRODUCT SWITCH SAVED DATA TABLE  
+psso:d:24hour:common:na:LOANS PRODUCT SWITCH SAVED DATA  
+psst:d:24hour:common:na:LOANS PRODUCT SWITCH SET UP  
+ptcp:i:24hour:common:na:PARTICIPATION AGREEMENT MASTER  
+pubf:d:24hour:common:na:LIST OF PUBLICATION FREQUENCIES  
+publ:d:24hour:common:na:LIST OF PUBLICATION HOUSES  
+pubp:d:24hour:common:na:LIST OF PUBLICATION PARAMETERS  
+purb:d:24hour:common:na:CONTROL RECORD FOR PURGED LOANS TXNS  
+#purc:d:normal:common:na:STATUTORY REPORTS PURPOSE CODES  
+purd:d:24hour:common:na:CONTROL RECORD FOR PURGED DEPOSITS TXNS  
+purg:d:24hour:common:na:CONTROL RECORD FOR PURGED GENERAL LEDGER TXNS  
+purp:d:24hour:common:param:PURPOSE CODE  
+pwdm:d:24hour:common:na:CUSTOMER PASSWORD MASTER  
+pycm:d:24hour:common:na:PAYROLL CARD MASTER FILE  
+pyrp:d:24hour:common:param:PAYMENT REASONS  
+pytp:d:24hour:common:param:PAYMENT CODES  
+rbid:d:normal:common:param:RESERVE BANK TO INDUSTRY PARAMETER  
+rcld:d:normal:common:na:RETAIL CALL LADDER  
+rcnm:d:24hour:common:na:RECONCILIATION MASTER TABLE  
+rcry:d:24hour:common:na:SINGLE PAYMENTS SYSTEM RECOVERY FILE  
+rdfa:d:24hour:common:na:REDF ADVANCE TABLE  
+rdfp:d:24hour:common:na:REDF TRANSACTION HISTORY TABLE  
+rdfr:d:24hour:common:na:REDF REPAYMENT TABLE  
+reas:d:24hour:common:na:BLOCKAGE REASON CODE TABLE  
+recm:d:24hour:common:na:RECONCILIATION MASTER  
+refc:d:24hour:common:na:NON-BKI CUSTOMER REF NUM  
+refn:d:24hour:common:param:FORM28 REFERENCE NUMBER  
+relg:d:24hour:common:na:RELATIONSHIP GENERAL MASTER  
+relm:i:24hour:common:na:RELATIONSHIP MASTER  
+relp:b:normal:common:param:RELATIONSHIP PARAMETERS  
+remm:d:24hour:common:na:REMITTANCE MASTER  
+remd:d:24hour:common:na:REMITTANCE DETAILS  
+resm:d:24hour:common:na:RESM TABLE  
+rfld:d:normal:common:na:RETAIL FIXED LADDER  
+rgrp:b:normal:common:param:RISK GRADE PARAMETERS  
+#rksm:b:24hour:common::  
+rlct:b:24hour:common::  
+rmtp:b:normal:common:param:REMITTER TYPES  
+rnum:d:24hour:common:na:ORIGINATOR REFERENCE NUMBER TABLE  
+rpcm:d:24hour:common:na:RUPIAH TRAVELLER CHEQUE MASTER  
+rprt:i:normal:common:param:REPORTING RESTRICTIONS DESCRIPTIONS  
+rrlm:d:24hour:common:na:REMITTANCE RELATIONSHIPS  
+#rsaf:i:24hour:common:na:RUKSHA TABLE  
+rrmh:b:24hour:common:param:REFINANCE RATE HISTORY MASTER  
+rrpm:b:24hour:common:param:REFINANCE RATE PARAMETER MASTER  
+rsdy:d:normal:common:na:RESET DIARY  
+rsqt:d:normal:common:na:RESET QUOTE RATE TABLE  
+rstp:i:normal:common:param:LOAN BOOKING RESTRICTION PARAMS  
+rtas:d:24hour:common:na: RESTRICTION   
+rtpl:d:normal:common:param:TREASURY - EXCHANGE RATE TYPE PARAMETERS  
+rtpm:d:24hour:common:na:  
+rttm:d:24hour:common:param:RATE TERM  
+rvcp:d:24hour:common:param:REVENUE POOL COLLECTION PARAM  
+rvdm:d:24hour:common:na:POOL Parameter MASTER  
+rvdp:d:24hour:common:param:REVENUE POOL DISTRIBUTION PARAM  
+rvdt:d:24hour:common:param:REVENUE POOL DISTRIBUTION TOTALS  
+rvpp:d:24hour:common:param:REVENUE POOL PARAM  
+rvpt:d:24hour:common:param:REVENUE POOL TOTALS  
+sacn:d:24hour:common:na:SHORT ACCT NO TABLE  
+safb:i:24hour:common:na:  
+safh:d:normal:night:na:OUTWARD STORE AND FORWARD FILE  
+safo:d:normal:night:na:STORE AND FORWARD FILE HISTORY FILE  
+safu:d:normal:common:na:BANCSLINK TO POSTILION  
+salu:b:normal:common:param:SALUTATION DESCRIPTIONS  
+sbih:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+sbim:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+scab:d:normal:common:param:SECURITY ACCOUNTING BASIS  
+scbf:c:DBIOSCBF:common:na:SC SEARCH BLOTTER FILTER  
+scbp:d:normal:common:na:SECURITY BOOK POSITION TABLE  
+scbv:d:normal:common:na:SECURITY LADDER DAILY BALANCE  
+scch:d:normal:common:param:SAFE CUSTODIAN TABLE  
+sccm:d:normal:common:na:SAFE CUSTODIAN OUTSTANDING POSITION  
+scct:d:normal:common:na:SAFE CUSTODIAN TOTAL POSITION  
+sccv:d:normal:common:na:SAFE CUSTODIAN MOVEMENTS  
+scdb:d:normal:common:na:SC DEALER BLOTTER  
+scde:d:24hour:common:param:LANGUAGE CODE DESCRIPTIONS  
+scdf:d:normal:common:na:SECURITIES DEFINITION MASTER  
+scdl:d:normal:common:na:SCHEDULE MASTER TABLE  
+scdp:d:normal:common:param:NEW SECURITY DEAL TYPE PARAMETER  
+scdt:c:DBIOSCDT:common:na:SECURITY SEARCH DLR TRAN FILLER  
+scfm:d:normal:common:na:SECURITY BOOK FORWARD MOVEMENT  
+scgl:d:normal:common:param:SC CORPORATE GL DRIVERS  
+scha:d:normal:common:  
+schf:d:normal:common:  
+schi:d:24hour:common:na:SCHEDULES - INITIATORS MASTER FILE  
+schm:d:24hour:common:na:SCHEDULES - INITIATORS MASTER FILE  
+schp:d:24hour:common:param:SCHEDULE PARAMETERS  
+schv:d:24hour:common:param:SCHEDULES - INITIATORS MASTER FILE  
+scis:d:normal:common:param:SECURITY ISSUE MASTER  
+scld:d:normal:common:na:SECURITY LADDER  
+scls:d:normal:common:na:TREASURY - SINGLE CURRENCY LADDER  
+scmc:d:normal:common:na:SECURITY MATCHING DEALS  
+scnt:d:normal:common:na:CONTROL CENTRE SECURITY TABLE  
+scom:d:normal:common:na:SECURITY CONTRACT MASTER  
+scos:d:normal:common:na:SECURITY PRIME OUTSTANDING DEAL  
+scpc:d:normal:common:na:SECURITY PROJECTION BY LOCATION  
+scpd:d:normal:common:param:SECURITY PROJECTION BY DEAL  
+scpm:d:normal:common:param:SC TRANSACTION MASTER  
+scpn:d:normal:common:na:SECURITY POSITION RECORD  
+scpp:d:normal:common:na:SECURITY POSITION BY LOCATION  
+scpr:d:normal:common:param:SECURITY PRICE  
+scpt:d:normal:common:na:SECURITY PRICE TABLE  
+scsc:d:normal:common:na:SECURITY SINGLE CURRENCY LADDER SUMMARY  
+scsp:d:normal:common:na:SECURITY BACKGROUND QUEUE  
+sctf:d:normal:common:na:SECURITIES DEFINITION  
+sctl:d:normal:common:na:SCHEDULE TRANSACTION MASTER  
+sctm:d:normal:common:na:SECURITY TRANSACTION MASTER  
+sctp:d:normal:common:na:SECURITY ISSUE TRANSACTION HISTORY  
+sdam:b:24hour:common:na:SAFE DEPOSIT APPL MASTER  
+sdav:b:24hour:common:na:SAFE DEPOSIT  
+sdbv:d:normal:common:na:TREASURY _ SINGLE CURRENCY DAILY BALANCE DETAILS  
+sdcm:b:24hour:common:na:SAFE DEPOSIT CABINET MASTER  
+sdcp:b:24hour:common:param:SAFE DEPOSIT CABINET PARAM  
+sdcv:b:24hour:common:na:SAFE DEPOSIT CABINET VARIABLE  
+sddb:b:24hour:common:na:SAFE DEPOSIT DATA  
+sdep:b:24hour:common:na:EURO CONVERSION TABLES  
+sdfv:b:24hour:common:na:SAFE DEPOSIT FUND VARIABLE  
+sdip:b:24hour:common:param:SAFE DEPOSIT PARAM  
+sdlm:b:24hour:common:na:SAFE DEPOSIT LOCKER MASTER  
+sdlv:b:24hour:common:na:SAFE DEPOSIT LOCKER VARIABLE  
+sdnm:b:24hour:common:na:SAFE DEPOSIT NO MASTER  
+sdnv:b:24hour:common:na:SAFE DEPOSIT NO VARIABLE  
+sdsp:b:24hour:common:param:SAFE DEPOSIT SYS PARAM  
+sdva:b:24hour:common:param:SAFE DEPOSIT ACCOUNTS PROMPT  
+sdvc:b:24hour:common:na:SAFE DEPOSIT VAULT CONTRACT  
+sdvh:b:24hour:common:na:SAFE DEPOSIT VAR  
+sdvm:b:24hour:common:na:SAFE DEPOSIT VAULT MASTER  
+sdvp:b:24hour:common:param:SAFE DEPOSIT VARIABLE PARAM  
+sdvv:b:24hour:common:na:SAFE DEPOSIT VARIABLE  
+seca:d:normal:common:na:  
+secf:d:normal:common:na:CORRESPONDENT BANK FILE  
+secg:d:normal:common:na:  
+sech:d:normal:common:na:  
+secl:d:normal:common:na:CENTRAL SECURITY MASTER FILE  
+secm:d:normal:common:na:CENTRAL SECURITY MASTER FILE  
+secp:d:normal:common:param:SECURITY CODES PARAMETERS  
+sect:d:normal:common:na:TREASURY BANK SECTOR GROUP  
+seds:d:normal:common:na:SECURITIES SETTLEMENT DETAILS MASTER  
+sedt:d:normal:common:na:TREASURY - SETTLEMENT DETAILS MASTER  
+segc:d:24hour:common:na:SEGC TABLE  
+segm:d:24hour:common:na:SEGMENT MASTER TABLE  
+segr:d:24hour:common:na: SEGMENT RESTRICTION TABLE  
+setm:i:24hour:common:na:SETTLEMENT INSTRUCTIONS  
+sfld:d:24hour:common:param:SINGLE PAYMENTS SYSTEM  
+sfum:d:24hour:common:param:SOURCE OF FUNDS MASTER TABLE  
+sgmt:d:24hour:common:na:SEGMENT CODE TABLE  
+shpd:d:24hour:common:na:DENOMINATION DETAILS FOR SHIPMENTS  
+shpf:d:24hour:common:na:FOREIEN CURRENCY SHIPMENT DETAILS  
+shpi:d:24hour:common:na:VALUABLE SHIPMENT DETAILS  
+shpl:d:24hour:common:na:LOCAL CURRENCY SHIPMENT DETAILS  
+shrc:d:24hour:common:na:COLLECTION DISTRIBUTION COMPANY RECORD LAYOUT  
+shrm:d:24hour:common:na:COLLECTION DISTRIBUTION SHAREHOLDER RECORD LAYOUT  
+shrs:d:24hour:common:na:COLLECTION DISTRIBUTION OF STOP RECORD LAYOUT  
+shrv:d:24hour:common:na:SHARE INSTALLMENT COLLECTION RECORD LAYOUT  
+sigc:d:24hour:common:na:SIGNATURE COPY TABLE  
+sigd:d:24hour:common:na:ACT AND CUST SIGNATORY RELATION  
+sigh:d:24hour:common:na:SIGNATURE HISTORY TABLE  
+sigl:d:24hour:common:na:SIGNATURE LIST TABLE  
+sigm:d:normal:common:na:CENTRAL SIGNATURE MASTER  
+sign:d:24hour:common:na:SIGNATURE DETAILS TABLE  
+lsec:d:24hour:common:na:SECURITY LOGS TABLE  
+sigp:d:24hour:common:na:SIGNATURE PARAMETER TABLE  
+sigt:d:24hour:common:na:SIGNATURE LIST TABLE (FOR TELLERS)  
+sigs:i:24hour:common:na:SIGNATURES  
+sinm:d:24hour:common:na:GOSI CHEQUE VALIDATION  
+slpa:d:normal:common:na:STOP LOSS/TAKE PROFIT LIMITS AUDIT TABLE  
+slpm:d:24hour:common:na:SEQUENCE NUMBER GENERATOR  
+slun:d:24hour:common:na:SAMA LIST OF UNAUTHORIZED NAMES  
+smfm:d:24hour:common:na:TEMPORARY TABLES FOR SAMA STOP  
+smfv:d:24hour:common:na:TEMPORARY TABLES FOR SAMA STOP  
+smih:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+smim:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+smom:d:24hour:common:na:SPECIAL MONEY ORDERS FILE  
+smsm:d:24hour:common:na:SMS MESSAGE  
+snad:d:24hour:common:na:TABLE_FOR_SANAD_INSURANCE  
+snum:d:24hour:common:param:RUNNING SERIAL NUMBER  
+snvp:d:24hour:common:param:SERIAL NO. VALIDATION PARAM  
+soex:d:24hour:common:na:SWIFT - EXTRACT  
+sord:d:24hour:common:na:STANDING ORDERS MASTER  
+sorh:d:24hour:common:na:STANDING ORDERS HOLD  
+spih:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+spim:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+spsd:d:24hour:common:na:SPY REPAIRED AND POST-FORCED MASTER FILE  
+spsi:d:24hour:common:na:INWARD SECONDARY MASTER FILE  
+spso:d:24hour:common:na:SPY OUTWARD STORE AND FORWARD MASTER FILE  
+spsy:d:24hour:common:na:MESSAGE DATA FILE  
+spxv:d:24hour:common:na:SECURITY PROJECTED TX DETAILS  
+spyd:d:24hour:common:na:SPY REPAIRED AND POST-FORCED MASTER FILE  
+spyi:d:24hour:common:na:OUTWARD STORE AND FORWARD MASTER FILE  
+spyo:d:24hour:common:na:OUTWARD STORE AND FORWARD MASTER FILE  
+spyp:d:24hour:common:param:SINGLE PAYMENTS SYSTEM PARAMETER FILE  
+spyv:d:24hour:common:param:SINGLE PAYMENTS SYSTEM VALIDATIONS PARAMS  
+spyy:d:24hour:common:na:MESSAGE DATA FILE  
+sqno:d:24hour:common:na:GENERATION OF SEQ. NO  
+srep:d:24hour:common:na:STATEMENT REPINT REQUESTS  
+ssaf:b:24hour:common:na:SWIFT STORE & FORWARD  
+ssgc:d:24hour:common:na:SSGC TABLE  
+sstm:d:24hour:common:na:SUPER SAVER TERM MATURE MASTER  
+stat:b:normal:common:param:STATE PARAMETER TABLE  
+stal:b:24hour:common:param:STAL PARAMETER  
+stbk:d:normal:common:param:SUB-TYPE / BOOK RELATIONSHIP TABLE  
+stmd:d:24hour:common:na:DOCUMENT DETAILS TABLE  
+stmm:b:24hour:common:na:ADDITIONAL STATEMENT DETAILS MASTER FILE  
+stmg:d:24hour:common:na:STATEMENT HEADER DETAILS  
+stmr:b:24hour:common:na:RECORD OF DEPOSIT ACCOUNT STATEMENTS  
+stmt:d:24hour:common:param:STATEMENT DETAILS MASTER FILE  
+stmv:d:24hour:common:na:STATEMENT VARIABLE TABLE  
+stoc:d:24hour:common:na:STOCK HOLDERS DETAILS  
+suke:d:24hour:common:na:SUK SYSTEM HOLDS  
+sukm:d:24hour:common:na:SUK SYSTEM SCHEDULE HEADER  
+sukv:d:24hour:common:na:SUK SYSTEM PAYMENT  
+susp:b:normal:common:param:SUSPENSE ACCOUNT LOOKUP TABLE  
+sver:d:normal:common:na:TREASURY - SWIFT VERIFICATION QUEUE  
+swad:b:normal:common:param:SWIFT - ADDRESS MASTER  
+swf2:d:24hour:common:na:SWIFT  
+swif:i:24hour:common:na:SWIFT - MASTER  
+swrc:d:24hour:common:na:SWRC TABLE  
+#sy3914:c:SY3914:na:na:  
+sysc:d:normal:night:na:CONTEXT BLOCK FILE  
+tacl:i:normal:common:param:TRACKING ACTION LIST PARAMS  
+tact:i:normal:common:param:TKG ACTION PARAMS  
+taka:d:24hour:common:na:APPLICATION CONTROL TABLE  
+takm:d:24hour:common:na:TAKAFUL MASTER TABLE  
+takv:d:24hour:common:na:TAKAFUL PAYMENT TABLE  
+taxo:d:24hour:common:param:TAX OFFICE PARAMETER TABLE  
+tbcp:d:normal:common:na:TREASURY - TIME BAND CURRENCY PAIR  
+tbdt:d:normal:common:na:TREASURY - TIME BAND DAILY TABLE  
+tbgl:d:24hour:common:na:BGL ACCOUNT NUMBERS MASTER FILE  
+tbnd:d:normal:common:param:TREASURY - TIME BAND PARAMETERS  
+tbud:i:normal:common:param:TKG BUDGETS  
+tchm:i:24hour:common:na:TERM CHEQUES MASTER  
+tchp:d:24hour:common:param:CHAMBER OF COMMERCE CODE DETAILS  
+tchq:b:24hour:common::  
+tcih:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+tcim:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+tclp:d:normal:common:param:CLAUSE DESC ENQUIRY  
+tcon:i:normal:common:param:TKG SPECIAL CONDITIONS  
+tcor:d:24hour:common:na:TRADE FINANCE GENERAL CORRESPONDENCE  
+tcou:d:24hour:common:na:COUNTER PARTY SEARCH  
+tcov:i:normal:common:param:TKG SPECIAL CONDITIONS VERSIONS  
+tcpm:i:24hour:common:na:TERM CHEQUES PRINT MASTER  
+tdef:i:normal:common:param:TKG DEFAULT APPROVAL DELEGATIONS  
+tdoc:i:24hour:common:na:TKG DOCUMENTS MASTER  
+tdov:i:24hour:common:na:TKG DOCUMENTS VARIABLE  
+tdry:d:normal:common:na:TREASURY - DIARY TABLE  
+telh:d:normal:common:param:TELLER PARAMETERS  
+telm:b:normal:common:param:TELLER PARAMETERS  
+telu:d:24hour:common:param:USER TYPE MAINTAINANCE  
+telr:d:24hour:common:na:TELLER ROLE DESCRIPTION  
+tf01:c:DBIOTF01:day:na:LINK_IMAGE_TABLE  
+tf02:c:DBIOTF02:day:na:LINK_IMAGE_TABLE  
+tf03:c:DBIOTF03:day:na:LINK_IMAGE_TABLE  
+tf04:c:DBIOTF04:day:na:LINK_IMAGE_TABLE  
+tf05:c:DBIOTF05:day:na:LINK_IMAGE_TABLE  
+tf06:c:DBIOTF06:day:na:LINK_IMAGE_TABLE  
+tf07:c:DBIOTF07:day:na:LINK_IMAGE_TABLE  
+tf08:c:DBIOTF08:day:na:LINK_IMAGE_TABLE  
+tf09:c:DBIOTF09:day:na:LINK_IMAGE_TABLE  
+tf10:c:DBIOTF10:day:na:LINK_IMAGE_TABLE  
+tf11:c:DBIOTF11:day:na:LINK_IMAGE_TABLE  
+tf12:c:DBIOTF12:day:na:LINK_IMAGE_TABLE  
+tf13:c:DBIOTF13:day:na:LINK_IMAGE_TABLE  
+tf14:c:DBIOTF14:day:na:LINK_IMAGE_TABLE  
+tf15:c:DBIOTF15:day:na:LINK_IMAGE_TABLE  
+tf16:c:DBIOTF16:day:na:LINK_IMAGE_TABLE  
+tf17:c:DBIOTF17:day:na:LINK_IMAGE_TABLE  
+tf18:c:DBIOTF18:day:na:LINK_IMAGE_TABLE  
+tf19:c:DBIOTF19:day:na:LINK_IMAGE_TABLE  
+tf20:c:DBIOTF20:day:na:LINK_IMAGE_TABLE  
+tf21:c:DBIOTF21:day:na:LINK_IMAGE_TABLE  
+tf22:c:DBIOTF22:day:na:LINK_IMAGE_TABLE  
+tf23:c:DBIOTF23:day:na:LINK_IMAGE_TABLE  
+tf24:c:DBIOTF24:day:na:LINK_IMAGE_TABLE  
+tf25:c:DBIOTF25:day:na:LINK_IMAGE_TABLE  
+tf26:c:DBIOTF26:day:na:LINK_IMAGE_TABLE  
+tf27:c:DBIOTF27:day:na:LINK_IMAGE_TABLE  
+tf28:c:DBIOTF28:day:na:LINK_IMAGE_TABLE  
+tf29:c:DBIOTF29:day:na:LINK_IMAGE_TABLE  
+tf30:c:DBIOTF30:day:na:LINK_IMAGE_TABLE  
+tf31:c:DBIOTF31:day:na:LINK_IMAGE_TABLE  
+tf32:c:DBIOTF32:day:na:LINK_IMAGE_TABLE  
+tf33:c:DBIOTF33:day:na:LINK_IMAGE_TABLE  
+tf34:c:DBIOTF34:day:na:LINK_IMAGE_TABLE  
+tf35:c:DBIOTF35:day:na:LINK_IMAGE_TABLE  
+tf36:c:DBIOTF36:day:na:LINK_IMAGE_TABLE  
+tf37:c:DBIOTF37:day:na:LINK_IMAGE_TABLE  
+tf38:c:DBIOTF38:day:na:LINK_IMAGE_TABLE  
+tf39:c:DBIOTF39:day:na:LINK_IMAGE_TABLE  
+tf40:c:DBIOTF40:day:na:LINK_IMAGE_TABLE  
+tf41:c:DBIOTF41:day:na:LINK_IMAGE_TABLE  
+tf42:c:DBIOTF42:day:na:LINK_IMAGE_TABLE  
+tf43:c:DBIOTF43:day:na:LINK_IMAGE_TABLE  
+tf44:c:DBIOTF44:day:na:LINK_IMAGE_TABLE  
+tf45:c:DBIOTF45:day:na:LINK_IMAGE_TABLE  
+tf46:c:DBIOTF46:day:na:LINK_IMAGE_TABLE  
+tf47:c:DBIOTF47:day:na:LINK_IMAGE_TABLE  
+tf48:c:DBIOTF48:day:na:LINK_IMAGE_TABLE  
+tf49:c:DBIOTF49:day:na:LINK_IMAGE_TABLE  
+tf50:c:DBIOTF50:day:na:LINK_IMAGE_TABLE  
+tf51:c:DBIOTF51:day:na:LINK_IMAGE_TABLE  
+tf52:c:DBIOTF52:day:na:LINK_IMAGE_TABLE  
+tf53:c:DBIOTF53:day:na:LINK_IMAGE_TABLE  
+tf54:c:DBIOTF54:day:na:LINK_IMAGE_TABLE  
+tf55:c:DBIOTF55:day:na:LINK_IMAGE_TABLE  
+tf56:c:DBIOTF56:day:na:LINK_IMAGE_TABLE  
+tf57:c:DBIOTF57:day:na:LINK_IMAGE_TABLE  
+tf58:c:DBIOTF58:day:na:LINK_IMAGE_TABLE  
+tf59:c:DBIOTF59:day:na:LINK_IMAGE_TABLE  
+tf60:c:DBIOTF60:day:na:LINK_IMAGE_TABLE  
+tf61:c:DBIOTF61:day:na:LINK_IMAGE_TABLE  
+tf62:c:DBIOTF62:day:na:LINK_IMAGE_TABLE  
+tf63:c:DBIOTF63:day:na:LINK_IMAGE_TABLE  
+tf64:c:DBIOTF64:day:na:LINK_IMAGE_TABLE  
+tf65:c:DBIOTF65:day:na:LINK_IMAGE_TABLE  
+tf66:c:DBIOTF66:day:na:LINK_IMAGE_TABLE  
+tf67:c:DBIOTF67:day:na:LINK_IMAGE_TABLE  
+tf68:c:DBIOTF68:day:na:LINK_IMAGE_TABLE  
+tf69:c:DBIOTF69:day:na:LINK_IMAGE_TABLE  
+tf70:c:DBIOTF70:day:na:LINK_IMAGE_TABLE  
+tf71:c:DBIOTF71:day:na:LINK_IMAGE_TABLE  
+tf72:c:DBIOTF72:day:na:LINK_IMAGE_TABLE  
+tf73:c:DBIOTF73:day:na:LINK_IMAGE_TABLE  
+tf74:c:DBIOTF74:day:na:LINK_IMAGE_TABLE  
+tf75:c:DBIOTF75:day:na:LINK_IMAGE_TABLE  
+tf76:c:DBIOTF76:day:na:LINK_IMAGE_TABLE  
+tf77:c:DBIOTF77:day:na:LINK_IMAGE_TABLE  
+tf78:c:DBIOTF78:day:na:LINK_IMAGE_TABLE  
+tf79:c:DBIOTF79:day:na:LINK_IMAGE_TABLE  
+tf80:c:DBIOTF80:day:na:LINK_IMAGE_TABLE  
+tf81:c:DBIOTF81:day:na:LINK_IMAGE_TABLE  
+tf82:c:DBIOTF82:day:na:LINK_IMAGE_TABLE  
+tf83:c:DBIOTF83:day:na:LINK_IMAGE_TABLE  
+tf84:c:DBIOTF84:day:na:LINK_IMAGE_TABLE  
+tf85:c:DBIOTF85:day:na:LINK_IMAGE_TABLE  
+tf86:c:DBIOTF86:day:na:LINK_IMAGE_TABLE  
+tf87:c:DBIOTF87:day:na:LINK_IMAGE_TABLE  
+tf88:c:DBIOTF88:day:na:LINK_IMAGE_TABLE  
+tf89:c:DBIOTF89:day:na:LINK_IMAGE_TABLE  
+tf90:c:DBIOTF90:day:na:LINK_IMAGE_TABLE  
+tf91:c:DBIOTF91:day:na:LINK_IMAGE_TABLE  
+tf92:c:DBIOTF92:day:na:LINK_IMAGE_TABLE  
+tf93:c:DBIOTF93:day:na:LINK_IMAGE_TABLE  
+tf94:c:DBIOTF94:day:na:LINK_IMAGE_TABLE  
+tf95:c:DBIOTF95:day:na:LINK_IMAGE_TABLE  
+tf96:c:DBIOTF96:day:na:LINK_IMAGE_TABLE  
+tf97:c:DBIOTF97:day:na:LINK_IMAGE_TABLE  
+tf98:c:DBIOTF98:day:na:LINK_IMAGE_TABLE  
+tf99:c:DBIOTF99:day:na:LINK_IMAGE_TABLE  
+tfae:b:normal:common:param:ACCOUNTING ENTRY ENQUIRY  
+tfaq:b:normal:common:param:AUTHORIZATION QUEUE ENQUIRY  
+tfcs:d:24hour:common:na:TRICKLE FEED CS1 & CS2 HDR & TLR  
+tffm:d:24hour:common:na:TRICKLE_FEED_FILE_MASTER  
+tfj1:c:DBIOTFJ1:day:na:TRICKLE FEED JOURNAL 1  
+tfj2:c:DBIOTFJ2:day:na:TRICKLE FEED JOURNAL 2  
+tfj3:c:DBIOTFJ3:day:na:TRICKLE FEED JOURNAL 3  
+tfj4:c:DBIOTFJ4:day:na:TRICKLE FEED JOURNAL 4  
+tfj5:c:DBIOTFJ5:day:na:TRICKLE FEED JOURNAL 5  
+tfj6:c:DBIOTFJ6:day:na:TRICKLE FEED JOURNAL 6  
+tfj7:c:DBIOTFJ7:day:na:TRICKLE FEED JOURNAL 7  
+tfj8:c:DBIOTFJ8:day:na:TRICKLE FEED JOURNAL 8  
+tfnm:i:24hour:common:na:TAX FILE NUMBER RELATIONSHIPS  
+tfrm:d:24hour:common:na:TRICKLE_FEED_REPLICA_MASTER  
+tfx1:c:DBIOTFX1:day:na:LINK IMAGE TABLE  
+tfx2:c:DBIOTFX2:day:na:LINK IMAGE TABLE  
+tfx3:c:DBIOTFX3:day:na:LINK IMAGE TABLE  
+tfx4:c:DBIOTFX4:day:na:LINK IMAGE TABLE  
+tfx5:c:DBIOTFX5:day:na:LINK IMAGE TABLE  
+tfx6:c:DBIOTFX6:day:na:LINK IMAGE TABLE  
+tfx7:c:DBIOTFX7:day:na:LINK IMAGE TABLE  
+tfx8:c:DBIOTFX8:day:na:LINK IMAGE TABLE  
+tgen:i:normal:common:param:TKG REPORT MASTER  
+tgev:i:24hour:common:na:TKG REPORT VARIABLE  
+tgop:d:24hour:common:param:GOODS CODE DETAILS  
+tier:b:normal:common:param:TIERED RATES MASTER  
+tinc:d:24hour:common:na:INSURANCE COMPANY SEARCH  
+tinp:d:24hour:common:param:INCOTERM CODE DETAILS  
+tins:d:24hour:common:param:TRADE FINANCE INSTITUTION PARAMETERS  
+tisd:d:24hour:common:na:TAX INSURANCE SI DETAILS TABLE  
+tlnk:d:24hour:common:na:TLNK TABLE  
+tlog:d:24hour:common:na:TXN LOG TABLE FOR DEBITED ACCOUNT 
+tmap:d:24hour:common:param:TRANSACTION CODE MAPPING  
+tmlm:i:24hour:common:na:TERMS MATURITY LETTERS  
+tmpc:d:24hour:common:na:TEMPLATE REFERENCE  
+tmpd:d:24hour:common:na:TEMPLATE DETAILS  
+tmpm:d:24hour:common:na:TEMPLATE MASTER  
+tmpt:d:24hour:common:na:TEMPLATE PAYMENTS  
+tnam:i:normal:common:param:TRACKING NAMES & ADDRESSES (SOLIC, ETC)  
+tnsa:d:normal:common:na:TNSA TABLE FOR TRANSFER LIMIT ACTIVATION  
+tnum:d:normal:common:param:TREASURY - NEXT AVAILABLE NUMBER  
+tpld:b:normal:common:param:FACILITY TEMPLATE LEVEL DETAILS  
+tple:i:normal:common:param:FACILITY TEMPLATE BREAKDOWN CODE  
+tpll:b:normal:common:param:FACILITY TEMPLATE LEVELS MASTER  
+tplm:b:normal:common:param:FACILITY TEMPLATE MASTER  
+tpop:d:24hour:common:param:PORT CODES MASTER FILE  
+tppr:b:normal:common:param:FACILITY TEMPLATE PRODUCT CODES  
+tprp:d:24hour:common:param:PRODUCT PARAMETER  
+tpsp:b:normal:common:param:FACILITY TEMPLATE SUB-PRODUCTS  
+tpsy:i:normal:common:param:FACILITY TEMPLATE SYSTEM CODES  
+tptt:d:24hour:common:na:TPTT TABLE  
+tpty:i:normal:common:param:THIRD PARTY TABLE  
+tpxm:d:normal:common:na:SECURITIES TPXM  
+trdc:d:normal:common:na:TREASURY DIRECT DEBIT/CREDIT QUEUE  
+trlp:d:normal:common:param:  
+trmc:d:normal:common:na:TERM CONFIG TABLE  
+trpl:d:normal:common:param:FX DAILY REVAL P/L ENTRIES  
+trpm:d:normal:common:param:TREASURY PARAMETER MASTER  
+trsj:d:24hour:common:na:  
+trso:d:normal:common:param:  
+trsp:d:normal:common:param:TREASURY - BACKGROUND QUEUE  
+tsca:d:24hour:common:na:TSCA TABLE  
+tscc:d:24hour:common:na:TSCC TABLE  
+tscd:d:24hour:common:na:TSCD TABLE  
+tsce:d:24hour:common:na:TSCE TABLE  
+tsch:d:24hour:common:na:TSCH TABLE  
+tscm:d:24hour:common:na:TSCM TABLE  
+tscn:d:24hour:common:na:TSCN TABLE  
+tscr:d:24hour:common:na:TSCR TABLE  
+tscs:d:24hour:common:na:TSCS TABLE  
+tsct:d:24hour:common:na:TSCT TABLE  
+tscw:d:24hour:common:na:TSCW TABLE  
+tsta:i:24hour:common:na:TKG ACCOUNT HISTORY  
+tstl:d:24hour:common:na:TSTL TABLE  
+tstm:d:24hour:common:na:TSTM TABLE  
+#tstt:d:24hour:common:na:TSTT TABLE  
+tstw:d:24hour:common:na:TSTW TABLE  
+ttel:i:normal:common:param:TKG TELLER NAME, AUTHORITY  
+ttem:i:normal:common:param:TKG TELLER APPROVAL DELEGATIONS  
+ttim:d:normal:common:na:  
+ttmp:d:24hour:common:na:VPIS_TEMP_TABLE  
+txid:d:normal:common:na:NON ACCT HOLDER ID TRANSACTION FILE  
+txop:d:normal:common:param:ONLINE TEXT MASTER  
+txtm:b:normal:common:param:TEXT MASTER  
+uchq:b:24hour:common:na:UNCLEARED CHEQUES/DEFER INTEREST DETAILS  
+udcm:d:normal:common:param:USER DEFINED CODES MASTER  
+uncm:i:24hour:common:na:UNCLEARED CHEQUE MASTER  
+uncv:i:24hour:common:na:UNCLEARED CHEQUES VARIABLE  
+urrn:d:24hour:night:na:ATM  
+usrp:d:normal:common:param:USERCODES PARAMETER FILE  
+#ut9006:c:UT9006:na:na:  
+util:d:24hour:common:na:LINKS CUSTOMER & ACCOUNT TO REFERENCE CODE  
+utin:d:24hour:common:na:UTIN FR PAYMNTS  
+utis:d:24hour:common:param:PAYMENT NUMBER ALLOCATION MASTER FILE  
+utlh:d:24hour:common:na:UTLH TABLE  
+utlp:d:24hour:common:na:UTLP TABLE  
+uuid:d:24hour:common:na:UNIVERSAL UNIQUE IDENTIFIER  
+uvpd:d:24hour:common:na:UNUSABLE_VALUABLE_PAPER_DETAILS  
+vaum:d:24hour:common:na:EOD BALANCES OF VAULT ACCOUNTS TABLE  
+vaut:b:24hour:common:na:VISA AUTHORIZATION MASTER  
+vbcc:d:24hour:common:na:VALUABLE PAPER BONDS/CDS CUSTOMER FILE  
+vbom:d:24hour:common:na:VALUABLE PAPER BONDS MASTER FILE  
+vcdm:d:24hour:common:na:CERTIFICATE OF DEPOSITS MASTER FILE  
+vcom:d:24hour:common:na:VALUABLE PAPER BONDS MASTER FILE  
+vcot:i:24hour:common:na:VISA STATISTICAL TOTALS  
+vend:d:24hour:common:na:CHEQUE PRINTING VENDORS DETAILS  
+vlmt:d:24hour:common:na:VIRTUAL LIMIT DETAILS  
+venp:d:24hour:common:param:VENDOR PARAMETER  
+vepm:d:24hour:common:na:EXECUTIVE PAPER MASTER FILE  
+vfcp:d:24hour:common:param:VALUABLE PAPER FORGED ITEMS FILE  
+vgcm:d:24hour:common:param:GOLD CHEQUES MASTER FILE  
+vgum:d:24hour:common:na:GUARANTEES MASTER FILE  
+vicm:d:24hour:common:param:IRAN CHEQUES MASTER FILE  
+vmes:d:24hour:common:na:VMESNIK INTERFACE  
+vost:i:normal:common:param:VOSTRO TABLE  
+vpih:d:24hour:common:na:VALUABLE PAPER INVENTORY HISTORY MASTER FILE  
+vpip:d:24hour:common:param:VALUABLE_PAPER_INVENTORY_TABLE  
+vplm:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+vpnm:d:24hour:common:na:PROMISSORY NOTES MASTER FILE  
+vpom:d:24hour:common:na:VALUABLE PAPER ORDER MASTER  
+vprh:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+vprt:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+vpsm:d:24hour:common:na:VALUABLE PAPER STOCK LEVEL MASTER  
+vptm:d:24hour:common:na:VALUABLE PAPER TELLER STOCK MASTER  
+vpts:d:24hour:common:na:VALUABLE PAPER TELLER STOCK MASTER FILE  
+vtdm:d:24hour:common:na:TERM DEPOSIT RECEIPTS MASTER FILE  
+vtsm:d:24hour:common:na:TAX STAMPS MASTER FILE  
+wdte:d:normal:common:na:WDTE TABLE  
+whtx:d:24hour:common:na:CUSTOMER TAX TABLE  
+wkih:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+wkim:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+wkrf:d:24hour:common:na:WELCOME_KIT_REFERENCE_TABLE  
+wkrh:d:24hour:common:na:WELCOME_KIT_HISTORY_TABLE  
+wkrt:d:24hour:common:na:WELCOME_KIT_RANGE_TABLE  
+wkth:d:24hour:common:na:WELCOMEKIT_THRESHOLD_TABLE  
+wsot:d:normal:common:na:WSOT TABLE  
+xref:b:24hour:common:na:WAS/IS LOOKUP TABLE  
+ipod:b:24hour:common:na:IPO TABLE  
+ipof:b:24hour:common:na:IPO TABLE  
+#ipol:c:24hour:common:na:IPO TABLE  
+#ipom:d:24hour:common:na:IPO TABLE  
+#ipos:d:24hour:common:na:IPO TABLE  
+#ipov:d:24hour:common:na:IPO MASTER LOG  
+glpd:d:24hour:common:na:GLPD TABLE             
+cbpr:d:24hour:common:na:CBPR TABLE             
+cccb:d:24hour:common:na:CCCB TABLE FOR PDC  
+pdcm:d:24hour:common:na:PDC MASTER TABLE   
+polm:d:24hour:common:na:POOL MASTER DETAILS  
+polp:d:24hour:common:na:POOL PRODUCTS  
+polc:d:24hour:common:na:POOL CRITERIA DETAILS  
+pold:d:24hour:common:na:POOL ENQUIRY REPORTS  
+tebr:d:24hour:common:na:TELLER AND BRANCH ACCOUNT DETAILS  
+mmit:d:24hour:common:na:MIAMI TRANSACTIONS DETAILS  
+mmcq:d:24hour:common:na:MIAMI CHEQUE PAYMENT DETAILS  
+ocrs:d:24hour:common:na:RETURN CHEQUE STATUS  
+rchq:d:24hour:common:na:RETURN CHEQUE DETAILS  
+incl:d:24hour:common:na:INWARD CLEARING CHEQUE DETAILS  
+ocld:d:24hour:common:na:CLEARING BATCH DETAILS  
+txca:d:24hour:common:na:CUSTOM AGENT DETAILS  
+flta:d:24hour:common:na:FLOAT AGREEMENT DETAILS  
+deba:d:24hour:common:na:DEBIT AUTORIZATION DETAILS  
+oclt:d:24hour:common:na:BATCH DETAILS UPDATION  
+ocls:d:24hour:common:na:CLEARING LAST BATCH USED DETAILS  
+clrg:d:24hour:common:param:CLEARING DAYS PARAMETERS  
+sscl:d:24hour:common:param:SEGMENT-SUBSEGMENT CLEARING DETAILS  
+grsc:d:24hour:common:na:SECURITY GROUP CODE PARAMETER  
+casc:d:24hour:common:na:SECURED CHEQUE PROCESSING  
+culc:d:24hour:common:na:CURRENCY LIMIT DETAILS  
+cuxc:d:24hour:common:na:CURRENCY EXCHANGE DETAILS  
+boaf:d:24hour:common:na:LOAN DUE INSTALMENT DETAILS  
+hppm:d:24hour:common:na:HORIZONTAL PARTIAL PAYMENT DETAILS  
+prot:d:24hour:common:na:PROTESTED CHQ DETAILS  
+deal:d:24hour:common:na:PARTIAL PAYMENT DETAILS  
+bcih:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+bcim:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+cbih:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+cbim:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+icih:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+icim:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+igih:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+igim:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+iodm:d:24hour:common:na:VALUABLE_PAPER_ORDER_MASTER  
+#imih:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+#imim:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+loih:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+loim:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+pbih:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+pbim:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+pnih:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+pnim:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+tdih:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+tdim:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+vcoh:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+vcph:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+vcpm:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+vsih:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+vsim:d:24hour:common:na:VALUABLE_PAPER_INVENTORY_TABLE  
+cabm:d:24hour:common:na:CHEQUE BAN MASTER  
+prcd:d:24hour:common:na:PROVINCE CODE  
+lmih:d:24hour:common:na:LOANS AT PAR  
+lmim:d:24hour:common:na:LMIM TABLE  
+pnum:d:24hour:common:na:SERIAL NO GENERATION TABLE  
+sdad:d:24hour:common:na:SDV ADVANCE FEE TABLE  
+epgs:d:24hour:common:na:EASY PAGOS DEVELOPMENT  
+sdsv:d:24hour:common:na:SDV STATUS CHANGE HISTORY TABLE  
+cicn:d:24hour:common:na:CICN CODE MAITENANCE  
+tmti:b:24hour:common:param:TERM_TIERED_RATES_MASTER  
+pbdt:d:24hour:common:na:PASSBOOK PRINTING  
+pobt:d:24hour:common:na:BACTRADER-CURRENCY POSITION MASTER  
+trbt:d:24hour:common:na:BACTRADER-TRANSACTION MASTER  
+fidc:d:24hour:common:na:FINANCIAL DESTINATION CODE PARAMETERS  
+ogrs:d:24hour:common:na:ORGIN OF RESOURCES PARAMETERS  
+lawr:d:24hour:common:na:LAWYER CODES PARMETER  
+trib:d:24hour:common:na:TRIBUNAL CODES PARMETER  
+fins:d:24hour:common:na:FINANCIAL INSTITUTION CODE PARAMETER  
+esec:d:24hour:common:na:ECONOMIC SECTOR CODE PARAMETERS  
+esub:d:24hour:common:na:ECONOMIC SUB SECTOR CODE PARAMETERS  
+eact:d:24hour:common:na:ECONOMIC ACTIVITY CODE PARAMETERS  
+rece:d:24hour:common:na:PAYMENT RECEIVABLES TABLE  
+nego:d:24hour:common:na:NEGOTIATED INTEREST HISTORY  
+cuis:d:24hour:common:na:INSURANCE REPAYMENT SCHEDULE  
+arrp:d:24hour:common:na:CHARGE CODES PARAMETER FOR ARREAR PENALTY  
+wgtm:d:normal:common:na:WEIGHTING POINT TABLE  
+intp:d:normal:common:param:VALID INSURANCE TYPE TABLE  
+inpa:d:normal:common:param:INSURANCE PARAMETER FILE  
+innm:b:normal:common:param:INSURANCE AUTOMATIC NUMBERING FILE  
+insr:d:24hour:common:na:INSURANCE MASTER DETAILS FOR BDP  
+prov:d:24hour:common:na:PROVINCE CODE PARAMETERS  
+cant:d:24hour:common:na:CANTON CODE PARAMETERS  
+chty:b:normal:common:param:CHEQUE BOOK TYPE DETAILS  
+fepm:d:24hour:common:na:FEE PENDING MASTER  
+feph:d:24hour:common:na:FEE COLL HISTORY TABLE  
+oclb:d:24hour:common:na:BATCH DETAILS UPDATION  
+incd:d:24hour:common:na:INCIDENCE REPORTING  
+bnrf:d:24hour:common:na:BANKING REFERENCE MASTER  
+fbim:d:24hour:common:na:BATCH HANDLING MASTER  
+fbic:d:24hour:common:na:ENQUIRY MASTER FOR FACT PURCHASE TRNS  
+purm:d:24hour:common:na:MASTER TABLE FOR PURCHASE TRNS  
+pytm:d:24hour:common:na:MASTER TABLE FOR FACTORING PAYMENT TRNS  
+essa:d:24hour:common:na:VALID COMBINATIONS OF ECOSEC/SUBSEC/ACTITY  
+depr:d:24hour:common:na:INSURANCE DEPRECIATION DETAILS  
+fpnp:d:normal:common:param:FUTURE SAVINGS PENALTY PARAMS  
+fdop:d:normal:common:param:FUTURE SAVINGS DORMANCY PARAMS  
+fsmd:d:normal:common:na:FUTURE SAVINGS MATURITY DETAILS  
+bort:d:24hour:common:na:LOAN NEW TABLE FOR 10312 CORR  
+tmdt:d:24hour:common:na:TERM DEP DETAILS - PROHIBITION AND PLEDGING  
+subl:d:24hour:common:na:BANCO OFFICIAL SUBLINE CODES  
+boag:d:24hour:common:na:BANCO OFFICIAL AGREEMENT DETAILS  
+subg:d:24hour:common:na:BANCO OFFICIAL SUB-LINE GROUP ID  
+botd:d:24hour:common:na:BANCO OFFICIAL ACCOUNT TRANSACTION DETAILS  
+bodb:d:24hour:common:na:BANCO OFFICIAL DAILY BALANCE  
+bopt:d:24hour:common:na:BANCO OFFICIAL TRANSACTION RESTRICTION  
+beop:d:24hour:common:na:LOAN TABLE STORING EMI CALC VALUES FOR 10312  
+polh:d:24hour:common:na:POOL HISTORY DETAILS  
+invt:d:24hour:common:na:NEW TABLE FOR INV RELATED PROCESSING  
+ppds:d:normal:common:na:LEASING - PROMPT PAYMENT DISCOUNT TABLE  
+purl:d:24hour:common:na:PORTFOLIO PURCHASE CIF DETAILS  
+pulm:d:24hour:common:na:PORTFOLIO PURCHASE LON DETAILS  
+puim:d:24hour:common:na:PORTFOLIO PURCHASE INSU DETAILS  
+colp:d:24hour:common:na:COLLECTION AGENT PARAMETER DETAILS  
+rovd:d:24hour:common:na:ROLLOVER DETAILS  
+inpr:d:24hour:common:na:INSURANCE PRIORITY TABLE   
+arpe:d:24hour:common:na:CHARGE CODES PARAMETER FOR ARREAR PENALTY  
+arhi:d:24hour:common:na:ARREAR PENALTY PARAMETERS HISTORY TABLE     
+cver:d:24hour:common:na:CUSTOMER VERIFICATION STATUS  
+vfys:d:normal:common:param:CUST VERIFICATION CODE PARAMETERS  
+boht:d:24hour:common:na:LOAN CHANGE HISTORY DETAILS  
+arpa:d:24hour:common:na:ARR PEN CHARGE HISTORY TABLE  
+indp:d:24hour:common:na:INSU PARAM FOR ACTIVATION AND DEACTIVATION  
+intr:d:24hour:common:na:INSU PARAM FOR TYPE OF RISK  
+inre:d:24hour:common:na:INSU PARAM FOR REASON FOREXCEPTION  
+inae:d:24hour:common:na:INSU PARAM FOR APPROVAL ENTITY  
+reps:d:24hour:common:na:REPAYMENT DETAILS FOR ENQUIRY  
+tacp:d:24hour:common:na:TRANSACTION ACCESS PARAMETERS  
+npar:d:24hour:common:na:NPA REQUEST TABLE  
+segw:d:normal:common:param:SEGMET WTAX EXEMPT TABLE  
+spcp:d:normal:common:param:SECURITIZATION POOL CGL PARAMETER  
+biom:d:24hour:common:na:BIOMETRIC TXN DETAIL  
+bpac:d:24hour:common:na:BPCA AND BANCO DEL COMUNAL CARD PAYMENT DTLS  
+bpct:d:24hour:common:na:LOANS TXN HISTORY TABLE  
+cycl:d:normal:common:param:STMT GNRT CYCLE CODE TABLE  
+cmgl:d:24hour:common:param:ATM COMMISION GL DETAIL  
+camr:d:24hour:common:param:CLEARING CAMARA DETAILS  
+incq:d:24hour:common:na:INTERNATIONAL CHEQUE ISSUE TABLE  
+acpp:d:normal:common:param:PURPOSE OF ACCOUNT TABLE  
+acsr:d:normal:common:param:SOURCE OF ACCOUNT TABLE  
+sbsh:d:24hour:common:na:HIST TABLE FOR SBS DETAILS  
+sipa:d:24hour:common:na:POA Parameter Table  
+ocmt:d:24hour:common:na:OUTWARD CLEARING MAINTAINENCE TABLE  
+camn:d:24hour:common:na:INWARD CLG PROCESSING CHQS FILE TABLE  
+cams:d:24hour:common:na:INWARD CLG RETURN CHQS FILE TABLE  
+atlo:d:24hour:common:na:ATM LOG TABLE  
+rept:d:24hour:common:na:TRANSACTION DETAILS TABLE  
+facs:d:24hour:common:na:COMMISSION MASTER  
+glmp:d:normal:common:param:GL QUALIFIER MODEL PRODUCT PARAMETER  
+antp:d:24hour:common:na:ANTICIPATORY PAYMENT BREAKUP TABLE  
+trig:d:24hour:common:na:TRIGGER FOR BATCH JOB  
+secs:d:24hour:common:na:GUARANTOR INFORMATION  
+trfd:d:24hour:common:na:TRUST FUND FOR SECURITIZATION  
+stch:d:24hour:common:na:NPA STATUS CHANGE                  
+back:d:24hour:common:na:archive table for backdated txns(bpct)  
+narr:d:24hour:common:na:NARRATIVE TEXT    
+odlq:d:24hour:common:na:OD LIQUIDATION DETAILS TABLE  
+vlut:d:24hour:common:na:Details of Virtual Limit used  
+ecop:d:24hour:common:param:Economic Details Parameters  
+fxtn:d:24hour:common:na:Foreign Exchange Transaction Details  
+outa:d:24hour:common:param:Outflow Tax Parameters  
+chpu:d:24hour:common:na:Cheque Purchase Details   
+rtnm:d:24hour:common:na:RETENTION AMOUNT MASTER TABLE  
+rtnt:d:24hour:common:na:MIGRATION TABLE FOR NOTIFICATION IN RETENTION JUDICIALES
+rtnd:d:24hour:common:na: MIGRATION HISTORIC TABLE FOR NOTIFICATION IN RETENTION JUDICIALES
+retm:d:24hour:common:na:ACCOUNT RETENTION JUDICIALES MASTER
+tels:d:24hour:common:na:USER LOGIN INFORMACION TABLE
+rtct:d:24hour:common:na:RETENTION_AMOUNT_TXN_TABLE  
+rtch:d:24hour:common:na:BACKUP RTCT TABLE
+oclf:d:24hour:common:na:ACCOUNTING TABLE FOR OUTWARD CLEARING  
+clna:d:24hour:common:na:CAE FUNCTIONALITY  
+glcr:d:24hour:common:na:GLCR TABLE  
+bodr:d:24hour:common:na:LOAN SORD DETAILS  
+sitl:d:24hour:common:na:TELLER SIGN TABLE  
+txlg:d:24hour:common:na:INTERFACE TRANSACTIONS LOGS  
+swph:d:24hour:common:na:SWEEP HISTORY DETAILS  
+sbsf:d:24hour:common:na:FOR SBS PROCESSING OF FILE IN PREEOD  
+sbsd:d:24hour:common:na:FOR SBS PROCESSING OF FILE IN PREEOD  
+invp:d:24hour:common:param:INVESTMENT PARAMETER TABLE   
+txco:d:24hour:common:na:correcion de reverso con token  
+prcb:d:24hour:common:na:historico de recobros parciales  
+cuxp:d:24hour:common:na:Cupo Utilizado de Cuentas Xpertas  
+botx:d:24hour:common:na:RECAUDACIONES BOF BCE  
+ivat:d:24hour:common:na:IVA transaction from all Legacies  
+sw01:d:24hour:common:na:SWEEP TRANSACTION TABLE  
+swex:d:24hour:common:na:SWEEP EXECUTION TABLE  
+excu:d:24hour:common:na:EXONERACION DE CUPOS MODULO ISD  
+cucl:d:24hour:common:na:CUPOS POR CLIENTE MODULO ISD  
+extp:d:24hour:common:na:EXEMPTION TYPES FOR OUTFLOW TAX REFORM  
+lisd:d:24hour:common:na:LOG DE TRANSACCIONES MODULO ISD  
+pafi:d:24hour:common:na:MANTENIMIENTO PARAISOS FISCALES  
+cusd:d:24hour:common:na:TABLE FOR BI REPORT  
+cush:d:24hour:common:na:TABLE FOR BI REPORT 
+spcm:d:24hour:common:na:TABLE FOR CATALOGOS 
+sbsr:d:24hour:common:na:Habilitation account closed/cancelled for sbs 
+bodp:d:24hour:common:na:DEPOSITOS BANCA OFICIAL 
+bobt:d:24hour:common:na:DEBITOS BANCA OFICIAL 
+boej:d:24hour:common:na:EJECUCION PRESUPUESTARIA 
+boaj:d:24hour:common:na:AJUSTES EJECUCION PRESUPUESTARIA 
+cnbf:d:24hour:common:na:Tabla Afilicacion Cuenta Float 
+inpb:d:normal:common:na:ACCOUNT PASSBOOK INFORMATION 
+inph:d:normal:common:na:PROHIBITED ACCOUNT PASSBOOK INFORMATION 
+oclq:d:24hour:common:na:CLEARING BATCH DETAILS - SEQUENCE 
+ochh:d:24hour:common:na:CLEARING BATCH DETAILS - SEQUENCE
+swpm:d:24hour:common:na:inclusion de nuevo producto en INV 
+swbt:d:24hour:common:na:SWEEP ACCOUNT INTERMEDIATE TABLE 
+intb:d:24hour:common:na:CARDHOLDER TRJ DEB REL CTAS 
+saff:d:24hour:common:na:ATM SAF FAILURE TRANSACTION TABLE 
+hsaf:d:24hour:common:na:HISTORICO SAF FAILURE TABLE 
+arpd:d:24hour:common:na:CHRG CD TO PROD RELATION FOR ARR INT 
+reth:d:24hour:common:na:ACCOUNT RETENTION JUDICIALES HISTORY 
+bplg:d:24hour:common:na:BPAC PAYMENT LOG TABLE 
+bplk:d:24hour:common:na:BPAC ACCT/AMT LINKAGE TABLE
+socd:d:24hour:common:na:SOBREGIRO CASTIGADO DEMANDADO
+fatc:d:24hour:common:na:FATCA DETAILS TABLE
+iftn:d:24hour:common:na:INTERFACE TXN NEW TABLE                
+iest:d:24hour:common:na:NEW TABLE FOR IESS ACCOUNT BULK TRANSFER
+insc:d:24hour:common:na:CREDIFY INSURANCE DETAILS TABLE
+regm:d:24hour:common:na:REGION ZONE AGENCY EXECUTIVE DETIALS
+insd:d:24hour:common:na:CREDIFY INSURANCE PARAM TABLE
+cals:d:24hour:common:na:CALENDAR STATEMENTS ACCOUNTS TABLE 
+pubt:d:24hour:common:na:PROHIBITION WITHHOLD DAYS
+crav:d:24hour:common:na:CHEQUE REJECTION BASED ON AVAL BALANCE
+prgi:d:24hour:common:na:New table for protested cheque details
+prue:d:24hour:common:na:TABLA DE PRUEBA LIBRARIAN
+prr1:d:24hour:common:na:TABLA DE PRUEBA LIBRARIAN DOS
+dage:d:24hour:common:na:NEW TABLE DAT GEOREFERENCIATION
+bosb:d:24hour:common:na:TABLA BANCA OFICIAL SBS
+bosp:d:24hour:common:na:BANCO OFFICIAL TABLE ID SP 
+bosd:d:24hour:common:na:BANCO OFFICIAL TABLE DEPOSITOS BOF
+boat:d:24hour:common:na:BANCO OFFICIAL TABLE DE AUTORIZACIONES 
+bofi:d:24hour:common:na:BANCO OFFICIAL TABLE DE FIDEICOMISOS 
+bocc:d:24hour:common:na:BANCO OFFICIAL TABLE DE CUENTAS CONTABLES
+bopd:d:24hour:common:na:BANCO OFFICIAL TABLE DE PRODUCTOS
+bocn:d:24hour:common:na:BANCO OFFICIAL TABLE DE CONTABILIDAD
+bocr:d:24hour:common:na:BANCO OFFICIAL TABLE DE CRUCES BOCR
+rest:d:24hour:common:na:RESTRUCTURACION MASTER
+refm:d:24hour:common:na:RESTRUCTURACION MASTER
+cbcl:d:24hour:common:na:CHECKBOOK CANCELLATION DETAILS TABLE
+bcer:d:24hour:common:na:BCE RATE PARAMETER TABLE
+args:d:24hour:common:na:TABLA SECTOR PUBLICO CON DETALLES DE BENEFICIARIOS
+argh:d:24hour:common:na:HISTORY TABLA SECTOR PUBLICO CON DETALLES DE BENEFICIARIOS
+ecrc:d:24hour:common:na:PARAMETROS ESTRUCTURA E02 POR MOTIVO
+ecfm:d:24hour:common:na:PARAMETROS ESTRUCTURA E02 POR FECHA Y MONTO
+boif:d:24hour:common:na:BANCO OFFICIAL TABLE DE INST FINANCIERAS
+bod2:d:24hour:common:na:BANCO OFFICIAL TABLE DE ESTRUCTURA D02
+bod3:d:24hour:common:na:BANCO OFFICIAL TABLE DE ESTRUCTURA D03
+tmgp:d:24hour:common:na:TABLA MONTO DE CUENTAS BGL
+tmmp:d:24hour:common:na:TABLA MONTO MAXIMO POR TRANSACCION
+tmht:d:24hour:common:na:TABLA HISTORICO CUENTAS BGL A DEP
+deci:d:24hour:common:na:TABLA FOR AHORRU FUTURO DECIMOS ACCOUNTS
+decp:d:24hour:common:na:TABLA FOR AHORRU FUTURO DECIMOS ACCOUNTS PARAMETER
+gabg:d:normal:common:param:TABLA DE PARAMETROS ABOGADOS
+gcod:d:normal:common:param:TABLA DE PARAMETROS
+gdcn:d:normal:common:param:TABLA DE DEFINICION DE CONTRATOS PARAMETROS
+gdpc:d:normal:common:param:TABLA DE PRODUCTOS CONTABLES
+gesh:d:normal:common:na:TABLA DE INFORME LEGAL
+gesl:d:normal:common:na:TABLA DE INFORMES FISCALIAS TABLA MAESTRA
+ggah:d:normal:common:na:TABLA DE GARANTIAS INMUEBLES
+ggam:d:normal:common:na:TABLA DE GARANTIAS LEASING MOVILIARIO
+ggap:d:normal:common:na:TABLA DE GARANTIAS PRENDAS
+ggas:d:normal:common:na:TABLA DE SEGURO
+ggbh:d:normal:common:na:TABLA DE HISTORICA BIENES
+ggbs:d:normal:common:na:TABLA DE GARANTIAS TITULOS VALORES
+gged:d:normal:common:na:TABLA DE DETALLE TRANSACIONS EVENTOS
+ggei:d:normal:common:param:TABLA DE EVENTOS Y IMPUTACIONES
+ggfc:d:normal:common:na:TABLA DE FIADORES
+gghb:d:normal:common:na:TABLA DE HISTORICA POR GGBS
+gghc:d:normal:common:na:TABLA DE CUENTA CONTABLE DETALLE
+gghd:d:normal:common:na:TABLA DE COMPONENT POR BIENES HIPOTECAS
+gghh:d:normal:common:na:TABLA DE HISTORICA POR GGHD
+gghm:d:normal:common:na:TABLA DE HISTORICA POR GGAM
+gghp:d:normal:common:na:TABLA DE HISTORICA POR GGAP
+ggsh:d:normal:common:na:TABLA DE HISTORICA POR GGAS
+ggth:d:normal:common:na:TABLA DE HISTORICA POR GGTI
+ggti:d:normal:common:na:TABLA DE MAESTRA GARANTIAS
+ghte:d:normal:common:na:TABLA DE COMPONENT POR BIENES HIPOTECA
+ghth:d:normal:common:na:TABLA DE HISTORICA POR GHTE
+ginh:d:normal:common:na:TABLA DE HISTORICA POR GINS
+gins:d:normal:common:na:TABLA DE INSCRIPCIONES DE BIENES
+gpci:d:normal:common:param:TABLA DE PRODUCTOS CONTABLES IMPUTACION
+grgc:d:normal:common:na:TABLA DE RELACION CLIENTE
+grgh:d:normal:common:na:TABLA DE HISTORICA POR GRGC
+grtp:d:normal:common:param:TABLA DE TRAMITES CON PRODUCTO RELACION
+gtsd:d:normal:common:param:TABLA DE TASADORES
+grtd:d:normal:common:param:TABLA DE TRAMITES CON DOCUMENTO RELACION
+glog:b:24hour:common:na:TABLA DE LOG POR TRANSACCIONES Y ERRORES
+gloh:d:normal:common:na:TABLA DE LOG POR TRANSACCIONES Y ERRORES
+gscd:d:normal:common:na:TABLA DE RELACION STICKER CON CLIENT
+catm:d:normal:common:na:TABLA DE CATASTROS
+ggib:d:normal:common:param:TABLA DE BALANCE INICIAL
+ggat:d:normal:common:na:TABLA DE PROCESO BACH ATAR Y DESATAR
+gtrt:d:normal:common:param:TABLA DE DEFINICION TRAMITES
+gsis:d:normal:common:param:TABLA DE SISTEMA
+dena:d:24hour:common:na:STORES DENARII'S CARD INFORMATION
+denh:d:24hour:common:na:STORES DENARII'S TRICKLE FEED TXN INFO
+tccc:d:24hour:common:na:CATALOGO CUENTAS CONTABLES
+revp:d:24hour:common:na:TABLE TO HOLD RECLASIFFICATION ACCT DETAILS PASIVOS
+revr:d:24hour:common:na:TABLE TO HOLD RECLASIFFICATION ACCT DETAILS
+nogi:d:24hour:common:na:TABLE TO CAPTURE NEGOTIATED DETAILS
+recp:d:24hour:common:na:RECLASSIFICATION PARAMETERS UPDATE LOG TABLE
+rcpp:d:24hour:common:na:RECLASSIFICATION PASIVOS PARAMETERS
+rpsp:d:24hour:common:na:RECLASSIFICATION PASIVOS SOBREGIRO PARAMETERS
+rcrg:d:24hour:common:na:RECLASSIFICATION DAYS RANGE
+gacp:d:24hour:common:na:TABLA DE MALLAS DE RECLASIFICADOR
+cacp:d:24hour:common:na:TABLA DE MALLAS DE RECLASIFICADOR
+macp:d:24hour:common:na:TABLA DE MALLAS DE RECLASIFICADOR
+gccp:d:24hour:common:na:CATALOGO CODIGO DE TABLAS
+glde:d:24hour:common:na:ERRORES EN PROCESADOR CONTABLE
+glpm:d:24hour:common:na:PROCESADOR CONTABLE CON MONEDA EXTRANJERA Y USD
+glts:d:24hour:common:na:SUSPENSOS DE SATELITES
+gcag:d:24hour:common:na:TABLA DE CODIGO COMISIONISTA GASTOS COBRANZA TEST
+firm:d:24hour:common:na:RECONOCIMIENTO DE FIRMAS
+gllg:d:24hour:common:na:LOGS GLOBAL LIMIT
+grec:d:24hour:common:param:TABLA DE GRUPOS ECONOMICOS
+falg:d:24hour:common:na:TABLA FOR LINKING GARANTIAS TO GLOBAL LIMIT
+glri:d:24hour:common:param:TABLA DE RIESGOS
+gefa:d:24hour:common:na:TABLA PARA CREAR LINEA DE GRUPO ECONOMOCO
+cacb:d:24hour:common:na:CANCELLED/CLOSED ACCT CUMMULATIVE CHEQUE AMT PER DAY
+ongt:d:24hour:common:na:VALIDACION CLIENTES ONGS
+curc:d:24hour:common:na:TABLA DE CELULARES DE REFERENCIAS DE CLIENTES
+gl01:i:24hour:common:na:ONLINE GENERAL LEDGER INTERFACE 1
+gl02:i:24hour:common:na:ONLINE GENERAL LEDGER INTERFACE 2
+gl03:i:24hour:common:na:ONLINE GENERAL LEDGER INTERFACE 3
+gl04:i:24hour:common:na:ONLINE GENERAL LEDGER INTERFACE 4
+gl05:i:24hour:common:na:ONLINE GENERAL LEDGER INTERFACE 5
+gl06:i:24hour:common:na:ONLINE GENERAL LEDGER INTERFACE 6
+gl07:i:24hour:common:na:ONLINE GENERAL LEDGER INTERFACE 7
+gl08:i:24hour:common:na:ONLINE GENERAL LEDGER INTERFACE 8
+aufn:d:normal:common:param:LOGS FOR FINANCIAL TRANSACTIONS
+ibap:d:normal:common:na:TABLA PARA PROCESO DE AUTODEBITOS COPIA DE INVM VALORES PENDIENTE DE PAGO
+lsec:d:24hour:common:na:SECURITY LOGS TABLE
+iass:i:24hour:common:na:TABLE FOR FACT ELECT TO STORE CLAVE DE ACCESO #Z48134
+ates:d:24hour:common:na:TABLE FOR FACT ELECT TO STORE PUNTO DE EMISION AND ESTABLISHMENT ALONG WITH SEQ #Z48134
+sgat:d:normal:common:na:TABLE TO STORE ATSRI INFORMATION FOR FACTURA ELECTRONICA #Z48134
+sgcb:d:normal:common:na:TABLA DE CABECERAS HISTORICO ANEXO TRANSACCIONAL #Z48134
+sgcd:d:normal:common:na:TABLE TO STORE RECORD CODE INFORMATION FOR EECC PROCESS #Z48134
+sgcl:d:normal:common:na:TABLE TO STORE CALENDER INFORMATION FOR EECC PROCESS #Z48134
+sgfc:d:normal:common:na:TABLE TO STORE CABECERA INFORMATION FOR CUADRAR PROCESS #Z48134
+sglv:d:normal:common:na:TABLE TO STORE LOGS FOR FACTURA Y RETENCION #Z48134
+sgmv:d:normal:common:na:TABLE TO STORE MOVIMIENTOS INFO FOR CUADRAR PROCESS #Z48134
+sgrf:d:normal:common:na:TABLE TO STORE ANEXO RENDFINAN INFO FOR FACTURA ELECTRONICA #Z48134
+sgre:d:normal:common:na:TABLE TO STORE COUNTS OF REPORT FILE FOR CUADRAR PROCESS IN EECC #Z48134
+sgst:d:normal:common:na:TABLE DE IMPRESION DE ESTADOS DE CUENTAS #Z48134
+sgsv:d:normal:common:na:TABLE TO STORE FACTURA & RETENCION INFO FOR AHORRO TRADICIONAL #Z48134
+sgvt:d:normal:common:na:TABLE TO STORE ANEXO VENTA INFO FOR FACTURA ELECTRONICA #Z48134
+sgub:d:normal:common:na:TABLE TO STORE ASESSOR DETAILS FOR EECC #Z48134
+sgzn:d:normal:common:na:TABLE TO STORE COD-ZONE INFO FOR EECC #Z48134
+repa:d:24hour:common:na:TABLE TO STORE OTRO RUBROS DE SOBREGIRO
+reph:d:24hour:common:na:TABLE TO STORE HISTORIA DE OTRO RUBROS DE SOBREGIRO
+rppr:d:24hour:common:na:TABLE TO STORE COUNT OF REPROCESO
+sigo:d:normal:common:na:TABLE FOR SIGN OBSERVATION
+sald:d:24hour:common:na:TABLA SALDOS WT-OFF
+img9:d:24hour:common:na:LINK IMAGE 9
+rliq:d:24hour:common:na:TABLA DE AUTOMATIZACION DE PROCESO DE DEMANDAS ANEXOS
+cliq:d:24hour:common:na:TABLA DE AUTOMATIZACION DE PROCESO DE DEMANDAS LIQUIDACION CABECERA
+dliq:d:24hour:common:na:TABLA DE AUTOMATIZACION DE PROCESO DE DEMANDAS LIQUIDACION
+hpag:d:24hour:common_na:TABLA DE AUTOMATIZACION DE PROCESO DE DEMANDAS ABONOS
+hsbs:d:24hour:common:na:FOR HISTORY SBS PROCESSING OF INHABILITADOS ACCOUNTS
+cpef:d:24hour:common:na:ACCOUNT ONLY FOR SIGNATORIES TABLE OF INHABILITADOS ACCOUNTS
+imgc:d:24hour:common:na:TABLE FOR LOADING CONSOLIDATED HOURLY COUNT OF TRXS IN BANCS PROD
+imgt:d:24hour:common:na:TABLE FOR LOADING TRANSACTION WISE HOURLY COUNT OF EACH TRX IN BANCS PROD
+bzrp:d:24hour:common:na:TABLE FOR ZONE AND REGION DETAILS OF EACH BRANCH FOR PRY_ADM CUPOS Y LIMITES
+zonp:d:24hour:common:na:TABLE FOR CATALOGUE OF ZONES FOR PRY_ADM CUPOS Y LIMITES
+regp:d:24hour:common:na:TABLE FOR CATALOGUE OF REGION FOR PRY_ADM CUPOS Y LIMITES
+jrnl:d:24hour:commom:na::DETALLE TRANSFERENCIAS DIRECTAS DESDE MOTOR TRANSF
+vcan:d:24hour:commom:na:TABLE TO STORE OPERATION DETAILS FOR PRY_VENTA CARTERA CASTIGADA
+vcnh:d:24hour:commom:na:HISTORY TABLE TO STORE OPERATION DETAILS FOR PRY_VENTA CARTERA CASTIGADA
+imn1:d:24hour:common:na:TABLA BACKUP DE TABLA IMG1 REGION NOCHE
+imn2:d:24hour:common:na:TABLA BACKUP DE TABLA IMG2 REGION NOCHE
+imn3:d:24hour:common:na:TABLA BACKUP DE TABLA IMG3 REGION NOCHE
+imn4:d:24hour:common:na:TABLA BACKUP DE TABLA IMG4 REGION NOCHE
+imn5:d:24hour:common:na:TABLA BACKUP DE TABLA IMG5 REGION NOCHE
+imn6:d:24hour:common:na:TABLA BACKUP DE TABLA IMG6 REGION NOCHE
+imn7:d:24hour:common:na:TABLA BACKUP DE TABLA IMG7 REGION NOCHE
+in01:d:24hour:common:na:TABLA BACKUP DE TABLA IM01 REGION NOCHE
+in02:d:24hour:common:na:TABLA BACKUP DE TABLA IM02 REGION NOCHE
+in03:d:24hour:common:na:TABLA BACKUP DE TABLA IM03 REGION NOCHE
+in04:d:24hour:common:na:TABLA BACKUP DE TABLA IM04 REGION NOCHE
+in05:d:24hour:common:na:TABLA BACKUP DE TABLA IM05 REGION NOCHE
+in06:d:24hour:common:na:TABLA BACKUP DE TABLA IM06 REGION NOCHE
+in07:d:24hour:common:na:TABLA BACKUP DE TABLA IM07 REGION NOCHE
+in09:d:24hour:common:na:TABLA BACKUP DE TABLA IM09 REGION NOCHE
+in10:d:24hour:common:na:TABLA BACKUP DE TABLA IM10 REGION NOCHE
+in11:d:24hour:common:na:TABLA BACKUP DE TABLA IM11 REGION NOCHE
+in12:d:24hour:common:na:TABLA BACKUP DE TABLA IM12 REGION NOCHE
+in13:d:24hour:common:na:TABLA BACKUP DE TABLA IM13 REGION NOCHE
+in14:d:24hour:common:na:TABLA BACKUP DE TABLA IM14 REGION NOCHE
+in15:d:24hour:common:na:TABLA BACKUP DE TABLA IM15 REGION NOCHE
+imgn:d:24hour:common:na:TABLA CON TOTAL TRX DE REGION NOCHE
+imgh:d:24hour:common:na:TABLA HISTORICA DE TABLA IMGN REGION NOCHE
+revm:d:normal:common:na:NIGHT REGION BALANCE TABLE FOR REPOSTING
+baqm:d:24hour:commom:na:TABLE TO STORE TASA DETAILS OF INTERESE CUENTA CORRIENTES
+invq:d:24hour:commom:na:MASTER TABLE TO STORE DETAILS OF INTERESE CUENTA CORRIENTES
+inql:d:24hour:commom:na:TABLA HIATORICA DE MASTER TABLE TO STORE DETAILS OF INTERESE CUENTA CORRIENTES
+inqh:d:24hour:commom:na:MASTER HISTORICA DE INVQ
+impc:d:24hour:commom:na:IMPUESTOS DETAILS AT CLIENT LEVEL
+impt:d:24hour:commom:na:IMPUESTOS CATALOGO AT CLIENT LEVEL
+impd:d:24hour:commom:na:IMPUESTOS DETAILS AT CLIENT LEVEL
+impl:d:24hour:commom:na:TABLA HISTORICA DE IMPUESTOS DETAILS AT CLIENT LEVEL
+retj:d:24hour:commom:na:TABLA A REGITRAR CUENTAS DE JUBILAR POR RETENTION
+rejh:d:24hour:commom:na:HISTORY TABLE FOR RETJ
+tcsw:d:24hour:commom:na:CREATING TABLE SWETHA
+tbp2:d:24hour:commom:na:TABLA PRUEBA1 SH
+gafh:d:24hour:commom:na:STORE HISTORY NOTIFICATION INFORMATION FROM BANCS
+gafm:d:24hour:commom:na:STORE NOTIFICATION INFORMATION FROM BANCS MAIN
+gafl:d:24hour:commom:na: STORE NOTIFICATION LOGS INFORMATION FROM BANCS MAIN
+newp:d:24hour:commom:na:PARAMETER TABLE FOR PROJECT PRY_NNNN ABC XYZ
+bocv:d:24hour:common:na:CONSULTA DE DATOS CORTE DE OPERACION
+lgtx:d:24hour:common:na:NEW TABLE FOR TEST CHAPTER2
+inhh:d:24hour:common:na:NEW TABLE FOR INCH ARCHIVE 
+arch:d:24hour:common:na:NEW TABLE FOR INCT ARCHIVE DATE 
+csac:d:24hour:common:na:TABLE FOR ERASER CHQ-CAB
+csad:d:24hour:common:na:TABLE FOR ERASER CHQ-DET
+aseq:d:24hour:common:na:TABLE TO SET ACCOUNT BLOCKS FOR PROCESSING DURING IN0800
+f2db:d:24hour:common:na:TABLE TO WRITE ALL FILES FROM IN0800 TO DB 
+inch:d:24hour:common:na:NEW TABLE FOR INCH ARCHIVE
+tb01:d:normal:common:na:PARAMETER TABLE FOR PROJECT PRY_NNNN ABC XYZ
+trpd:d:normal:common:na:TABLA PARA LOG
+tb02:d:normal:common:na:PARAMETER TABLE FOR PROJECT PRY_NNNN ABC XYZ
+aseh:d:24hour:common:na:HISTORY TABLE FOR ASEQ
+f2dh:d:24hour:common:na:HISTORY TABLE FOR F2DB
+imga:d:normal:common:na:LINK IMAGE A
+rcdt:d:24hour:common:na:RETURN CHEQUE DATE DETAILS
+jr09:i:normal:common:na:JOURNAL 9
+jr10:i:normal:common:na:JOURNAL 10
+jr11:i:normal:common:na:JOURNAL 11
+jr12:i:normal:common:na:JOURNAL 12
+jr13:i:normal:common:na:JOURNAL 13
+jr14:i:normal:common:na:JOURNAL 14
+jr15:i:normal:common:na:JOURNAL 15
+jr16:i:normal:common:na:JOURNAL 16
+dj09:d:normal:common:na:JOURNAL 09
+dj10:d:normal:day:na:DAY JOURNAL 10
+dj11:d:normal:day:na:DAY JOURNAL 11
+dj12:d:normal:day:na:DAY JOURNAL 12
+dj13:d:normal:day:na:DAY JOURNAL 13
+dj14:d:normal:day:na:DAY JOURNAL 14
+dj15:d:normal:day:na:DAY JOURNAL 15
+dj16:d:normal:day:na:DAY JOURNAL 16
+mmmt:d:normal:common:na:TABLE TO STORE MT940 PARAMETERS
+stdt:b:24hour:common:na:TABLA PARA PRACTICA CHAPTER GENERACI N DE TABLA
+tdrn:d:24hour:common:na:CONTROL RECORD FOR RETENCION TRANSACION
+tdrh:d:24hour:common:na:CONTROL RECORD FOR RETENCION TRANSACION HISTORICO
+gli1:i:24hour:common:na:GENERAL LEDGER INTERFACE2
+iikp:d:24hour:common:na:ANEXOS A
+anxa:c:normal:common:na:ANEXOS 
+anxc:c:normal:common:na:ANEXO C
+anxb:c:normal:common:na:ANEXO B
+#napp:d:normal:common:na:MULTIAPPS
+napp:d:24hour:common:na:MULTIAPPS
+adit:d:normal:common:na:MULTIAPPS
+retd:d:24hour:common:na:RETEN DUNA
+rcon:d:24hour:common:na:TABLE FOR ESTABLISHING CONN WITH REF DB IN NIGHT REGION BFR SWITCH
+alfn:d:24hour:common:na:FINANCIAL RELIEF PROCESSES DETAILS
+ebsc:c:DBIOEBSC:common:na:TABLE TO STORE EBS CABACERRA FILE
+ebsd:c:DBIOEBSD:common:na:TABLE TO STORE EBS DETALLE FILE
+srhn:d:24hour:common:na:PARAISOS FISCALES SERV-H9
+prmt:d:24hour:common:na:NUEVO TABLA DE PARAMETERO PARA GUARDAR DETALLES DE BANCS
+joel:d:24hour:common:na:HJGHJGJHGHJ HGJGHJGJGHJG
+tpcl:d:24hour:common:na:TABLA CON TIPOS DE PRODUCTO PARA CADA CICLO EN ESTADOS DE CUENTA
+irci:d:24hour:common:na:TABLA RIESGO INVERSIONES
+prcm:d:24hour:common:na:TABLA PARAMETROS RECUPERACION DE CARTERA ONLINE
+gprp:d:24hour:common:na:TABLA DE PARAMETROS Y CONFIGURACIONES GENERALES DE BANCS
