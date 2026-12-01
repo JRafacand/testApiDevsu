@@ -1,0 +1,1579 @@
+# COBOL and BANCS Analysis Guidelines
+
+## Purpose
+
+This document defines the mandatory analysis workflow for COBOL, BANCS, DB2, Copybook, SQL, JCL, maintenance tags, impact assessments, risk assessments, regression testing and technical analysis.
+
+The file `makeio.input` is the authoritative data dictionary for BANCS tables.
+
+All table descriptions, business meanings, impact analyses, risks, validations and test cases must be validated against `makeio.input`.
+
+The file `descripcion_transacciones.txt` is the authoritative source for transaction descriptions.
+ 
+No transaction description may be inferred if a matching transaction exists in `descripcion_transacciones.txt`.
+
+---
+
+# COBOL Program Analysis Workflow
+## Entry Point Discovery Rule
+
+Never assume a fixed entry paragraph name.
+
+For every COBOL program:
+
+### Step 1 - Locate Procedure Division
+
+Find:
+
+```cobol
+PROCEDURE DIVISION
+```
+
+### Step 2 - Identify Execution Root
+
+The first executable paragraph immediately following PROCEDURE DIVISION shall be considered the execution root.
+
+Examples:
+
+```cobol
+PROCEDURE DIVISION USING ...
+
+A000-MAIN-LOGIC.
+```
+
+Execution Root:
+
+```text
+A000-MAIN-LOGIC
+```
+
+---
+
+```cobol
+PROCEDURE DIVISION USING ...
+
+A0000-MAIN-LOGIC.
+```
+
+Execution Root:
+
+```text
+A0000-MAIN-LOGIC
+```
+
+---
+
+```cobol
+PROCEDURE DIVISION USING ...
+
+MAIN-PARA.
+```
+
+Execution Root:
+
+```text
+MAIN-PARA
+```
+
+### Step 3 - Build Execution Tree
+
+All flow reconstruction must start from the execution root.
+
+Follow:
+
+```cobol
+PERFORM
+PERFORM THRU
+GO TO
+CALL
+EVALUATE
+IF
+ELSE
+```
+
+until:
+
+```cobol
+EXIT
+EXIT PROGRAM
+```
+
+### Mandatory Output
+
+Generate:
+
+```text
+PROCEDURE DIVISION
+│
+└── Execution Root
+     │
+     ├── Child Paragraph
+     │
+     ├── Child Paragraph
+     │
+     └── Exit
+```
+
+### Prohibited Assumptions
+
+Never assume:
+
+```text
+A000-MAIN-LOGIC
+```
+
+is always the root.
+
+Never assume:
+
+```text
+A0000-MAIN-LOGIC
+```
+
+is always the root.
+
+The execution root is always:
+
+"The first executable paragraph immediately following PROCEDURE DIVISION."
+## Procedure Division Entry Point Discovery
+## Transaction Functional Flow Reconstruction
+
+For every transaction identified in a COBOL program, reconstruct the complete functional execution flow.
+
+The objective is to identify exactly which paragraphs are executed from the program entry point until transaction completion.
+
+This rule is mandatory for:
+
+- Transaction Analysis
+- Impact Analysis
+- Risk Analysis
+- Regression Analysis
+- Functional Documentation
+- Technical Documentation
+
+---
+
+### Step 1 - Identify Program Entry Point
+
+Locate:
+
+```cobol
+PROCEDURE DIVISION
+```
+
+Identify the first executable paragraph immediately after PROCEDURE DIVISION.
+
+Example:
+
+```cobol
+PROCEDURE DIVISION USING ...
+
+A000-MAIN-LOGIC.
+```
+
+This paragraph becomes the execution root.
+
+Example:
+
+```text
+PROCEDURE DIVISION
+    ↓
+A000-MAIN-LOGIC
+```
+
+Never start a transaction analysis directly from the transaction paragraph.
+
+Always start from the root paragraph.
+
+---
+
+### Step 2 - Locate Transaction Routing
+
+Search:
+
+```cobol
+STRT-AREA-TRN-NO
+TRN-NO
+TRANSACTION-NO
+TRANSACTION-ID
+TRAN-CODE
+```
+
+Also search:
+
+```cobol
+MOVE xxxx TO xxx-TRN-CODE
+```
+
+Locate every execution branch related to the transaction.
+
+---
+
+### Step 3 - Reconstruct Execution Chain
+
+Follow all:
+
+```cobol
+PERFORM
+PERFORM THRU
+GO TO
+EVALUATE
+IF
+ELSE
+NEXT SENTENCE
+CALL
+```
+
+Continue until:
+
+```cobol
+EXIT
+EXIT PROGRAM
+```
+
+or transaction termination paragraph.
+
+---
+
+### Step 4 - Build Execution Tree
+
+Generate the complete hierarchy.
+
+Example:
+
+```text
+TRN 1010
+
+PROCEDURE DIVISION
+│
+└── A000-MAIN-LOGIC
+     │
+     ├── B100-VALIDATE
+     │     ├── B110-CHECK-ACCOUNT
+     │     ├── B120-CHECK-CUSTOMER
+     │     └── B199-EXIT
+     │
+     ├── C200-PROCESS
+     │     ├── C210-WRITE-INVV
+     │     ├── C220-UPDATE-INVM
+     │     └── C299-EXIT
+     │
+     └── E000-COMPLETION
+           ├── E050-WRITE-LOG
+           └── E099-EXIT
+```
+
+Alternative format:
+
+```text
+A000-MAIN-LOGIC
+--> B100-VALIDATE
+----> B110-CHECK-ACCOUNT
+----> B120-CHECK-CUSTOMER
+
+--> C200-PROCESS
+----> C210-WRITE-INVV
+----> C220-UPDATE-INVM
+
+--> E000-COMPLETION
+----> E050-WRITE-LOG
+```
+
+---
+
+### Step 5 - Paragraph Classification
+
+Classify each paragraph.
+
+| Paragraph Pattern | Classification |
+|-------------------|---------------|
+| Axxx | Main Logic |
+| Bxxx | Validation |
+| Cxxx | Processing |
+| Dxxx | Database Access |
+| Exxx | Completion |
+| Fxxx | Inquiry |
+| Gxxx | Correspondence |
+| Hxxx | File Update |
+| Mxxx | Journal |
+| Nxxx | Override |
+| Uxxx | Utility |
+| Yxxx | Printing |
+| Zxxx | Service / Utility |
+
+---
+
+### Step 6 - Transaction Execution Matrix
+
+Generate:
+
+| Sequence | Parent Paragraph | Child Paragraph | Execution Type |
+|-----------|------------------|-----------------|----------------|
+| 1 | A000-MAIN-LOGIC | B100-VALIDATE | PERFORM |
+| 2 | B100-VALIDATE | B110-CHECK-ACCOUNT | PERFORM |
+| 3 | B110-CHECK-ACCOUNT | B199-EXIT | THRU |
+
+---
+
+### Step 7 - Transaction Functional Matrix
+
+Generate:
+
+| TRN | Paragraph | Called Paragraph | Table | Operation |
+|------|----------|------------------|--------|-----------|
+| 1010 | A000-MAIN-LOGIC | B100-VALIDATE | INVM | READ |
+| 1010 | B100-VALIDATE | B120-CHECK-CUSTOMER | CUSC | READ |
+| 1010 | C200-PROCESS | C210-WRITE-INVV | INVV | WRITE |
+
+---
+
+### Step 8 - Functional Flow Diagram
+
+Generate:
+
+```text
+TRN
+    ↓
+Program Entry Point
+    ↓
+Transaction Routing
+    ↓
+Account Validation
+    ↓
+Customer Validation
+    ↓
+Product Validation
+    ↓
+Processing
+    ↓
+Database Updates
+    ↓
+ATM / Interfaces
+    ↓
+Completion
+    ↓
+EXIT
+```
+
+---
+
+### Step 9 - Mandatory Output
+
+Every transaction analysis must contain:
+
+1. TRN
+2. TRAN_CODE
+3. TX_DESC
+4. Program Entry Point
+5. Complete Execution Tree
+6. Execution Matrix
+7. Functional Matrix
+8. Tables Used
+9. Database Operations
+10. Functional Flow Diagram
+11. Risks
+12. Impact Analysis
+
+---
+
+### Prohibited Analysis
+
+Never return only:
+
+- Transaction description
+- Transaction number
+- Table list
+- Paragraph list
+
+without reconstructing the execution hierarchy.
+
+The execution tree is mandatory.
+
+If the complete hierarchy cannot be reconstructed, explicitly indicate which paragraphs are missing and continue recursively analyzing all available PERFORM and THRU chains.
+Before analysing any transaction flow:
+
+1. Locate:
+
+```cobol
+PROCEDURE DIVISION
+```
+
+2. Identify the first executable paragraph immediately following PROCEDURE DIVISION.
+
+Example:
+
+```cobol
+PROCEDURE DIVISION USING ...
+...
+A000-MAIN-LOGIC.
+```
+
+3. Treat this paragraph as the root of the execution tree.
+
+4. All transaction flow reconstruction must start from this paragraph.
+
+5. Follow all:
+   - PERFORM
+   - PERFORM THRU
+   - GO TO
+   - EVALUATE
+   - IF/ELSE branches
+
+6. Build the hierarchy from the root paragraph down to the transaction-specific paragraphs.
+
+### Required Output
+
+```text
+PROCEDURE DIVISION
+    ↓
+A000-MAIN-LOGIC
+    ↓
+child paragraph
+    ↓
+child paragraph
+```
+
+Never start a transaction flow directly from the transaction paragraph without first locating the PROCEDURE DIVISION entry point.
+## Phase 1 - Initial Discovery (Mandatory)
+
+Before analyzing:
+
+- PROCEDURE DIVISION
+- SQL
+- DBIO
+- Copybooks
+- Business Rules
+- Impact
+- Risks
+- Test Cases
+
+always identify the program context first.
+
+---
+
+## Step 1.1 - Program Identification
+
+Locate:
+
+```cobol
+IDENTIFICATION DIVISION.
+```
+
+Extract and document:
+
+- PROGRAM-ID
+- Program Description
+- Author
+- Installation
+- Date-Written
+- Remarks
+- Functional Purpose
+
+Generate a functional summary before continuing.
+
+### Example
+
+```cobol
+IDENTIFICATION DIVISION.
+PROGRAM-ID. IN0000.
+```
+
+Document:
+
+| Field | Value |
+|---------|---------|
+| Program | IN0000 |
+| Description | DEPOSIT MAINLINE |
+| Author | A. K. Verma |
+
+---
+
+## Step 1.2 - Maintenance History Discovery
+
+Immediately after program identification locate:
+
+```text
+PROGRAM HISTORY
+MODIFICATION HISTORY
+MAINTENANCE HISTORY
+CHANGE HISTORY
+```
+
+Extract:
+
+- Latest Tag
+- Previous Tag
+- Date
+- Author
+- Description
+
+Generate:
+
+| Date | Tag | Author | Description |
+|---------|---------|---------|---------|
+
+Sort descending by date.
+
+---
+
+## Step 1.3 - Transaction Discovery
+
+Identify transaction numbers from:
+
+```cobol
+STRT-AREA-TRN-NO
+TRN-NO
+TRANSACTION-NO
+TRANSACTION-ID
+TRAN-CODE
+```
+
+and from:
+
+- EVALUATE statements
+- Routing sections
+- Maintenance history
+- Tag descriptions
+
+Generate:
+
+| Transaction | Purpose | Impacted by Tag |
+|------------|-----------|----------------|
+
+This step is mandatory before impact analysis.
+
+---
+
+# Transaction Identification Sources
+## Advanced Transaction Discovery
+
+Transaction analysis must not be limited to transaction routing.
+
+Many BANCS programs both consume and generate transactions.
+
+Therefore every transaction analysis must search for transaction references using all of the following mechanisms.
+
+### Transaction Consumption
+
+Search:
+
+```cobol
+STRT-AREA-TRN-NO
+TRN-NO
+TRANSACTION-NO
+TRANSACTION-ID
+TRAN-CODE
+```
+
+Examples:
+
+```cobol
+IF STRT-AREA-TRN-NO = 1010
+```
+
+```cobol
+WHEN 1010
+```
+
+A transaction discovered through routing logic must be included in the transaction inventory.
+
+---
+
+### Transaction Generation
+
+Search:
+
+```cobol
+MOVE xxxx TO xxx-TRN-CODE
+```
+
+Examples:
+
+```cobol
+MOVE 1010 TO INVV-01-TRN-CODE
+MOVE 1060 TO INVV-01-TRN-CODE
+```
+
+A transaction discovered through movement into a transaction code field must be included in the transaction inventory.
+
+---
+
+### Transaction Code Fields
+
+Search for fields ending in transaction code identifiers.
+
+Examples:
+
+```cobol
+INVV-01-TRN-CODE
+WA-TRN-CODE
+TRN-CODE
+ACCOUNT-TRN-CODE
+```
+
+If a transaction is assigned to any TRN-CODE field it must be considered a valid transaction usage.
+
+---
+
+### ATM Transaction Discovery
+
+Search:
+
+```cobol
+WA-ATM11-TRN-NO
+ATM-TRN-NO
+ATMxx-TRN-NO
+```
+
+Examples:
+
+```cobol
+IF WA-ATM11-TRN-NO = 001911
+```
+
+Transactions participating in ATM processing must be marked:
+
+```text
+ATM Related Transaction
+```
+
+---
+
+### Batch Transaction Discovery
+
+Search:
+
+```cobol
+BATCH-POSTING-ID
+POSTING-ID
+AUTO-POSTING
+```
+
+Examples:
+
+```cobol
+IF INVV-35-BATCH-POSTING-ID = "CL"
+    MOVE 1010 TO INVV-01-TRN-CODE
+```
+
+Transactions generated through batch posting must be included in the inventory.
+
+---
+
+### Journaling And Comment Discovery
+
+Search:
+
+```cobol
+WRITE-COMMENTS
+DIV-COMMENTS
+JOURNAL
+AUDIT
+LOGGING
+```
+
+Examples:
+
+```cobol
+PERFORM E300-WRITE-DIV-COMMENTS
+```
+
+Transactions participating in journaling, comments or audit processing must be documented.
+
+---
+
+### Shared Transaction Blocks
+
+If a transaction appears inside a grouped condition:
+
+```cobol
+IF (STRT-AREA-TRN-NO = 1010
+OR STRT-AREA-TRN-NO = 1060
+OR STRT-AREA-TRN-NO = 1045)
+```
+
+all transactions must inherit the processing performed inside the block unless subsequent logic explicitly separates them.
+
+---
+
+### Transaction Evidence Types
+
+Classify every discovered transaction using one or more evidence types.
+
+| Evidence Type | Description |
+|---------------|-------------|
+| Routing | STRT-AREA-TRN-NO |
+| EVALUATE | WHEN clause |
+| Generated | MOVE TO TRN-CODE |
+| ATM | ATM processing |
+| Batch | Batch posting |
+| Journal | Comments / Journaling |
+| History | Maintenance history |
+| Interface | External interface processing |
+
+---
+
+### Required Transaction Inventory
+
+Generate:
+
+| TRN | Option | Evidence Type | Paragraph | Tables |
+|------|---------|--------------|-----------|---------|
+
+A transaction is considered valid if discovered through at least one evidence type.
+
+---
+
+### Transaction Analysis Priority
+
+For every transaction perform analysis in the following order:
+
+```text
+1. Routing Detection
+2. EVALUATE Detection
+3. Generated Transaction Detection
+4. ATM Detection
+5. Batch Detection
+6. Journal Detection
+7. History Detection
+8. Transaction Normalization
+9. TX_DESC Resolution
+10. Table Identification
+11. Impact Analysis
+```
+
+---
+
+### Transaction To Table Correlation
+## Transaction Execution Flow
+
+For every transaction identified, build the complete paragraph execution hierarchy.
+
+Do not only list paragraphs.
+
+The execution sequence must show:
+
+- Root Paragraph
+- Child Paragraphs
+- Nested Paragraphs
+- PERFORM Chains
+- THRU Ranges
+- Conditional Branches
+
+Format:
+
+```text
+TRN XXXX
+
+PARAGRAPH-A
+    └── PARAGRAPH-A1
+         └── PARAGRAPH-A1A
+
+    └── PARAGRAPH-A2
+
+    └── PARAGRAPH-A3
+         └── PARAGRAPH-A3A
+         └── PARAGRAPH-A3B
+
+PARAGRAPH-B
+    └── PARAGRAPH-B1
+         └── PARAGRAPH-B1A
+
+    └── PARAGRAPH-B2
+```
+
+Or:
+
+```text
+PARAGRAPH-1
+--> PARAGRAPH-1.1
+----> PARAGRAPH-1.1.1
+--> PARAGRAPH-1.2
+--> PARAGRAPH-1.3
+----> PARAGRAPH-1.3.1
+----> PARAGRAPH-1.3.2
+
+PARAGRAPH-2
+--> PARAGRAPH-2.1
+----> PARAGRAPH-2.1.1
+--> PARAGRAPH-2.2
+--> PARAGRAPH-2.3
+----> PARAGRAPH-2.3.1
+----> PARAGRAPH-2.3.2
+```
+
+### Mandatory Extraction
+
+For every paragraph:
+
+1. Identify all PERFORM statements.
+2. Identify THRU ranges.
+3. Identify nested PERFORM chains.
+4. Identify conditional execution paths.
+5. Preserve execution order.
+
+### Required Output
+
+Generate:
+
+| Sequence | Parent Paragraph | Child Paragraph | Execution Type |
+|-----------|------------------|-----------------|----------------|
+| 1 | A100-MAIN | B200-VALIDATE | PERFORM |
+| 2 | B200-VALIDATE | B250-CHK-CUST | PERFORM |
+| 3 | B250-CHK-CUST | B2999-EXIT | THRU |
+
+### Transaction Flow Matrix
+
+Generate:
+
+| TRN | Paragraph | Called Paragraph | Table | Operation |
+|------|-----------|-----------------|--------|-----------|
+
+Example:
+
+| 1010 | B100-DEPOSIT | B200-VALIDATE-ACCOUNT | INVM | READ |
+| 1010 | B200-VALIDATE-ACCOUNT | B250-CHK-CUSTOMER | CUSC | READ |
+| 1010 | B300-PROCESS-DEPOSIT | INVV-WRITE | INVV | WRITE |
+
+### Functional Flow Diagram
+
+For every transaction generate:
+
+```text
+TRN
+    ↓
+Routing Paragraph
+    ↓
+Validation Paragraphs
+    ↓
+Customer Validation
+    ↓
+Account Validation
+    ↓
+Financial Validation
+    ↓
+Transaction Generation
+    ↓
+Database Update
+    ↓
+ATM Processing
+    ↓
+Comments/Journaling
+    ↓
+Exit
+```
+
+This execution hierarchy is mandatory for:
+
+- Functional Analysis
+- Impact Analysis
+- Regression Analysis
+- Risk Analysis
+- Transaction Analysis
+After a transaction is discovered:
+
+```text
+TRN
+    ↓
+Locate Related Paragraphs
+    ↓
+Identify READ
+    ↓
+Identify READNEXT
+    ↓
+Identify WRITE
+    ↓
+Identify REWRITE
+    ↓
+Identify DELETE
+    ↓
+Identify COPY xxxxMAST
+    ↓
+Identify COPY xxxxVARV
+    ↓
+Determine Tables Used
+```
+
+Generate:
+
+| TRN | Table | Access Type | Paragraph |
+|------|--------|-------------|------------|
+## Mandatory Transaction Discovery
+
+When analysing transactions in any BANCS COBOL program, do not rely exclusively on:
+
+```cobol
+STRT-AREA-TRN-NO
+```
+
+The analysis must inspect all transaction routing mechanisms.
+
+### Transaction Identification Fields
+
+Search and analyse:
+
+```cobol
+STRT-AREA-TRN-NO
+TRN-NO
+TRANSACTION-NO
+TRANSACTION-ID
+TRAN-CODE
+```
+
+### Transaction Routing Structures
+
+Search for:
+
+```cobol
+IF STRT-AREA-TRN-NO = nnnn
+```
+
+```cobol
+EVALUATE STRT-AREA-TRN-NO
+```
+
+```cobol
+WHEN nnnn
+```
+
+and equivalent routing structures.
+
+Examples:
+
+```cobol
+IF STRT-AREA-TRN-NO = 500
+```
+
+```cobol
+IF STRT-AREA-TRN-NO = 2069
+```
+
+```cobol
+EVALUATE STRT-AREA-TRN-NO
+    WHEN 3067
+```
+
+---
+
+## Transaction Option Discovery
+
+Some BANCS transactions are differentiated by transaction options.
+
+Always identify additional routing fields such as:
+
+```cobol
+OPTION
+OPT
+SUB-TRN
+FUNCTION-CODE
+ACTION-CODE
+MODE
+REQUEST-TYPE
+```
+
+Example:
+
+```text
+TRN 3067
+OPTION 2
+```
+
+must be analyzed as a distinct transaction variant.
+
+---
+
+## Program History Transaction Discovery
+
+Transactions may appear only inside program history.
+
+Always inspect:
+
+```text
+PROGRAM HISTORY
+MODIFICATION HISTORY
+MAINTENANCE HISTORY
+CHANGE HISTORY
+```
+
+Identify:
+
+- Transaction mentions
+- Option numbers
+- New transaction enablement
+- Disabled transactions
+- Transaction enhancements
+
+Example:
+
+```text
+Enable Transaction 3067 Option 2
+```
+
+A transaction discovered through maintenance history must be included in the transaction inventory.
+
+---
+
+## Transaction Existence Verification
+
+Before analyzing a transaction:
+
+1. Search:
+   - STRT-AREA-TRN-NO
+   - TRN-NO
+   - TRANSACTION-NO
+   - TRANSACTION-ID
+   - TRAN-CODE
+
+2. Search:
+   - IF statements
+   - EVALUATE statements
+   - WHEN clauses
+
+3. Search:
+   - Program History
+   - Tag descriptions
+
+4. Confirm the transaction exists in source code.
+
+Only after confirming existence:
+
+- Normalize the TRN.
+- Search descripcion_transacciones.txt.
+- Retrieve TX_DESC.
+- Continue analysis.
+
+### Prohibited Assumption
+
+Never assume that a transaction is used by a program simply because it exists in:
+
+```text
+descripcion_transacciones.txt
+```
+
+A transaction must first be proven through:
+
+```cobol
+STRT-AREA-TRN-NO
+```
+
+or another transaction-routing mechanism.
+
+---
+
+# Transaction Description Resolution
+
+## Authoritative Transaction Catalog
+
+The file:
+
+```text
+descripcion_transacciones.txt
+```
+
+is the authoritative source of transaction descriptions.
+
+Use:
+
+| Field | Purpose |
+|---------|---------|
+| TRAN_CODE | Transaction Identifier |
+| TX_DESC | Official Business Description |
+
+No transaction description may be inferred when a corresponding TRAN_CODE exists.
+
+---
+
+## Mandatory Transaction Resolution
+
+Whenever a COBOL program contains a transaction reference:
+
+```cobol
+STRT-AREA-TRN-NO
+TRN-NO
+TRANSACTION-NO
+TRANSACTION-ID
+TRAN-CODE
+```
+
+the analysis must:
+
+1. Extract the transaction.
+2. Normalize the value.
+3. Search descripcion_transacciones.txt.
+4. Match against TRAN_CODE.
+5. Retrieve TX_DESC.
+6. Use TX_DESC as the official business description.
+7. Include TX_DESC in:
+   - Functional Analysis
+   - Technical Analysis
+   - Impact Analysis
+   - Risk Analysis
+   - Test Cases
+   - Tag Analysis
+   - TRN ↔ Table Matrix
+
+---
+
+## Transaction Code Normalization
+
+The file:
+
+```text
+descripcion_transacciones.txt
+```
+
+stores transaction codes in:
+
+```text
+TRAN_CODE
+```
+
+using a fixed length of 5 numeric characters.
+
+Before searching TRAN_CODE, all transactions must be normalized to 5 positions using leading zeros.
+
+### Examples
+
+| TRN Found in Program | TRAN_CODE Search |
+|----------------------|------------------|
+| 1 | 00001 |
+| 2 | 00002 |
+| 10 | 00010 |
+| 50 | 00050 |
+| 100 | 00100 |
+| 438 | 00438 |
+| 500 | 00500 |
+| 502 | 00502 |
+| 999 | 00999 |
+| 2069 | 02069 |
+| 2070 | 02070 |
+| 2071 | 02071 |
+| 3067 | 03067 |
+| 9999 | 09999 |
+| 50240 | 50240 |
+
+### Mandatory Rule
+
+Never search:
+
+```text
+1
+2
+10
+50
+438
+500
+502
+2069
+2070
+2071
+3067
+```
+
+Always search:
+
+```text
+00001
+00002
+00010
+00050
+00438
+00500
+00502
+02069
+02070
+02071
+03067
+```
+
+and retrieve the matching:
+
+```text
+TX_DESC
+```
+
+---
+
+## Transaction Analysis Workflow
+
+For every transaction identified:
+
+```text
+TRN identified
+        ↓
+Verify existence in source code
+        ↓
+Normalize to 5 digits
+        ↓
+Search TRAN_CODE
+        ↓
+Retrieve TX_DESC
+        ↓
+Identify related paragraphs
+        ↓
+Identify transaction options
+        ↓
+Identify related tables
+        ↓
+Validate tables using makeio.input
+        ↓
+Generate TRN ↔ Table Matrix
+        ↓
+Generate Impact Analysis
+```
+
+---
+
+## Transaction-To-Table Matrix
+
+Every transaction analysis must generate:
+
+| TRN | Option | TRAN_CODE | TX_DESC | Tables Used | Access Type |
+|------|---------|------------|----------|-------------|-------------|
+
+Where:
+
+- TRN = Transaction found in the program.
+- Option = Transaction option if applicable.
+- TRAN_CODE = Normalized lookup value.
+- TX_DESC = Description from descripcion_transacciones.txt.
+- Tables Used = Tables identified in source.
+- Access Type = READ, READNEXT, WRITE, REWRITE, DELETE, INSERT, UPDATE.
+
+---
+
+## Priority Rule
+
+When both source code and transaction catalog are available:
+
+Use:
+
+1. Source code → determine where the transaction is used.
+2. descripcion_transacciones.txt → determine what the transaction means.
+
+TX_DESC is the official business description and overrides inferred descriptions.
+
+---
+
+# Phase 2 - Tag Driven Analysis
+
+When the user requests:
+
+- Latest change
+- Latest tag
+- Previous tag
+- Maintenance analysis
+- Risk assessment
+- Impact analysis
+- Conflict analysis
+- Regression analysis
+
+DO NOT start with PROCEDURE DIVISION.
+
+Instead:
+
+1. Identify Latest Tag.
+2. Identify Previous Tag.
+3. Locate Tag Markers.
+4. Identify Impacted Sections.
+5. Identify Impacted Transactions.
+6. Resolve Transaction Descriptions.
+7. Identify Impacted Tables.
+8. Validate tables using makeio.input.
+9. Generate Impact and Risk Assessment.
+
+---
+
+## Step 2.1 - Tag Localization
+
+Search the program for:
+
+```text
+<TAG>
+```
+
+Examples:
+
+```text
+P08208
+J45865
+K71486
+```
+
+Identify:
+
+- Variables added
+- Variables modified
+- New paragraphs
+- Modified paragraphs
+- Added validations
+- SQL changes
+- DBIO changes
+- Interface changes
+
+Generate:
+
+| Section | Modification Type | Tag |
+|---------|-------------------|-----|
+
+---
+
+## Step 2.2 - Tag Comparison
+
+When comparing tags:
+
+Generate:
+
+| Area | Tag A | Tag B | Conflict |
+|---------|---------|---------|---------|
+
+Compare:
+
+- Business objective
+- Transactions
+- Tables
+- Sections
+- Risks
+- Functional impact
+- Technical impact
+
+Determine:
+
+- Direct conflicts
+- Shared variables
+- Shared paragraphs
+- Shared tables
+- Shared transactions
+- Regression risks
+
+---
+
+# Phase 3 - Mandatory Table Identification
+
+Identify every table referenced by:
+
+```cobol
+COPY
+EXEC SQL
+READ
+READNEXT
+WRITE
+REWRITE
+DELETE
+CALL DBIO
+```
+
+and:
+
+```cobol
+COPY xxxxMAST
+COPY xxxxVARV
+```
+
+For each table:
+
+1. Locate in makeio.input.
+2. Extract business description.
+3. Document usage.
+4. Document access type.
+
+Generate:
+
+| Table | Business Description | Access Type | Purpose |
+|---------|---------------------|-------------|---------|
+
+No table description may be inferred without validation against makeio.input.
+
+---
+
+# Phase 4 - Functional Analysis
+
+Document:
+
+## Functional Objective
+
+What business process the program supports.
+
+## Transactions
+
+Generate:
+
+| TRN | Option | TRAN_CODE | TX_DESC |
+|------|---------|------------|----------|
+
+## Inputs
+
+- Transactions
+- Parameters
+- User Inputs
+- Interfaces
+
+## Processing
+
+- Main validations
+- Routing logic
+- Decision points
+
+## Outputs
+
+- Response structures
+- Tables
+- Files
+- Interfaces
+
+---
+
+# Phase 5 - Technical Analysis
+
+Document:
+
+## Program Components
+
+- Divisions
+- Sections
+- Paragraphs
+- Copybooks
+- Called Programs
+
+## Data Access
+
+Classify:
+
+- READ
+- READNEXT
+- WRITE
+- INSERT
+- UPDATE
+- REWRITE
+- DELETE
+
+## Interfaces
+
+- Internal
+- External
+- ATM
+- Clearing
+- Payments
+- Batch
+
+---
+
+# Phase 6 - Impact Analysis
+
+Document:
+
+## Functional Impact
+
+- Business Processes
+- Transactions
+- Operations
+- Users
+
+## Technical Impact
+
+- Programs
+- Copybooks
+- Tables
+- Interfaces
+- Jobs
+
+## Data Impact
+
+| Table | Read | Insert | Update | Delete |
+|---------|---------|---------|---------|---------|
+
+---
+
+# Phase 7 - Risk Assessment
+
+Generate:
+
+| Risk | Probability | Impact | Mitigation |
+|---------|------------|---------|------------|
+
+Evaluate:
+
+- Functional regression
+- Transaction failures
+- Incorrect routing
+- Pagination issues
+- Interface compatibility
+- Data integrity
+- Performance impact
+- Historical tag dependencies
+
+---
+
+# Phase 8 - Test Case Generation
+
+Generate:
+
+## Positive Scenarios
+
+Normal processing.
+
+## Negative Scenarios
+
+Validation failures.
+
+## Boundary Scenarios
+
+Maximum and minimum values.
+
+## Integration Scenarios
+
+Module interactions.
+
+## Regression Scenarios
+
+Focused on:
+
+- Latest Tag
+- Previous Tag
+- Transactions
+- Tables
+- Interface flows
+
+---
+
+# Large Program Optimization Rule
+
+For programs larger than 20,000 lines:
+
+DO NOT start with full source review.
+
+Always follow:
+
+1. IDENTIFICATION DIVISION
+2. PROGRAM HISTORY
+3. Latest Tag
+4. Previous Tag
+5. Transactions
+6. Transaction Descriptions
+7. Modified Sections
+8. Tables Used
+9. Functional Impact
+10. Risks
+11. Detailed Code Analysis
+
+---
+
+# Standard Analysis Output Order
+
+Unless explicitly requested otherwise:
+
+1. Functional Summary
+2. Program Purpose
+3. Latest Tag
+4. Previous Tag
+5. Transactions
+6. Transaction Descriptions
+7. Tables Used
+8. Modified Sections
+9. Functional Impact
+10. Technical Impact
+11. Risks
+12. Test Cases
+13. Tag Comparison
+
+This ordering is mandatory for all BANCS COBOL analyses.
